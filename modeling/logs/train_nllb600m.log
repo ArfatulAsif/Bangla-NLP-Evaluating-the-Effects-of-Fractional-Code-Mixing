@@ -1,0 +1,4 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[nllb600m/multiview] train pairs=50,260 (3590 sentences x 14 directions); dev pairs=984
+params: trainable 17.3M / total 632.4M
+step   100 loss 3.939 lr 2.53e-04 1.87 it/s peak 4.48 GiB eta 25.9 min

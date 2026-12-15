@@ -1,0 +1,812 @@
+uid,check,action,detail
+*,whitespace/unicode normalisation,normalised,"422 cells changed (NFC, invisible chars, line breaks, double spaces)"
+T2-0600,empty C6,exclude,
+T1-0730,C7/C9 swapped,repaired (swap),
+T1-0731,C7/C9 swapped,repaired (swap),
+T1-0732,C7/C9 swapped,repaired (swap),
+T1-0733,C7/C9 swapped,repaired (swap),
+T1-0734,C7/C9 swapped,repaired (swap),
+T1-0735,C7/C9 swapped,repaired (swap),
+T1-0736,C7/C9 swapped,repaired (swap),
+T1-0737,C7/C9 swapped,repaired (swap),
+T1-0738,C7/C9 swapped,repaired (swap),
+T1-0739,C7/C9 swapped,repaired (swap),
+T1-0740,C7/C9 swapped,repaired (swap),
+T1-0741,C7/C9 swapped,repaired (swap),
+T1-0742,C7/C9 swapped,repaired (swap),
+T1-0743,C7/C9 swapped,repaired (swap),
+T1-0744,C7/C9 swapped,repaired (swap),
+T1-0745,C7/C9 swapped,repaired (swap),
+T1-0746,C7/C9 swapped,repaired (swap),
+T1-0747,C7/C9 swapped,repaired (swap),
+T1-0748,C7/C9 swapped,repaired (swap),
+T1-0749,C7/C9 swapped,repaired (swap),
+T1-0750,C7/C9 swapped,repaired (swap),
+T1-0751,C7/C9 swapped,repaired (swap),
+T1-0752,C7/C9 swapped,repaired (swap),
+T1-0753,C7/C9 swapped,repaired (swap),
+T1-0754,C7/C9 swapped,repaired (swap),
+T1-0755,C7/C9 swapped,repaired (swap),
+T1-0756,C7/C9 swapped,repaired (swap),
+T1-0757,C7/C9 swapped,repaired (swap),
+T1-0758,C7/C9 swapped,repaired (swap),
+T1-0759,C7/C9 swapped,repaired (swap),
+T1-0760,C7/C9 swapped,repaired (swap),
+T1-0761,C7/C9 swapped,repaired (swap),
+T1-0762,C7/C9 swapped,repaired (swap),
+T1-0763,C7/C9 swapped,repaired (swap),
+T1-0764,C7/C9 swapped,repaired (swap),
+T1-0765,C7/C9 swapped,repaired (swap),
+T1-0766,C7/C9 swapped,repaired (swap),
+T1-0767,C7/C9 swapped,repaired (swap),
+T1-0768,C7/C9 swapped,repaired (swap),
+T1-0769,C7/C9 swapped,repaired (swap),
+T1-0770,C7/C9 swapped,repaired (swap),
+T1-0771,C7/C9 swapped,repaired (swap),
+T1-0772,C7/C9 swapped,repaired (swap),
+T1-0773,C7/C9 swapped,repaired (swap),
+T1-0774,C7/C9 swapped,repaired (swap),
+T1-0775,C7/C9 swapped,repaired (swap),
+T1-0776,C7/C9 swapped,repaired (swap),
+T1-0777,C7/C9 swapped,repaired (swap),
+T1-0778,C7/C9 swapped,repaired (swap),
+T1-0779,C7/C9 swapped,repaired (swap),
+T1-0780,C7/C9 swapped,repaired (swap),
+T1-0781,C7/C9 swapped,repaired (swap),
+T1-0782,C7/C9 swapped,repaired (swap),
+T1-0783,C7/C9 swapped,repaired (swap),
+T1-0784,C7/C9 swapped,repaired (swap),
+T1-0785,C7/C9 swapped,repaired (swap),
+T1-0786,C7/C9 swapped,repaired (swap),
+T1-0787,C7/C9 swapped,repaired (swap),
+T1-0788,C7/C9 swapped,repaired (swap),
+T1-0789,C7/C9 swapped,repaired (swap),
+T1-0790,C7/C9 swapped,repaired (swap),
+T1-0791,C7/C9 swapped,repaired (swap),
+T1-0792,C7/C9 swapped,repaired (swap),
+T1-0793,C7/C9 swapped,repaired (swap),
+T1-0794,C7/C9 swapped,repaired (swap),
+T1-0795,C7/C9 swapped,repaired (swap),
+T1-0796,C7/C9 swapped,repaired (swap),
+T1-0797,C7/C9 swapped,repaired (swap),
+T1-0798,C7/C9 swapped,repaired (swap),
+T1-0799,C7/C9 swapped,repaired (swap),
+T1-0800,C7/C9 swapped,repaired (swap),
+T1-0801,C7/C9 swapped,repaired (swap),
+T1-0802,C7/C9 swapped,repaired (swap),
+T1-0803,C7/C9 swapped,repaired (swap),
+T1-0804,C7/C9 swapped,repaired (swap),
+T1-0805,C7/C9 swapped,repaired (swap),
+T1-0806,C7/C9 swapped,repaired (swap),
+T1-0807,C7/C9 swapped,repaired (swap),
+T1-0808,C7/C9 swapped,repaired (swap),
+T1-0809,C7/C9 swapped,repaired (swap),
+T1-0810,C7/C9 swapped,repaired (swap),
+T1-0811,C7/C9 swapped,repaired (swap),
+T1-0812,C7/C9 swapped,repaired (swap),
+T1-0813,C7/C9 swapped,repaired (swap),
+T1-0814,C7/C9 swapped,repaired (swap),
+T1-0815,C7/C9 swapped,repaired (swap),
+T1-0816,C7/C9 swapped,repaired (swap),
+T1-0817,C7/C9 swapped,repaired (swap),
+T1-0818,C7/C9 swapped,repaired (swap),
+T1-0819,C7/C9 swapped,repaired (swap),
+T1-0820,C7/C9 swapped,repaired (swap),
+T1-0821,C7/C9 swapped,repaired (swap),
+T1-0822,C7/C9 swapped,repaired (swap),
+T1-0823,C7/C9 swapped,repaired (swap),
+T1-0824,C7/C9 swapped,repaired (swap),
+T1-0825,C7/C9 swapped,repaired (swap),
+T1-0826,C7/C9 swapped,repaired (swap),
+T1-0827,C7/C9 swapped,repaired (swap),
+T1-0828,C7/C9 swapped,repaired (swap),
+T1-0829,C7/C9 swapped,repaired (swap),
+T1-0830,C7/C9 swapped,repaired (swap),
+T1-0831,C7/C9 swapped,repaired (swap),
+T1-0832,C7/C9 swapped,repaired (swap),
+T1-0833,C7/C9 swapped,repaired (swap),
+T1-0834,C7/C9 swapped,repaired (swap),
+T1-0835,C7/C9 swapped,repaired (swap),
+T1-0836,C7/C9 swapped,repaired (swap),
+T1-0837,C7/C9 swapped,repaired (swap),
+T1-0838,C7/C9 swapped,repaired (swap),
+T1-0839,C7/C9 swapped,repaired (swap),
+T1-0840,C7/C9 swapped,repaired (swap),
+T1-0841,C7/C9 swapped,repaired (swap),
+T1-0842,C7/C9 swapped,repaired (swap),
+T1-0843,C7/C9 swapped,repaired (swap),
+T1-0844,C7/C9 swapped,repaired (swap),
+T1-0845,C7/C9 swapped,repaired (swap),
+T1-0846,C7/C9 swapped,repaired (swap),
+T1-0847,C7/C9 swapped,repaired (swap),
+T1-0848,C7/C9 swapped,repaired (swap),
+T1-0849,C7/C9 swapped,repaired (swap),
+T1-0850,C7/C9 swapped,repaired (swap),
+T1-0851,C7/C9 swapped,repaired (swap),
+T1-0852,C7/C9 swapped,repaired (swap),
+T1-0853,C7/C9 swapped,repaired (swap),
+T1-0854,C7/C9 swapped,repaired (swap),
+T1-0855,C7/C9 swapped,repaired (swap),
+T1-0856,C7/C9 swapped,repaired (swap),
+T1-0857,C7/C9 swapped,repaired (swap),
+T1-0858,C7/C9 swapped,repaired (swap),
+T1-0859,C7/C9 swapped,repaired (swap),
+T1-0860,C7/C9 swapped,repaired (swap),
+T1-0861,C7/C9 swapped,repaired (swap),
+T1-0862,C7/C9 swapped,repaired (swap),
+T1-0863,C7/C9 swapped,repaired (swap),
+T1-0864,C7/C9 swapped,repaired (swap),
+T1-0865,C7/C9 swapped,repaired (swap),
+T1-0866,C7/C9 swapped,repaired (swap),
+T1-0867,C7/C9 swapped,repaired (swap),
+T1-0868,C7/C9 swapped,repaired (swap),
+T1-0869,C7/C9 swapped,repaired (swap),
+T1-0870,C7/C9 swapped,repaired (swap),
+T1-0871,C7/C9 swapped,repaired (swap),
+T1-0872,C7/C9 swapped,repaired (swap),
+T1-0873,C7/C9 swapped,repaired (swap),
+T1-0874,C7/C9 swapped,repaired (swap),
+T1-0875,C7/C9 swapped,repaired (swap),
+T1-0876,C7/C9 swapped,repaired (swap),
+T1-0877,C7/C9 swapped,repaired (swap),
+T1-0878,C7/C9 swapped,repaired (swap),
+T1-0879,C7/C9 swapped,repaired (swap),
+T1-0880,C7/C9 swapped,repaired (swap),
+T1-0881,C7/C9 swapped,repaired (swap),
+T1-0882,C7/C9 swapped,repaired (swap),
+T1-0883,C7/C9 swapped,repaired (swap),
+T1-0884,C7/C9 swapped,repaired (swap),
+T1-0885,C7/C9 swapped,repaired (swap),
+T1-0886,C7/C9 swapped,repaired (swap),
+T1-0887,C7/C9 swapped,repaired (swap),
+T1-0888,C7/C9 swapped,repaired (swap),
+T1-0889,C7/C9 swapped,repaired (swap),
+T1-0890,C7/C9 swapped,repaired (swap),
+T1-0891,C7/C9 swapped,repaired (swap),
+T1-0892,C7/C9 swapped,repaired (swap),
+T1-0893,C7/C9 swapped,repaired (swap),
+T1-0894,C7/C9 swapped,repaired (swap),
+T1-0895,C7/C9 swapped,repaired (swap),
+T1-0896,C7/C9 swapped,repaired (swap),
+T1-0897,C7/C9 swapped,repaired (swap),
+T1-0898,C7/C9 swapped,repaired (swap),
+T1-0899,C7/C9 swapped,repaired (swap),
+T1-0900,C7/C9 swapped,repaired (swap),
+T1-0901,C7/C9 swapped,repaired (swap),
+T1-0902,C7/C9 swapped,repaired (swap),
+T1-0903,C7/C9 swapped,repaired (swap),
+T1-0904,C7/C9 swapped,repaired (swap),
+T1-0905,C7/C9 swapped,repaired (swap),
+T1-0906,C7/C9 swapped,repaired (swap),
+T1-0907,C7/C9 swapped,repaired (swap),
+T1-0908,C7/C9 swapped,repaired (swap),
+T1-0909,C7/C9 swapped,repaired (swap),
+T1-0910,C7/C9 swapped,repaired (swap),
+T1-0911,C7/C9 swapped,repaired (swap),
+T1-0912,C7/C9 swapped,repaired (swap),
+T1-0913,C7/C9 swapped,repaired (swap),
+T1-0914,C7/C9 swapped,repaired (swap),
+T1-0915,C7/C9 swapped,repaired (swap),
+T1-0916,C7/C9 swapped,repaired (swap),
+T1-0917,C7/C9 swapped,repaired (swap),
+T1-0918,C7/C9 swapped,repaired (swap),
+T1-0919,C7/C9 swapped,repaired (swap),
+T1-0920,C7/C9 swapped,repaired (swap),
+T1-0921,C7/C9 swapped,repaired (swap),
+T1-0922,C7/C9 swapped,repaired (swap),
+T1-0923,C7/C9 swapped,repaired (swap),
+T1-0924,C7/C9 swapped,repaired (swap),
+T1-0925,C7/C9 swapped,repaired (swap),
+T1-0926,C7/C9 swapped,repaired (swap),
+T1-0927,C7/C9 swapped,repaired (swap),
+T1-0928,C7/C9 swapped,repaired (swap),
+T1-0929,C7/C9 swapped,repaired (swap),
+T1-0930,C7/C9 swapped,repaired (swap),
+T1-0931,C7/C9 swapped,repaired (swap),
+T1-0932,C7/C9 swapped,repaired (swap),
+T1-0933,C7/C9 swapped,repaired (swap),
+T1-0934,C7/C9 swapped,repaired (swap),
+T1-0935,C7/C9 swapped,repaired (swap),
+T1-0936,C7/C9 swapped,repaired (swap),
+T1-0937,C7/C9 swapped,repaired (swap),
+T1-0938,C7/C9 swapped,repaired (swap),
+T1-0939,C7/C9 swapped,repaired (swap),
+T1-0940,C7/C9 swapped,repaired (swap),
+T1-0941,C7/C9 swapped,repaired (swap),
+T1-0942,C7/C9 swapped,repaired (swap),
+T1-0943,C7/C9 swapped,repaired (swap),
+T1-0944,C7/C9 swapped,repaired (swap),
+T1-0945,C7/C9 swapped,repaired (swap),
+T1-0946,C7/C9 swapped,repaired (swap),
+T1-0947,C7/C9 swapped,repaired (swap),
+T1-0948,C7/C9 swapped,repaired (swap),
+T1-0949,C7/C9 swapped,repaired (swap),
+T1-0950,C7/C9 swapped,repaired (swap),
+T1-0951,C7/C9 swapped,repaired (swap),
+T1-0952,C7/C9 swapped,repaired (swap),
+T1-0953,C7/C9 swapped,repaired (swap),
+T1-0954,C7/C9 swapped,repaired (swap),
+T1-0955,C7/C9 swapped,repaired (swap),
+T1-0956,C7/C9 swapped,repaired (swap),
+T1-0957,C7/C9 swapped,repaired (swap),
+T1-0958,C7/C9 swapped,repaired (swap),
+T1-0959,C7/C9 swapped,repaired (swap),
+T1-0960,C7/C9 swapped,repaired (swap),
+T1-0961,C7/C9 swapped,repaired (swap),
+T1-0962,C7/C9 swapped,repaired (swap),
+T1-0963,C7/C9 swapped,repaired (swap),
+T1-0964,C7/C9 swapped,repaired (swap),
+T1-0965,C7/C9 swapped,repaired (swap),
+T1-0966,C7/C9 swapped,repaired (swap),
+T1-0967,C7/C9 swapped,repaired (swap),
+T1-0968,C7/C9 swapped,repaired (swap),
+T1-0969,C7/C9 swapped,repaired (swap),
+T1-0970,C7/C9 swapped,repaired (swap),
+T1-0971,C7/C9 swapped,repaired (swap),
+T1-0972,C7/C9 swapped,repaired (swap),
+T1-0973,C7/C9 swapped,repaired (swap),
+T1-0974,C7/C9 swapped,repaired (swap),
+T1-0975,C7/C9 swapped,repaired (swap),
+T1-0976,C7/C9 swapped,repaired (swap),
+T1-0977,C7/C9 swapped,repaired (swap),
+T1-0978,C7/C9 swapped,repaired (swap),
+T1-0979,C7/C9 swapped,repaired (swap),
+T1-0980,C7/C9 swapped,repaired (swap),
+T1-0981,C7/C9 swapped,repaired (swap),
+T1-0982,C7/C9 swapped,repaired (swap),
+T1-0983,C7/C9 swapped,repaired (swap),
+T1-0984,C7/C9 swapped,repaired (swap),
+T1-0985,C7/C9 swapped,repaired (swap),
+T1-0986,C7/C9 swapped,repaired (swap),
+T1-0987,C7/C9 swapped,repaired (swap),
+T1-0988,C7/C9 swapped,repaired (swap),
+T1-0989,C7/C9 swapped,repaired (swap),
+T1-0990,C7/C9 swapped,repaired (swap),
+T1-0991,C7/C9 swapped,repaired (swap),
+T1-0992,C7/C9 swapped,repaired (swap),
+T1-0993,C7/C9 swapped,repaired (swap),
+T1-0994,C7/C9 swapped,repaired (swap),
+T1-0995,C7/C9 swapped,repaired (swap),
+T1-0996,C7/C9 swapped,repaired (swap),
+T1-0997,C7/C9 swapped,repaired (swap),
+T1-0998,C7/C9 swapped,repaired (swap),
+T1-0999,C7/C9 swapped,repaired (swap),
+T1-1000,C7/C9 swapped,repaired (swap),
+T1-1001,C7/C9 swapped,repaired (swap),
+T4-0850,misaligned (labse_C1_C4 < 0.3),exclude,0.26
+T5-0960,misaligned (labse_C1_C4 < 0.3),exclude,0.21
+T1-0334,misaligned (labse_C1_C5 < 0.35),exclude,0.29
+T1-0994,misaligned (labse_C1_C5 < 0.35),exclude,0.24
+T4-0850,misaligned (labse_C1_C5 < 0.35),exclude,0.29
+T5-0728,misaligned (labse_C1_C5 < 0.35),exclude,0.16
+T5-0997,misaligned (labse_C1_C5 < 0.35),exclude,0.32
+T5-0998,misaligned (labse_C1_C5 < 0.35),exclude,0.15
+T5-0999,misaligned (labse_C1_C5 < 0.35),exclude,0.22
+T5-1000,misaligned (labse_C1_C5 < 0.35),exclude,0.26
+T5-1001,misaligned (labse_C1_C5 < 0.35),exclude,0.29
+T1-0759,misaligned (labse_C1_C6 < 0.3),exclude,0.19
+T1-0761,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T2-0432,misaligned (labse_C1_C6 < 0.3),exclude,0.27
+T2-0438,misaligned (labse_C1_C6 < 0.3),exclude,0.28
+T2-0468,misaligned (labse_C1_C6 < 0.3),exclude,0.09
+T2-0470,misaligned (labse_C1_C6 < 0.3),exclude,0.28
+T2-0842,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0301,misaligned (labse_C1_C6 < 0.3),exclude,0.18
+T5-0302,misaligned (labse_C1_C6 < 0.3),exclude,0.25
+T5-0303,misaligned (labse_C1_C6 < 0.3),exclude,0.27
+T5-0305,misaligned (labse_C1_C6 < 0.3),exclude,0.25
+T5-0306,misaligned (labse_C1_C6 < 0.3),exclude,0.16
+T5-0307,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0308,misaligned (labse_C1_C6 < 0.3),exclude,0.26
+T5-0309,misaligned (labse_C1_C6 < 0.3),exclude,0.13
+T5-0310,misaligned (labse_C1_C6 < 0.3),exclude,0.19
+T5-0311,misaligned (labse_C1_C6 < 0.3),exclude,0.17
+T5-0312,misaligned (labse_C1_C6 < 0.3),exclude,0.18
+T5-0313,misaligned (labse_C1_C6 < 0.3),exclude,0.17
+T5-0315,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0316,misaligned (labse_C1_C6 < 0.3),exclude,0.29
+T5-0317,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0319,misaligned (labse_C1_C6 < 0.3),exclude,0.29
+T5-0320,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0321,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0322,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0323,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0324,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0325,misaligned (labse_C1_C6 < 0.3),exclude,0.06
+T5-0326,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0327,misaligned (labse_C1_C6 < 0.3),exclude,0.19
+T5-0328,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0329,misaligned (labse_C1_C6 < 0.3),exclude,0.13
+T5-0330,misaligned (labse_C1_C6 < 0.3),exclude,0.25
+T5-0331,misaligned (labse_C1_C6 < 0.3),exclude,0.28
+T5-0332,misaligned (labse_C1_C6 < 0.3),exclude,0.15
+T5-0334,misaligned (labse_C1_C6 < 0.3),exclude,0.28
+T5-0335,misaligned (labse_C1_C6 < 0.3),exclude,0.13
+T5-0336,misaligned (labse_C1_C6 < 0.3),exclude,-0.00
+T5-0337,misaligned (labse_C1_C6 < 0.3),exclude,0.16
+T5-0338,misaligned (labse_C1_C6 < 0.3),exclude,0.18
+T5-0340,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0341,misaligned (labse_C1_C6 < 0.3),exclude,0.13
+T5-0342,misaligned (labse_C1_C6 < 0.3),exclude,0.11
+T5-0343,misaligned (labse_C1_C6 < 0.3),exclude,0.11
+T5-0344,misaligned (labse_C1_C6 < 0.3),exclude,0.25
+T5-0345,misaligned (labse_C1_C6 < 0.3),exclude,0.21
+T5-0346,misaligned (labse_C1_C6 < 0.3),exclude,0.03
+T5-0347,misaligned (labse_C1_C6 < 0.3),exclude,0.06
+T5-0348,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0349,misaligned (labse_C1_C6 < 0.3),exclude,0.13
+T5-0350,misaligned (labse_C1_C6 < 0.3),exclude,0.28
+T5-0351,misaligned (labse_C1_C6 < 0.3),exclude,0.25
+T5-0352,misaligned (labse_C1_C6 < 0.3),exclude,0.13
+T5-0353,misaligned (labse_C1_C6 < 0.3),exclude,0.17
+T5-0354,misaligned (labse_C1_C6 < 0.3),exclude,0.07
+T5-0355,misaligned (labse_C1_C6 < 0.3),exclude,0.25
+T5-0356,misaligned (labse_C1_C6 < 0.3),exclude,0.14
+T5-0357,misaligned (labse_C1_C6 < 0.3),exclude,0.15
+T5-0358,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0359,misaligned (labse_C1_C6 < 0.3),exclude,0.12
+T5-0360,misaligned (labse_C1_C6 < 0.3),exclude,0.06
+T5-0361,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0363,misaligned (labse_C1_C6 < 0.3),exclude,0.30
+T5-0364,misaligned (labse_C1_C6 < 0.3),exclude,0.15
+T5-0365,misaligned (labse_C1_C6 < 0.3),exclude,0.09
+T5-0366,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0367,misaligned (labse_C1_C6 < 0.3),exclude,0.12
+T5-0368,misaligned (labse_C1_C6 < 0.3),exclude,0.15
+T5-0369,misaligned (labse_C1_C6 < 0.3),exclude,0.15
+T5-0370,misaligned (labse_C1_C6 < 0.3),exclude,0.19
+T5-0371,misaligned (labse_C1_C6 < 0.3),exclude,0.25
+T5-0373,misaligned (labse_C1_C6 < 0.3),exclude,0.24
+T5-0374,misaligned (labse_C1_C6 < 0.3),exclude,0.27
+T5-0375,misaligned (labse_C1_C6 < 0.3),exclude,0.09
+T5-0377,misaligned (labse_C1_C6 < 0.3),exclude,0.27
+T5-0378,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0379,misaligned (labse_C1_C6 < 0.3),exclude,0.16
+T5-0380,misaligned (labse_C1_C6 < 0.3),exclude,0.07
+T5-0381,misaligned (labse_C1_C6 < 0.3),exclude,0.27
+T5-0383,misaligned (labse_C1_C6 < 0.3),exclude,0.24
+T5-0384,misaligned (labse_C1_C6 < 0.3),exclude,0.20
+T5-0385,misaligned (labse_C1_C6 < 0.3),exclude,0.21
+T5-0386,misaligned (labse_C1_C6 < 0.3),exclude,0.15
+T5-0387,misaligned (labse_C1_C6 < 0.3),exclude,0.28
+T5-0388,misaligned (labse_C1_C6 < 0.3),exclude,0.24
+T5-0389,misaligned (labse_C1_C6 < 0.3),exclude,0.10
+T5-0390,misaligned (labse_C1_C6 < 0.3),exclude,0.17
+T5-0391,misaligned (labse_C1_C6 < 0.3),exclude,0.05
+T5-0392,misaligned (labse_C1_C6 < 0.3),exclude,0.23
+T5-0393,misaligned (labse_C1_C6 < 0.3),exclude,0.21
+T5-0394,misaligned (labse_C1_C6 < 0.3),exclude,0.09
+T5-0395,misaligned (labse_C1_C6 < 0.3),exclude,0.10
+T5-0396,misaligned (labse_C1_C6 < 0.3),exclude,0.16
+T5-0397,misaligned (labse_C1_C6 < 0.3),exclude,0.22
+T5-0398,misaligned (labse_C1_C6 < 0.3),exclude,0.27
+T5-0399,misaligned (labse_C1_C6 < 0.3),exclude,0.19
+T5-0400,misaligned (labse_C1_C6 < 0.3),exclude,0.24
+T5-0401,misaligned (labse_C1_C6 < 0.3),exclude,0.27
+T2-0600,misaligned (labse_C6_C7 < 0.3),exclude,0.30
+T2-0842,misaligned (labse_C6_C7 < 0.3),exclude,0.17
+T4-0850,misaligned (labse_C6_C7 < 0.3),exclude,0.29
+T5-0301,misaligned (labse_C6_C7 < 0.3),exclude,0.12
+T5-0302,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0303,misaligned (labse_C6_C7 < 0.3),exclude,0.20
+T5-0305,misaligned (labse_C6_C7 < 0.3),exclude,0.11
+T5-0306,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0307,misaligned (labse_C6_C7 < 0.3),exclude,0.24
+T5-0308,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0309,misaligned (labse_C6_C7 < 0.3),exclude,0.07
+T5-0310,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0311,misaligned (labse_C6_C7 < 0.3),exclude,0.17
+T5-0312,misaligned (labse_C6_C7 < 0.3),exclude,0.15
+T5-0313,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0314,misaligned (labse_C6_C7 < 0.3),exclude,0.23
+T5-0315,misaligned (labse_C6_C7 < 0.3),exclude,0.20
+T5-0316,misaligned (labse_C6_C7 < 0.3),exclude,0.27
+T5-0317,misaligned (labse_C6_C7 < 0.3),exclude,0.20
+T5-0318,misaligned (labse_C6_C7 < 0.3),exclude,0.25
+T5-0319,misaligned (labse_C6_C7 < 0.3),exclude,0.19
+T5-0320,misaligned (labse_C6_C7 < 0.3),exclude,0.11
+T5-0321,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0322,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0323,misaligned (labse_C6_C7 < 0.3),exclude,0.22
+T5-0324,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0325,misaligned (labse_C6_C7 < 0.3),exclude,0.06
+T5-0326,misaligned (labse_C6_C7 < 0.3),exclude,0.17
+T5-0327,misaligned (labse_C6_C7 < 0.3),exclude,0.15
+T5-0328,misaligned (labse_C6_C7 < 0.3),exclude,0.19
+T5-0329,misaligned (labse_C6_C7 < 0.3),exclude,0.10
+T5-0330,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0332,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0334,misaligned (labse_C6_C7 < 0.3),exclude,0.22
+T5-0335,misaligned (labse_C6_C7 < 0.3),exclude,0.17
+T5-0336,misaligned (labse_C6_C7 < 0.3),exclude,0.02
+T5-0337,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0338,misaligned (labse_C6_C7 < 0.3),exclude,0.17
+T5-0339,misaligned (labse_C6_C7 < 0.3),exclude,0.22
+T5-0340,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0341,misaligned (labse_C6_C7 < 0.3),exclude,0.03
+T5-0342,misaligned (labse_C6_C7 < 0.3),exclude,0.11
+T5-0343,misaligned (labse_C6_C7 < 0.3),exclude,0.08
+T5-0344,misaligned (labse_C6_C7 < 0.3),exclude,0.25
+T5-0345,misaligned (labse_C6_C7 < 0.3),exclude,0.13
+T5-0346,misaligned (labse_C6_C7 < 0.3),exclude,0.01
+T5-0347,misaligned (labse_C6_C7 < 0.3),exclude,0.01
+T5-0348,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0349,misaligned (labse_C6_C7 < 0.3),exclude,0.17
+T5-0350,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0351,misaligned (labse_C6_C7 < 0.3),exclude,0.20
+T5-0352,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0353,misaligned (labse_C6_C7 < 0.3),exclude,0.15
+T5-0354,misaligned (labse_C6_C7 < 0.3),exclude,0.06
+T5-0355,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0356,misaligned (labse_C6_C7 < 0.3),exclude,0.07
+T5-0357,misaligned (labse_C6_C7 < 0.3),exclude,0.17
+T5-0358,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0359,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0360,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0361,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0362,misaligned (labse_C6_C7 < 0.3),exclude,0.25
+T5-0363,misaligned (labse_C6_C7 < 0.3),exclude,0.26
+T5-0364,misaligned (labse_C6_C7 < 0.3),exclude,0.05
+T5-0365,misaligned (labse_C6_C7 < 0.3),exclude,0.09
+T5-0366,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0367,misaligned (labse_C6_C7 < 0.3),exclude,0.08
+T5-0368,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0369,misaligned (labse_C6_C7 < 0.3),exclude,0.05
+T5-0370,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0371,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0373,misaligned (labse_C6_C7 < 0.3),exclude,0.24
+T5-0375,misaligned (labse_C6_C7 < 0.3),exclude,0.00
+T5-0376,misaligned (labse_C6_C7 < 0.3),exclude,0.24
+T5-0377,misaligned (labse_C6_C7 < 0.3),exclude,0.26
+T5-0378,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0379,misaligned (labse_C6_C7 < 0.3),exclude,0.15
+T5-0380,misaligned (labse_C6_C7 < 0.3),exclude,-0.01
+T5-0381,misaligned (labse_C6_C7 < 0.3),exclude,0.27
+T5-0383,misaligned (labse_C6_C7 < 0.3),exclude,0.25
+T5-0384,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0385,misaligned (labse_C6_C7 < 0.3),exclude,0.21
+T5-0386,misaligned (labse_C6_C7 < 0.3),exclude,0.13
+T5-0387,misaligned (labse_C6_C7 < 0.3),exclude,0.30
+T5-0388,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0389,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0390,misaligned (labse_C6_C7 < 0.3),exclude,0.07
+T5-0391,misaligned (labse_C6_C7 < 0.3),exclude,0.03
+T5-0392,misaligned (labse_C6_C7 < 0.3),exclude,0.16
+T5-0393,misaligned (labse_C6_C7 < 0.3),exclude,0.14
+T5-0394,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0395,misaligned (labse_C6_C7 < 0.3),exclude,0.02
+T5-0396,misaligned (labse_C6_C7 < 0.3),exclude,0.13
+T5-0397,misaligned (labse_C6_C7 < 0.3),exclude,0.27
+T5-0398,misaligned (labse_C6_C7 < 0.3),exclude,0.19
+T5-0399,misaligned (labse_C6_C7 < 0.3),exclude,0.18
+T5-0400,misaligned (labse_C6_C7 < 0.3),exclude,0.23
+T5-0401,misaligned (labse_C6_C7 < 0.3),exclude,0.22
+T5-0728,misaligned (labse_C6_C7 < 0.3),exclude,0.26
+T5-0998,misaligned (labse_C6_C7 < 0.3),exclude,0.27
+T5-0999,misaligned (labse_C6_C7 < 0.3),exclude,0.28
+T5-1000,misaligned (labse_C6_C7 < 0.3),exclude,0.29
+T5-1001,misaligned (labse_C6_C7 < 0.3),exclude,0.19
+T2-0134,misaligned (rec_C7_C6 < 0.25),exclude,0.13
+T2-0260,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T2-0442,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T2-0600,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T2-0821,misaligned (rec_C7_C6 < 0.25),exclude,0.20
+T2-0822,misaligned (rec_C7_C6 < 0.25),exclude,0.17
+T2-0827,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T2-0842,misaligned (rec_C7_C6 < 0.25),exclude,0.20
+T2-0889,misaligned (rec_C7_C6 < 0.25),exclude,0.20
+T5-0301,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0302,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0303,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0304,misaligned (rec_C7_C6 < 0.25),exclude,0.12
+T5-0305,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0306,misaligned (rec_C7_C6 < 0.25),exclude,0.07
+T5-0307,misaligned (rec_C7_C6 < 0.25),exclude,0.05
+T5-0308,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0309,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0310,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0311,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0312,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0313,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0314,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0315,misaligned (rec_C7_C6 < 0.25),exclude,0.17
+T5-0316,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0318,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0319,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0320,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0321,misaligned (rec_C7_C6 < 0.25),exclude,0.05
+T5-0322,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0323,misaligned (rec_C7_C6 < 0.25),exclude,0.05
+T5-0324,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0325,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0326,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0327,misaligned (rec_C7_C6 < 0.25),exclude,0.08
+T5-0328,misaligned (rec_C7_C6 < 0.25),exclude,0.07
+T5-0329,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0330,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0331,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0332,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0333,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0334,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0335,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0336,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0337,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0338,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0339,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0340,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0341,misaligned (rec_C7_C6 < 0.25),exclude,0.14
+T5-0342,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0343,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0344,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0345,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0346,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0347,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0348,misaligned (rec_C7_C6 < 0.25),exclude,0.07
+T5-0349,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0350,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0351,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0352,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0353,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0354,misaligned (rec_C7_C6 < 0.25),exclude,0.05
+T5-0355,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0356,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0357,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0358,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0359,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0360,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0361,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0362,misaligned (rec_C7_C6 < 0.25),exclude,0.14
+T5-0363,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0364,misaligned (rec_C7_C6 < 0.25),exclude,0.09
+T5-0365,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0366,misaligned (rec_C7_C6 < 0.25),exclude,0.06
+T5-0367,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0368,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0369,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0370,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0371,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0372,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0373,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0374,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0375,misaligned (rec_C7_C6 < 0.25),exclude,0.05
+T5-0376,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0377,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0378,misaligned (rec_C7_C6 < 0.25),exclude,0.12
+T5-0379,misaligned (rec_C7_C6 < 0.25),exclude,0.09
+T5-0380,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0381,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0382,misaligned (rec_C7_C6 < 0.25),exclude,0.05
+T5-0383,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0384,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0385,misaligned (rec_C7_C6 < 0.25),exclude,0.06
+T5-0386,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0387,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0388,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0389,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0390,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0391,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0392,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0393,misaligned (rec_C7_C6 < 0.25),exclude,0.09
+T5-0394,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0395,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0396,misaligned (rec_C7_C6 < 0.25),exclude,0.04
+T5-0397,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0398,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0399,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0400,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0401,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0998,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-0999,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-1000,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T5-1001,misaligned (rec_C7_C6 < 0.25),exclude,0.00
+T1-0759,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T1-0760,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T2-0442,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T2-0611,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T2-0662,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T2-0675,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T2-0715,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T2-0763,misaligned (rec_C9_C8 < 0.25),exclude,0.20
+T2-0821,misaligned (rec_C9_C8 < 0.25),exclude,0.14
+T2-0822,misaligned (rec_C9_C8 < 0.25),exclude,0.14
+T2-0827,misaligned (rec_C9_C8 < 0.25),exclude,0.17
+T2-0838,misaligned (rec_C9_C8 < 0.25),exclude,0.20
+T2-0842,misaligned (rec_C9_C8 < 0.25),exclude,0.14
+T2-0848,misaligned (rec_C9_C8 < 0.25),exclude,0.20
+T2-0849,misaligned (rec_C9_C8 < 0.25),exclude,0.20
+T2-0874,misaligned (rec_C9_C8 < 0.25),exclude,0.17
+T2-0876,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T2-0889,misaligned (rec_C9_C8 < 0.25),exclude,0.14
+T5-0240,misaligned (rec_C9_C8 < 0.25),exclude,0.20
+T5-0301,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0302,misaligned (rec_C9_C8 < 0.25),exclude,0.08
+T5-0303,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0304,misaligned (rec_C9_C8 < 0.25),exclude,0.12
+T5-0305,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0306,misaligned (rec_C9_C8 < 0.25),exclude,0.06
+T5-0307,misaligned (rec_C9_C8 < 0.25),exclude,0.05
+T5-0308,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0309,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0310,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0311,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0312,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0313,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0314,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0315,misaligned (rec_C9_C8 < 0.25),exclude,0.17
+T5-0316,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0318,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0319,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0320,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0321,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0322,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0323,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0324,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0325,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0326,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0327,misaligned (rec_C9_C8 < 0.25),exclude,0.08
+T5-0328,misaligned (rec_C9_C8 < 0.25),exclude,0.07
+T5-0329,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0330,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0331,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0332,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0333,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0334,misaligned (rec_C9_C8 < 0.25),exclude,0.08
+T5-0335,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0336,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0337,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0338,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0339,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0340,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0341,misaligned (rec_C9_C8 < 0.25),exclude,0.14
+T5-0342,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0343,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0344,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0345,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0346,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0347,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0348,misaligned (rec_C9_C8 < 0.25),exclude,0.07
+T5-0349,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0350,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0351,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0352,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0353,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0354,misaligned (rec_C9_C8 < 0.25),exclude,0.05
+T5-0355,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0356,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0357,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0358,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0359,misaligned (rec_C9_C8 < 0.25),exclude,0.11
+T5-0361,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0362,misaligned (rec_C9_C8 < 0.25),exclude,0.14
+T5-0363,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0364,misaligned (rec_C9_C8 < 0.25),exclude,0.09
+T5-0365,misaligned (rec_C9_C8 < 0.25),exclude,0.08
+T5-0366,misaligned (rec_C9_C8 < 0.25),exclude,0.11
+T5-0367,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0368,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0369,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0370,misaligned (rec_C9_C8 < 0.25),exclude,0.09
+T5-0371,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0372,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0373,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0374,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0375,misaligned (rec_C9_C8 < 0.25),exclude,0.05
+T5-0376,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0377,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0378,misaligned (rec_C9_C8 < 0.25),exclude,0.10
+T5-0379,misaligned (rec_C9_C8 < 0.25),exclude,0.09
+T5-0380,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0381,misaligned (rec_C9_C8 < 0.25),exclude,0.05
+T5-0382,misaligned (rec_C9_C8 < 0.25),exclude,0.05
+T5-0383,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0384,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0385,misaligned (rec_C9_C8 < 0.25),exclude,0.12
+T5-0386,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0387,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0388,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0389,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0390,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0391,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0392,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0393,misaligned (rec_C9_C8 < 0.25),exclude,0.08
+T5-0394,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0395,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0396,misaligned (rec_C9_C8 < 0.25),exclude,0.04
+T5-0397,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0398,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0399,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0400,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0401,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0998,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-0999,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-1000,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T5-1001,misaligned (rec_C9_C8 < 0.25),exclude,0.00
+T1-0924,foreign-script / garbled chars in C1,exclude,छटेो
+T1-0999,foreign-script / garbled chars in C1,exclude,ب
+T2-0134,foreign-script / garbled chars in C1,exclude,ตน
+T2-0243,foreign-script / garbled chars in C1,exclude,ਕ
+T2-0245,foreign-script / garbled chars in C1,exclude,رگ
+T2-0405,foreign-script / garbled chars in C1,exclude,و
+T2-0439,foreign-script / garbled chars in C1,exclude,कटै्
+T2-0513,foreign-script / garbled chars in C1,exclude,ل
+T3-0214,foreign-script / garbled chars in C1,exclude,·
+T3-0377,foreign-script / garbled chars in C1,exclude,աիյն
+T3-0394,foreign-script / garbled chars in C1,exclude,ता
+T3-0590,foreign-script / garbled chars in C1,exclude,ो
+T3-0754,foreign-script / garbled chars in C1,exclude,कि
+T4-0057,foreign-script / garbled chars in C1,exclude,परषु
+T4-0173,foreign-script / garbled chars in C1,exclude,تسه
+T4-0458,foreign-script / garbled chars in C1,exclude,امن
+T4-0473,foreign-script / garbled chars in C1,exclude,ತಿ
+T4-0892,foreign-script / garbled chars in C1,exclude,°
+T5-0202,foreign-script / garbled chars in C1,exclude,رو
+T5-0276,foreign-script / garbled chars in C1,exclude,रो
+T5-0417,foreign-script / garbled chars in C1,exclude,°
+T5-0535,foreign-script / garbled chars in C1,exclude,ɕ
+T5-0728,foreign-script / garbled chars in C1,exclude,†
+T5-0960,foreign-script / garbled chars in C1,exclude,±ǔ†
+T3-0214,foreign-script / garbled chars in C4,exclude,·
+T3-0636,foreign-script / garbled chars in C4,exclude,。
+T4-0101,foreign-script / garbled chars in C4,exclude,اتنو
+T4-0892,foreign-script / garbled chars in C4,exclude,°
+T5-0033,foreign-script / garbled chars in C4,exclude,。
+T5-0417,foreign-script / garbled chars in C4,exclude,°
+T5-0535,foreign-script / garbled chars in C4,exclude,ɕ
+T3-0214,foreign-script / garbled chars in C6,exclude,·
+T4-0892,foreign-script / garbled chars in C6,exclude,°
+T5-0417,foreign-script / garbled chars in C6,exclude,°
+T5-0535,foreign-script / garbled chars in C6,exclude,ɕ
+T5-0728,foreign-script / garbled chars in C6,exclude,†
+T3-0214,foreign-script / garbled chars in C7,exclude,·
+T4-0892,foreign-script / garbled chars in C7,exclude,°
+T5-0417,foreign-script / garbled chars in C7,exclude,°
+T5-0535,foreign-script / garbled chars in C7,exclude,ɕ
+T5-0643,foreign-script / garbled chars in C7,exclude,اکی
+T5-0670,foreign-script / garbled chars in C7,exclude,。
+T1-0130,no English word in C7,exclude,
+T1-0168,no English word in C7,exclude,
+T1-0720,no English word in C7,exclude,
+T1-0811,no English word in C7,exclude,
+T1-0935,no English word in C7,exclude,
+T1-0943,no English word in C7,exclude,
+T1-0944,no English word in C7,exclude,
+T1-0948,no English word in C7,exclude,
+T1-0961,no English word in C7,exclude,
+T1-0966,no English word in C7,exclude,
+T1-0971,no English word in C7,exclude,
+T1-0972,no English word in C7,exclude,
+T1-0999,no English word in C7,exclude,
+T1-0735,exact duplicate within tier,exclude,
+T1-0737,exact duplicate within tier,exclude,
+T1-0738,exact duplicate within tier,exclude,
+T1-0739,exact duplicate within tier,exclude,
+T1-0749,exact duplicate within tier,exclude,
+T1-0765,exact duplicate within tier,exclude,
+T1-0771,exact duplicate within tier,exclude,
+T1-0773,exact duplicate within tier,exclude,
+T1-0779,exact duplicate within tier,exclude,
+T1-0792,exact duplicate within tier,exclude,
+T1-0800,exact duplicate within tier,exclude,
+T1-0802,exact duplicate within tier,exclude,
+T1-0806,exact duplicate within tier,exclude,
+T1-0808,exact duplicate within tier,exclude,
+T1-0820,exact duplicate within tier,exclude,
+T1-0823,exact duplicate within tier,exclude,
+T1-0828,exact duplicate within tier,exclude,
+T1-0856,exact duplicate within tier,exclude,
+T1-0872,exact duplicate within tier,exclude,
+T1-0888,exact duplicate within tier,exclude,
+T1-0893,exact duplicate within tier,exclude,
+T1-0894,exact duplicate within tier,exclude,
+T1-0897,exact duplicate within tier,exclude,
+T1-0898,exact duplicate within tier,exclude,
+T1-0942,exact duplicate within tier,exclude,
+T1-0992,exact duplicate within tier,exclude,
+T2-0838,exact duplicate within tier,exclude,
+T2-0839,exact duplicate within tier,exclude,
+T2-0873,exact duplicate within tier,exclude,
+T2-0934,exact duplicate within tier,exclude,
+T2-0970,exact duplicate within tier,exclude,
+T2-0983,exact duplicate within tier,exclude,
+T4-0828,exact duplicate within tier,exclude,
+T4-0988,exact duplicate within tier,exclude,

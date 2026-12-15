@@ -1,0 +1,114 @@
+{
+  "raw_rows": 5000,
+  "curated_rows": 4791,
+  "excluded_rows": 209,
+  "repairs": {
+    "C7/C9 swapped": 272
+  },
+  "exclusions": {
+    "empty C6": 1,
+    "misaligned (labse_C1_C4 < 0.3)": 2,
+    "misaligned (labse_C1_C5 < 0.35)": 9,
+    "misaligned (labse_C1_C6 < 0.3)": 99,
+    "misaligned (labse_C6_C7 < 0.3)": 103,
+    "misaligned (rec_C7_C6 < 0.25)": 113,
+    "misaligned (rec_C9_C8 < 0.25)": 122,
+    "foreign-script / garbled chars in C1": 24,
+    "foreign-script / garbled chars in C4": 7,
+    "foreign-script / garbled chars in C6": 5,
+    "foreign-script / garbled chars in C7": 6,
+    "no English word in C7": 13,
+    "exact duplicate within tier": 34
+  },
+  "split_sizes": {
+    "train": 3590,
+    "test": 955,
+    "dev": 246,
+    "excluded": 209
+  },
+  "split_by_tier": {
+    "dev": {
+      "1": 50,
+      "2": 46,
+      "3": 64,
+      "4": 47,
+      "5": 39
+    },
+    "excluded": {
+      "1": 45,
+      "2": 33,
+      "3": 6,
+      "4": 9,
+      "5": 116
+    },
+    "test": {
+      "1": 186,
+      "2": 178,
+      "3": 199,
+      "4": 219,
+      "5": 173
+    },
+    "train": {
+      "1": 719,
+      "2": 743,
+      "3": 731,
+      "4": 725,
+      "5": 672
+    }
+  },
+  "tier_vs_measured_count_agreement": 0.9983302024629513,
+  "measured_en_by_tier": {
+    "1": 1.001,
+    "2": 2.0,
+    "3": 3.001,
+    "4": 4.002,
+    "5": 5.0
+  },
+  "c3_realises_c4_english": 0.9860154456272177,
+  "ratio_bin_counts": {
+    "1–20%": 2119,
+    "21–40%": 1762,
+    "41–60%": 683,
+    "60%+": 227
+  },
+  "tier_ratio_crosstab": {
+    "1–20%": {
+      "1": 790,
+      "2": 400,
+      "3": 423,
+      "4": 292,
+      "5": 214
+    },
+    "21–40%": {
+      "1": 163,
+      "2": 431,
+      "3": 339,
+      "4": 431,
+      "5": 398
+    },
+    "41–60%": {
+      "1": 1,
+      "2": 84,
+      "3": 212,
+      "4": 180,
+      "5": 206
+    },
+    "60%+": {
+      "1": 1,
+      "2": 52,
+      "3": 20,
+      "4": 88,
+      "5": 66
+    }
+  },
+  "multi_tier_sentences": 324,
+  "loanword_share": 0.022512097622554177,
+  "thresholds": {
+    "labse_C1_C4": 0.3,
+    "labse_C1_C5": 0.35,
+    "labse_C1_C6": 0.3,
+    "labse_C6_C7": 0.3,
+    "rec_C7_C6": 0.25,
+    "rec_C9_C8": 0.25
+  }
+}
