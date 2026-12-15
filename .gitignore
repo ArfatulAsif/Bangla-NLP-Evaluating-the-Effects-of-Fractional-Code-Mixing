@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# model checkpoints are written to $CODEMIX_CKPT_DIR (outside the repo); never commit weights
+*.safetensors
+*.bin
+*.pt
+modeling/checkpoints/

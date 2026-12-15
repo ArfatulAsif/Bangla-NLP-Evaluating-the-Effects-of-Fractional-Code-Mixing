@@ -1,0 +1,75 @@
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+`torch_dtype` is deprecated! Use `dtype` instead!
+[banglat5/multiview] train pairs=50,260 (3590 sentences x 14 directions); dev pairs=984
+params: trainable 247.6M / total 247.6M
+step   100 loss 9.788 lr 5.05e-04 1.16 it/s peak 4.71 GiB eta 41.6 min
+step   200 loss 4.795 lr 1.00e-03 0.85 it/s peak 4.86 GiB eta 55.1 min
+step   300 loss 3.402 lr 9.64e-04 0.77 it/s peak 4.86 GiB eta 58.2 min
+step   400 loss 2.797 lr 9.29e-04 0.76 it/s peak 4.86 GiB eta 56.8 min
+step   500 loss 2.440 lr 8.93e-04 0.79 it/s peak 4.86 GiB eta 52.7 min
+  [eval] step 500 dev_loss 1.295 dev chrF++ 62.89 {'C3->C6': 48.15237392724112, 'C4->C7': 74.36379231683411, 'C3->C9': 67.09947480866121, 'C2->C8': 61.95406790176195}
+step   600 loss 2.347 lr 8.57e-04 0.79 it/s peak 4.89 GiB eta 50.8 min
+step   700 loss 2.159 lr 8.21e-04 0.82 it/s peak 4.89 GiB eta 46.8 min
+step   800 loss 2.105 lr 7.86e-04 0.85 it/s peak 4.89 GiB eta 43.3 min
+step   900 loss 2.024 lr 7.50e-04 0.85 it/s peak 4.89 GiB eta 40.9 min
+step  1000 loss 1.924 lr 7.14e-04 0.87 it/s peak 4.89 GiB eta 38.5 min
+  [eval] step 1000 dev_loss 1.109 dev chrF++ 68.99 {'C3->C6': 56.92568841163713, 'C4->C7': 84.24618765100537, 'C3->C9': 70.5976359535007, 'C2->C8': 64.20647839823343}
+step  1100 loss 1.853 lr 6.79e-04 0.87 it/s peak 4.89 GiB eta 36.3 min
+step  1200 loss 1.798 lr 6.43e-04 0.89 it/s peak 4.89 GiB eta 33.6 min
+step  1300 loss 1.753 lr 6.07e-04 0.90 it/s peak 5.10 GiB eta 31.4 min
+step  1400 loss 1.668 lr 5.71e-04 0.91 it/s peak 5.10 GiB eta 29.2 min
+step  1500 loss 1.564 lr 5.36e-04 0.93 it/s peak 5.10 GiB eta 27.0 min
+  [eval] step 1500 dev_loss 1.039 dev chrF++ 70.35 {'C3->C6': 57.66528061386757, 'C4->C7': 85.24492389879677, 'C3->C9': 72.24157033500038, 'C2->C8': 66.25786602251534}
+step  1600 loss 1.507 lr 5.00e-04 0.93 it/s peak 5.10 GiB eta 25.1 min
+step  1700 loss 1.597 lr 4.64e-04 0.94 it/s peak 5.15 GiB eta 23.1 min
+step  1800 loss 1.468 lr 4.29e-04 0.95 it/s peak 5.15 GiB eta 21.1 min
+step  1900 loss 1.448 lr 3.93e-04 0.96 it/s peak 5.15 GiB eta 19.2 min
+step  2000 loss 1.393 lr 3.57e-04 0.96 it/s peak 5.15 GiB eta 17.4 min
+  [eval] step 2000 dev_loss 0.993 dev chrF++ 71.99 {'C3->C6': 61.434626683617275, 'C4->C7': 85.53253806370884, 'C3->C9': 72.95959439032438, 'C2->C8': 68.04312508519287}
+step  2100 loss 1.394 lr 3.21e-04 0.95 it/s peak 5.15 GiB eta 15.7 min
+step  2200 loss 1.412 lr 2.86e-04 0.95 it/s peak 5.15 GiB eta 14.1 min
+step  2300 loss 1.380 lr 2.50e-04 0.95 it/s peak 5.15 GiB eta 12.2 min
+step  2400 loss 1.294 lr 2.14e-04 0.96 it/s peak 5.15 GiB eta 10.5 min
+step  2500 loss 1.307 lr 1.79e-04 0.96 it/s peak 5.15 GiB eta 8.7 min
+  [eval] step 2500 dev_loss 0.963 dev chrF++ 71.29 {'C3->C6': 59.67552464306471, 'C4->C7': 84.62492772600979, 'C3->C9': 73.73124567640966, 'C2->C8': 67.12182665996103}
+step  2600 loss 1.308 lr 1.43e-04 0.96 it/s peak 5.15 GiB eta 7.0 min
+step  2700 loss 1.304 lr 1.07e-04 0.96 it/s peak 5.15 GiB eta 5.2 min
+step  2800 loss 1.252 lr 7.14e-05 0.97 it/s peak 5.15 GiB eta 3.4 min
+step  2900 loss 1.326 lr 5.00e-05 0.97 it/s peak 5.15 GiB eta 1.7 min
+step  3000 loss 1.244 lr 5.00e-05 0.97 it/s peak 5.15 GiB eta 0.0 min
+  [eval] step 3000 dev_loss 0.959 dev chrF++ 71.75 {'C3->C6': 60.49224139416046, 'C4->C7': 84.71016931259553, 'C3->C9': 74.0387253617512, 'C2->C8': 67.74615779246241}
+{
+  "model": "banglat5",
+  "run": "multiview",
+  "hf_id": "csebuetnlp/banglat5",
+  "display": "BanglaT5 (full FT)",
+  "directions": [
+    "C1->C6",
+    "C1->C8",
+    "C2->C6",
+    "C2->C8",
+    "C3->C6",
+    "C3->C7",
+    "C3->C8",
+    "C3->C9",
+    "C4->C6",
+    "C4->C7",
+    "C4->C8",
+    "C4->C9",
+    "C5->C6",
+    "C5->C8"
+  ],
+  "train_sentences": 3590,
+  "train_pairs": 50260,
+  "steps": 3000,
+  "batch_size": 8,
+  "grad_accum": 2,
+  "epochs_over_pairs": 0.955033824114604,
+  "trainable_params": 247577856,
+  "total_params": 247577856,
+  "best_dev_chrf": 71.99247105571084,
+  "best_step": 2000,
+  "train_minutes": 51.5748307744662,
+  "peak_gpu_gib": 5.150564670562744,
+  "checkpoint": "C:\\Users\\redwa\\codemix_checkpoints\\banglat5__multiview\\best"
+}

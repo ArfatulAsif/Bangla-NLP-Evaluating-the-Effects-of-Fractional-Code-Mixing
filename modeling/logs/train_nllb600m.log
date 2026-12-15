@@ -2,3 +2,73 @@
 [nllb600m/multiview] train pairs=50,260 (3590 sentences x 14 directions); dev pairs=984
 params: trainable 17.3M / total 632.4M
 step   100 loss 3.939 lr 2.53e-04 1.87 it/s peak 4.48 GiB eta 25.9 min
+step   200 loss 3.084 lr 5.00e-04 1.84 it/s peak 4.51 GiB eta 25.4 min
+step   300 loss 2.756 lr 4.82e-04 1.63 it/s peak 4.51 GiB eta 27.7 min
+step   400 loss 2.569 lr 4.64e-04 1.55 it/s peak 4.51 GiB eta 27.9 min
+step   500 loss 2.300 lr 4.46e-04 1.49 it/s peak 4.51 GiB eta 27.9 min
+  [eval] step 500 dev_loss 1.493 dev chrF++ 57.12 {'C3->C6': 37.5350068912908, 'C4->C7': 65.32483473413049, 'C3->C9': 63.001399497929114, 'C2->C8': 62.63426648464855}
+step   600 loss 2.284 lr 4.29e-04 1.22 it/s peak 4.51 GiB eta 32.8 min
+step   700 loss 2.134 lr 4.11e-04 1.20 it/s peak 4.51 GiB eta 31.9 min
+step   800 loss 2.092 lr 3.93e-04 1.25 it/s peak 4.51 GiB eta 29.3 min
+step   900 loss 2.022 lr 3.75e-04 1.29 it/s peak 4.51 GiB eta 27.1 min
+step  1000 loss 1.925 lr 3.57e-04 1.34 it/s peak 4.51 GiB eta 25.0 min
+  [eval] step 1000 dev_loss 1.217 dev chrF++ 66.12 {'C3->C6': 49.75628964428285, 'C4->C7': 83.2106255771805, 'C3->C9': 69.22316288038127, 'C2->C8': 62.281401803576564}
+step  1100 loss 1.884 lr 3.39e-04 1.32 it/s peak 4.51 GiB eta 24.1 min
+step  1200 loss 1.876 lr 3.21e-04 1.35 it/s peak 4.51 GiB eta 22.1 min
+step  1300 loss 1.822 lr 3.04e-04 1.39 it/s peak 4.56 GiB eta 20.4 min
+step  1400 loss 1.756 lr 2.86e-04 1.42 it/s peak 4.56 GiB eta 18.8 min
+step  1500 loss 1.662 lr 2.68e-04 1.44 it/s peak 4.56 GiB eta 17.4 min
+  [eval] step 1500 dev_loss 1.135 dev chrF++ 67.83 {'C3->C6': 54.59566618623023, 'C4->C7': 82.31092590642346, 'C3->C9': 69.7817143443088, 'C2->C8': 64.63823024157442}
+step  1600 loss 1.609 lr 2.50e-04 1.42 it/s peak 4.56 GiB eta 16.5 min
+step  1700 loss 1.720 lr 2.32e-04 1.44 it/s peak 4.58 GiB eta 15.0 min
+step  1800 loss 1.584 lr 2.14e-04 1.46 it/s peak 4.58 GiB eta 13.7 min
+step  1900 loss 1.526 lr 1.96e-04 1.48 it/s peak 4.58 GiB eta 12.4 min
+step  2000 loss 1.511 lr 1.79e-04 1.50 it/s peak 4.58 GiB eta 11.1 min
+  [eval] step 2000 dev_loss 1.065 dev chrF++ 68.34 {'C3->C6': 53.70435933784409, 'C4->C7': 83.46019775868537, 'C3->C9': 71.25739951783756, 'C2->C8': 64.94207962946244}
+step  2100 loss 1.472 lr 1.61e-04 1.47 it/s peak 4.58 GiB eta 10.2 min
+step  2200 loss 1.552 lr 1.43e-04 1.48 it/s peak 4.58 GiB eta 9.0 min
+step  2300 loss 1.536 lr 1.25e-04 1.50 it/s peak 4.58 GiB eta 7.8 min
+step  2400 loss 1.405 lr 1.07e-04 1.51 it/s peak 4.58 GiB eta 6.6 min
+step  2500 loss 1.426 lr 8.93e-05 1.53 it/s peak 4.58 GiB eta 5.5 min
+  [eval] step 2500 dev_loss 1.036 dev chrF++ 69.22 {'C3->C6': 56.19458898562327, 'C4->C7': 84.54488985339508, 'C3->C9': 71.73284691590882, 'C2->C8': 64.41494621986914}
+step  2600 loss 1.441 lr 7.14e-05 1.51 it/s peak 4.58 GiB eta 4.4 min
+step  2700 loss 1.434 lr 5.36e-05 1.52 it/s peak 4.58 GiB eta 3.3 min
+step  2800 loss 1.365 lr 3.57e-05 1.53 it/s peak 4.58 GiB eta 2.2 min
+step  2900 loss 1.463 lr 2.50e-05 1.54 it/s peak 4.58 GiB eta 1.1 min
+step  3000 loss 1.394 lr 2.50e-05 1.55 it/s peak 4.58 GiB eta 0.0 min
+  [eval] step 3000 dev_loss 1.016 dev chrF++ 69.01 {'C3->C6': 56.00080758112919, 'C4->C7': 83.7395452254209, 'C3->C9': 71.63808554423508, 'C2->C8': 64.65549225180098}
+{
+  "model": "nllb600m",
+  "run": "multiview",
+  "hf_id": "facebook/nllb-200-distilled-600M",
+  "display": "NLLB-200 600M (LoRA)",
+  "directions": [
+    "C1->C6",
+    "C1->C8",
+    "C2->C6",
+    "C2->C8",
+    "C3->C6",
+    "C3->C7",
+    "C3->C8",
+    "C3->C9",
+    "C4->C6",
+    "C4->C7",
+    "C4->C8",
+    "C4->C9",
+    "C5->C6",
+    "C5->C8"
+  ],
+  "train_sentences": 3590,
+  "train_pairs": 50260,
+  "steps": 3000,
+  "batch_size": 8,
+  "grad_accum": 2,
+  "epochs_over_pairs": 0.955033824114604,
+  "trainable_params": 17301504,
+  "total_params": 632375296,
+  "best_dev_chrf": 69.22181799369908,
+  "best_step": 2500,
+  "train_minutes": 32.77358524401983,
+  "peak_gpu_gib": 4.579375743865967,
+  "checkpoint": "C:\\Users\\redwa\\codemix_checkpoints\\nllb600m__multiview\\best"
+}

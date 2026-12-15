@@ -1,0 +1,16 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+nllb600m C1->C6: 955 sentences in 37.7s
+nllb600m C1->C8: 955 sentences in 36.7s
+nllb600m C2->C6: 955 sentences in 41.6s
+nllb600m C2->C8: 955 sentences in 35.3s
+nllb600m C3->C6: 955 sentences in 38.4s
+nllb600m C3->C7: 955 sentences in 37.7s
+nllb600m C3->C8: 955 sentences in 36.3s
+nllb600m C3->C9: 955 sentences in 32.6s
+nllb600m C4->C6: 955 sentences in 36.5s
+nllb600m C4->C7: 955 sentences in 34.1s
+nllb600m C4->C8: 955 sentences in 37.4s
+nllb600m C4->C9: 955 sentences in 32.9s
+nllb600m C5->C6: 955 sentences in 39.7s
+nllb600m C5->C8: 955 sentences in 48.2s
+-> C:\Users\redwa\OneDrive\Desktop\NLP code mix\Bangla-NLP-Evaluating-the-Effects-of-Fractional-Code-Mixing\inference\outputs\nllb600m__multiview\predictions.csv

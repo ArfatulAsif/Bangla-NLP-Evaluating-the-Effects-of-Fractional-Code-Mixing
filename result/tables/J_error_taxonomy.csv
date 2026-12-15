@@ -1,0 +1,375 @@
+direction,by,level,category,n,rate
+C3->C6,tier,1,untranslated English,186,0.0
+C3->C6,tier,1,Standard-Bangla leakage,186,39.784946236559136
+C3->C6,tier,1,missed dialect markers (<50%),186,46.236559139784944
+C3->C6,tier,1,wrong script,186,0.0
+C3->C6,tier,1,omission (len < 0.75×ref),186,0.5376344086021506
+C3->C6,tier,1,addition (len > 1.33×ref),186,2.6881720430107525
+C3->C6,tier,1,spelling drift (near-miss words ≥20%),186,24.731182795698924
+C3->C6,tier,1,exact match,186,10.21505376344086
+C3->C6,tier,2,untranslated English,178,0.5617977528089888
+C3->C6,tier,2,Standard-Bangla leakage,178,29.775280898876407
+C3->C6,tier,2,missed dialect markers (<50%),178,37.640449438202246
+C3->C6,tier,2,wrong script,178,0.5617977528089888
+C3->C6,tier,2,omission (len < 0.75×ref),178,0.0
+C3->C6,tier,2,addition (len > 1.33×ref),178,1.1235955056179776
+C3->C6,tier,2,spelling drift (near-miss words ≥20%),178,30.89887640449438
+C3->C6,tier,2,exact match,178,2.8089887640449436
+C3->C6,tier,3,untranslated English,199,0.0
+C3->C6,tier,3,Standard-Bangla leakage,199,25.125628140703515
+C3->C6,tier,3,missed dialect markers (<50%),199,28.643216080402013
+C3->C6,tier,3,wrong script,199,0.0
+C3->C6,tier,3,omission (len < 0.75×ref),199,0.0
+C3->C6,tier,3,addition (len > 1.33×ref),199,0.5025125628140703
+C3->C6,tier,3,spelling drift (near-miss words ≥20%),199,26.13065326633166
+C3->C6,tier,3,exact match,199,1.507537688442211
+C3->C6,tier,4,untranslated English,219,0.0
+C3->C6,tier,4,Standard-Bangla leakage,219,13.24200913242009
+C3->C6,tier,4,missed dialect markers (<50%),219,21.00456621004566
+C3->C6,tier,4,wrong script,219,0.0
+C3->C6,tier,4,omission (len < 0.75×ref),219,0.45662100456621
+C3->C6,tier,4,addition (len > 1.33×ref),219,0.45662100456621
+C3->C6,tier,4,spelling drift (near-miss words ≥20%),219,21.461187214611872
+C3->C6,tier,4,exact match,219,0.45662100456621
+C3->C6,tier,5,untranslated English,173,0.0
+C3->C6,tier,5,Standard-Bangla leakage,173,34.68208092485549
+C3->C6,tier,5,missed dialect markers (<50%),173,38.15028901734104
+C3->C6,tier,5,wrong script,173,0.0
+C3->C6,tier,5,omission (len < 0.75×ref),173,0.0
+C3->C6,tier,5,addition (len > 1.33×ref),173,1.1560693641618496
+C3->C6,tier,5,spelling drift (near-miss words ≥20%),173,27.74566473988439
+C3->C6,tier,5,exact match,173,0.0
+C3->C6,tier,All,untranslated English,955,0.10471204188481677
+C3->C6,tier,All,Standard-Bangla leakage,955,27.853403141361255
+C3->C6,tier,All,missed dialect markers (<50%),955,33.717277486910994
+C3->C6,tier,All,wrong script,955,0.10471204188481677
+C3->C6,tier,All,omission (len < 0.75×ref),955,0.20942408376963353
+C3->C6,tier,All,addition (len > 1.33×ref),955,1.1518324607329842
+C3->C6,tier,All,spelling drift (near-miss words ≥20%),955,25.968586387434556
+C3->C6,tier,All,exact match,955,2.931937172774869
+C3->C6,ratio_bin,1–20%,untranslated English,391,0.2557544757033248
+C3->C6,ratio_bin,1–20%,Standard-Bangla leakage,391,38.87468030690537
+C3->C6,ratio_bin,1–20%,missed dialect markers (<50%),391,39.38618925831202
+C3->C6,ratio_bin,1–20%,wrong script,391,0.2557544757033248
+C3->C6,ratio_bin,1–20%,omission (len < 0.75×ref),391,0.2557544757033248
+C3->C6,ratio_bin,1–20%,addition (len > 1.33×ref),391,0.7672634271099744
+C3->C6,ratio_bin,1–20%,spelling drift (near-miss words ≥20%),391,25.831202046035806
+C3->C6,ratio_bin,1–20%,exact match,391,2.813299232736573
+C3->C6,ratio_bin,21–40%,untranslated English,365,0.0
+C3->C6,ratio_bin,21–40%,Standard-Bangla leakage,365,24.93150684931507
+C3->C6,ratio_bin,21–40%,missed dialect markers (<50%),365,29.589041095890412
+C3->C6,ratio_bin,21–40%,wrong script,365,0.0
+C3->C6,ratio_bin,21–40%,omission (len < 0.75×ref),365,0.0
+C3->C6,ratio_bin,21–40%,addition (len > 1.33×ref),365,1.36986301369863
+C3->C6,ratio_bin,21–40%,spelling drift (near-miss words ≥20%),365,24.93150684931507
+C3->C6,ratio_bin,21–40%,exact match,365,2.4657534246575343
+C3->C6,ratio_bin,41–60%,untranslated English,156,0.0
+C3->C6,ratio_bin,41–60%,Standard-Bangla leakage,156,14.102564102564102
+C3->C6,ratio_bin,41–60%,missed dialect markers (<50%),156,33.97435897435898
+C3->C6,ratio_bin,41–60%,wrong script,156,0.0
+C3->C6,ratio_bin,41–60%,omission (len < 0.75×ref),156,0.0
+C3->C6,ratio_bin,41–60%,addition (len > 1.33×ref),156,1.9230769230769231
+C3->C6,ratio_bin,41–60%,spelling drift (near-miss words ≥20%),156,28.846153846153843
+C3->C6,ratio_bin,41–60%,exact match,156,3.205128205128205
+C3->C6,ratio_bin,60%+,untranslated English,43,0.0
+C3->C6,ratio_bin,60%+,Standard-Bangla leakage,43,2.3255813953488373
+C3->C6,ratio_bin,60%+,missed dialect markers (<50%),43,16.27906976744186
+C3->C6,ratio_bin,60%+,wrong script,43,0.0
+C3->C6,ratio_bin,60%+,omission (len < 0.75×ref),43,2.3255813953488373
+C3->C6,ratio_bin,60%+,addition (len > 1.33×ref),43,0.0
+C3->C6,ratio_bin,60%+,spelling drift (near-miss words ≥20%),43,25.581395348837212
+C3->C6,ratio_bin,60%+,exact match,43,6.976744186046512
+C3->C6,ratio_bin,All,untranslated English,955,0.10471204188481677
+C3->C6,ratio_bin,All,Standard-Bangla leakage,955,27.853403141361255
+C3->C6,ratio_bin,All,missed dialect markers (<50%),955,33.717277486910994
+C3->C6,ratio_bin,All,wrong script,955,0.10471204188481677
+C3->C6,ratio_bin,All,omission (len < 0.75×ref),955,0.20942408376963353
+C3->C6,ratio_bin,All,addition (len > 1.33×ref),955,1.1518324607329842
+C3->C6,ratio_bin,All,spelling drift (near-miss words ≥20%),955,25.968586387434556
+C3->C6,ratio_bin,All,exact match,955,2.931937172774869
+C3->C8,tier,1,untranslated English,186,39.784946236559136
+C3->C8,tier,1,Standard-Bangla leakage,186,66.66666666666666
+C3->C8,tier,1,missed dialect markers (<50%),186,65.05376344086021
+C3->C8,tier,1,wrong script,186,0.0
+C3->C8,tier,1,omission (len < 0.75×ref),186,1.6129032258064515
+C3->C8,tier,1,addition (len > 1.33×ref),186,4.838709677419355
+C3->C8,tier,1,spelling drift (near-miss words ≥20%),186,43.01075268817204
+C3->C8,tier,1,exact match,186,3.763440860215054
+C3->C8,tier,2,untranslated English,178,33.146067415730336
+C3->C8,tier,2,Standard-Bangla leakage,178,42.69662921348314
+C3->C8,tier,2,missed dialect markers (<50%),178,45.50561797752809
+C3->C8,tier,2,wrong script,178,0.0
+C3->C8,tier,2,omission (len < 0.75×ref),178,1.1235955056179776
+C3->C8,tier,2,addition (len > 1.33×ref),178,6.179775280898876
+C3->C8,tier,2,spelling drift (near-miss words ≥20%),178,32.58426966292135
+C3->C8,tier,2,exact match,178,0.0
+C3->C8,tier,3,untranslated English,199,43.21608040201005
+C3->C8,tier,3,Standard-Bangla leakage,199,65.32663316582915
+C3->C8,tier,3,missed dialect markers (<50%),199,50.25125628140703
+C3->C8,tier,3,wrong script,199,0.0
+C3->C8,tier,3,omission (len < 0.75×ref),199,0.0
+C3->C8,tier,3,addition (len > 1.33×ref),199,1.507537688442211
+C3->C8,tier,3,spelling drift (near-miss words ≥20%),199,41.20603015075377
+C3->C8,tier,3,exact match,199,0.0
+C3->C8,tier,4,untranslated English,219,63.013698630136986
+C3->C8,tier,4,Standard-Bangla leakage,219,57.077625570776256
+C3->C8,tier,4,missed dialect markers (<50%),219,39.726027397260275
+C3->C8,tier,4,wrong script,219,0.0
+C3->C8,tier,4,omission (len < 0.75×ref),219,0.0
+C3->C8,tier,4,addition (len > 1.33×ref),219,1.36986301369863
+C3->C8,tier,4,spelling drift (near-miss words ≥20%),219,26.027397260273972
+C3->C8,tier,4,exact match,219,0.0
+C3->C8,tier,5,untranslated English,173,64.16184971098265
+C3->C8,tier,5,Standard-Bangla leakage,173,74.56647398843931
+C3->C8,tier,5,missed dialect markers (<50%),173,61.27167630057804
+C3->C8,tier,5,wrong script,173,0.0
+C3->C8,tier,5,omission (len < 0.75×ref),173,0.5780346820809248
+C3->C8,tier,5,addition (len > 1.33×ref),173,1.7341040462427744
+C3->C8,tier,5,spelling drift (near-miss words ≥20%),173,35.26011560693642
+C3->C8,tier,5,exact match,173,0.0
+C3->C8,tier,All,untranslated English,955,49.00523560209424
+C3->C8,tier,All,Standard-Bangla leakage,955,61.15183246073298
+C3->C8,tier,All,missed dialect markers (<50%),955,51.832460732984295
+C3->C8,tier,All,wrong script,955,0.0
+C3->C8,tier,All,omission (len < 0.75×ref),955,0.6282722513089005
+C3->C8,tier,All,addition (len > 1.33×ref),955,3.0366492146596857
+C3->C8,tier,All,spelling drift (near-miss words ≥20%),955,35.39267015706806
+C3->C8,tier,All,exact match,955,0.7329842931937173
+C3->C8,ratio_bin,1–20%,untranslated English,391,45.78005115089514
+C3->C8,ratio_bin,1–20%,Standard-Bangla leakage,391,79.28388746803068
+C3->C8,ratio_bin,1–20%,missed dialect markers (<50%),391,61.38107416879796
+C3->C8,ratio_bin,1–20%,wrong script,391,0.0
+C3->C8,ratio_bin,1–20%,omission (len < 0.75×ref),391,0.2557544757033248
+C3->C8,ratio_bin,1–20%,addition (len > 1.33×ref),391,1.278772378516624
+C3->C8,ratio_bin,1–20%,spelling drift (near-miss words ≥20%),391,38.61892583120204
+C3->C8,ratio_bin,1–20%,exact match,391,1.0230179028132993
+C3->C8,ratio_bin,21–40%,untranslated English,365,50.136986301369866
+C3->C8,ratio_bin,21–40%,Standard-Bangla leakage,365,58.63013698630137
+C3->C8,ratio_bin,21–40%,missed dialect markers (<50%),365,48.76712328767123
+C3->C8,ratio_bin,21–40%,wrong script,365,0.0
+C3->C8,ratio_bin,21–40%,omission (len < 0.75×ref),365,0.821917808219178
+C3->C8,ratio_bin,21–40%,addition (len > 1.33×ref),365,3.287671232876712
+C3->C8,ratio_bin,21–40%,spelling drift (near-miss words ≥20%),365,35.342465753424655
+C3->C8,ratio_bin,21–40%,exact match,365,0.821917808219178
+C3->C8,ratio_bin,41–60%,untranslated English,156,53.205128205128204
+C3->C8,ratio_bin,41–60%,Standard-Bangla leakage,156,32.69230769230769
+C3->C8,ratio_bin,41–60%,missed dialect markers (<50%),156,42.94871794871795
+C3->C8,ratio_bin,41–60%,wrong script,156,0.0
+C3->C8,ratio_bin,41–60%,omission (len < 0.75×ref),156,0.641025641025641
+C3->C8,ratio_bin,41–60%,addition (len > 1.33×ref),156,6.41025641025641
+C3->C8,ratio_bin,41–60%,spelling drift (near-miss words ≥20%),156,32.05128205128205
+C3->C8,ratio_bin,41–60%,exact match,156,0.0
+C3->C8,ratio_bin,60%+,untranslated English,43,53.48837209302325
+C3->C8,ratio_bin,60%+,Standard-Bangla leakage,43,20.930232558139537
+C3->C8,ratio_bin,60%+,missed dialect markers (<50%),43,23.25581395348837
+C3->C8,ratio_bin,60%+,wrong script,43,0.0
+C3->C8,ratio_bin,60%+,omission (len < 0.75×ref),43,2.3255813953488373
+C3->C8,ratio_bin,60%+,addition (len > 1.33×ref),43,4.651162790697675
+C3->C8,ratio_bin,60%+,spelling drift (near-miss words ≥20%),43,18.6046511627907
+C3->C8,ratio_bin,60%+,exact match,43,0.0
+C3->C8,ratio_bin,All,untranslated English,955,49.00523560209424
+C3->C8,ratio_bin,All,Standard-Bangla leakage,955,61.15183246073298
+C3->C8,ratio_bin,All,missed dialect markers (<50%),955,51.832460732984295
+C3->C8,ratio_bin,All,wrong script,955,0.0
+C3->C8,ratio_bin,All,omission (len < 0.75×ref),955,0.6282722513089005
+C3->C8,ratio_bin,All,addition (len > 1.33×ref),955,3.0366492146596857
+C3->C8,ratio_bin,All,spelling drift (near-miss words ≥20%),955,35.39267015706806
+C3->C8,ratio_bin,All,exact match,955,0.7329842931937173
+C3->C9,tier,1,over-translated English,186,5.376344086021505
+C3->C9,tier,1,omission (len < 0.75×ref),186,1.6129032258064515
+C3->C9,tier,1,addition (len > 1.33×ref),186,2.6881720430107525
+C3->C9,tier,1,spelling drift (near-miss words ≥20%),186,41.39784946236559
+C3->C9,tier,1,exact match,186,10.75268817204301
+C3->C9,tier,2,over-translated English,178,4.49438202247191
+C3->C9,tier,2,omission (len < 0.75×ref),178,0.0
+C3->C9,tier,2,addition (len > 1.33×ref),178,2.8089887640449436
+C3->C9,tier,2,spelling drift (near-miss words ≥20%),178,36.51685393258427
+C3->C9,tier,2,exact match,178,5.617977528089887
+C3->C9,tier,3,over-translated English,199,0.5025125628140703
+C3->C9,tier,3,omission (len < 0.75×ref),199,0.5025125628140703
+C3->C9,tier,3,addition (len > 1.33×ref),199,0.0
+C3->C9,tier,3,spelling drift (near-miss words ≥20%),199,29.145728643216078
+C3->C9,tier,3,exact match,199,3.5175879396984926
+C3->C9,tier,4,over-translated English,219,3.1963470319634704
+C3->C9,tier,4,omission (len < 0.75×ref),219,0.0
+C3->C9,tier,4,addition (len > 1.33×ref),219,0.45662100456621
+C3->C9,tier,4,spelling drift (near-miss words ≥20%),219,20.091324200913242
+C3->C9,tier,4,exact match,219,6.8493150684931505
+C3->C9,tier,5,over-translated English,173,6.9364161849710975
+C3->C9,tier,5,omission (len < 0.75×ref),173,0.0
+C3->C9,tier,5,addition (len > 1.33×ref),173,0.5780346820809248
+C3->C9,tier,5,spelling drift (near-miss words ≥20%),173,23.121387283236995
+C3->C9,tier,5,exact match,173,5.780346820809249
+C3->C9,tier,All,over-translated English,955,3.9790575916230364
+C3->C9,tier,All,omission (len < 0.75×ref),955,0.41884816753926707
+C3->C9,tier,All,addition (len > 1.33×ref),955,1.256544502617801
+C3->C9,tier,All,spelling drift (near-miss words ≥20%),955,29.73821989528796
+C3->C9,tier,All,exact match,955,6.492146596858639
+C3->C9,ratio_bin,1–20%,over-translated English,391,4.859335038363171
+C3->C9,ratio_bin,1–20%,omission (len < 0.75×ref),391,0.2557544757033248
+C3->C9,ratio_bin,1–20%,addition (len > 1.33×ref),391,0.5115089514066496
+C3->C9,ratio_bin,1–20%,spelling drift (near-miss words ≥20%),391,36.57289002557545
+C3->C9,ratio_bin,1–20%,exact match,391,3.324808184143223
+C3->C9,ratio_bin,21–40%,over-translated English,365,3.5616438356164384
+C3->C9,ratio_bin,21–40%,omission (len < 0.75×ref),365,0.547945205479452
+C3->C9,ratio_bin,21–40%,addition (len > 1.33×ref),365,1.643835616438356
+C3->C9,ratio_bin,21–40%,spelling drift (near-miss words ≥20%),365,27.123287671232877
+C3->C9,ratio_bin,21–40%,exact match,365,4.931506849315069
+C3->C9,ratio_bin,41–60%,over-translated English,156,3.8461538461538463
+C3->C9,ratio_bin,41–60%,omission (len < 0.75×ref),156,0.641025641025641
+C3->C9,ratio_bin,41–60%,addition (len > 1.33×ref),156,1.9230769230769231
+C3->C9,ratio_bin,41–60%,spelling drift (near-miss words ≥20%),156,23.717948717948715
+C3->C9,ratio_bin,41–60%,exact match,156,13.461538461538462
+C3->C9,ratio_bin,60%+,over-translated English,43,0.0
+C3->C9,ratio_bin,60%+,omission (len < 0.75×ref),43,0.0
+C3->C9,ratio_bin,60%+,addition (len > 1.33×ref),43,2.3255813953488373
+C3->C9,ratio_bin,60%+,spelling drift (near-miss words ≥20%),43,11.627906976744185
+C3->C9,ratio_bin,60%+,exact match,43,23.25581395348837
+C3->C9,ratio_bin,All,over-translated English,955,3.9790575916230364
+C3->C9,ratio_bin,All,omission (len < 0.75×ref),955,0.41884816753926707
+C3->C9,ratio_bin,All,addition (len > 1.33×ref),955,1.256544502617801
+C3->C9,ratio_bin,All,spelling drift (near-miss words ≥20%),955,29.73821989528796
+C3->C9,ratio_bin,All,exact match,955,6.492146596858639
+C4->C7,tier,1,over-translated English,186,2.6881720430107525
+C4->C7,tier,1,omission (len < 0.75×ref),186,0.5376344086021506
+C4->C7,tier,1,addition (len > 1.33×ref),186,1.6129032258064515
+C4->C7,tier,1,spelling drift (near-miss words ≥20%),186,24.731182795698924
+C4->C7,tier,1,exact match,186,19.35483870967742
+C4->C7,tier,2,over-translated English,178,1.1235955056179776
+C4->C7,tier,2,omission (len < 0.75×ref),178,0.0
+C4->C7,tier,2,addition (len > 1.33×ref),178,1.1235955056179776
+C4->C7,tier,2,spelling drift (near-miss words ≥20%),178,14.606741573033707
+C4->C7,tier,2,exact match,178,12.359550561797752
+C4->C7,tier,3,over-translated English,199,1.0050251256281406
+C4->C7,tier,3,omission (len < 0.75×ref),199,1.0050251256281406
+C4->C7,tier,3,addition (len > 1.33×ref),199,0.0
+C4->C7,tier,3,spelling drift (near-miss words ≥20%),199,9.547738693467336
+C4->C7,tier,3,exact match,199,8.040201005025125
+C4->C7,tier,4,over-translated English,219,0.91324200913242
+C4->C7,tier,4,omission (len < 0.75×ref),219,0.0
+C4->C7,tier,4,addition (len > 1.33×ref),219,0.0
+C4->C7,tier,4,spelling drift (near-miss words ≥20%),219,2.28310502283105
+C4->C7,tier,4,exact match,219,29.68036529680365
+C4->C7,tier,5,over-translated English,173,1.7341040462427744
+C4->C7,tier,5,omission (len < 0.75×ref),173,0.5780346820809248
+C4->C7,tier,5,addition (len > 1.33×ref),173,0.0
+C4->C7,tier,5,spelling drift (near-miss words ≥20%),173,8.092485549132949
+C4->C7,tier,5,exact match,173,17.91907514450867
+C4->C7,tier,All,over-translated English,955,1.4659685863874345
+C4->C7,tier,All,omission (len < 0.75×ref),955,0.41884816753926707
+C4->C7,tier,All,addition (len > 1.33×ref),955,0.5235602094240838
+C4->C7,tier,All,spelling drift (near-miss words ≥20%),955,11.518324607329843
+C4->C7,tier,All,exact match,955,17.801047120418847
+C4->C7,ratio_bin,1–20%,over-translated English,397,2.2670025188916876
+C4->C7,ratio_bin,1–20%,omission (len < 0.75×ref),397,0.2518891687657431
+C4->C7,ratio_bin,1–20%,addition (len > 1.33×ref),397,0.0
+C4->C7,ratio_bin,1–20%,spelling drift (near-miss words ≥20%),397,12.594458438287154
+C4->C7,ratio_bin,1–20%,exact match,397,8.312342569269521
+C4->C7,ratio_bin,21–40%,over-translated English,351,0.8547008547008548
+C4->C7,ratio_bin,21–40%,omission (len < 0.75×ref),351,0.0
+C4->C7,ratio_bin,21–40%,addition (len > 1.33×ref),351,0.8547008547008548
+C4->C7,ratio_bin,21–40%,spelling drift (near-miss words ≥20%),351,10.256410256410255
+C4->C7,ratio_bin,21–40%,exact match,351,18.51851851851852
+C4->C7,ratio_bin,41–60%,over-translated English,161,1.2422360248447204
+C4->C7,ratio_bin,41–60%,omission (len < 0.75×ref),161,1.2422360248447204
+C4->C7,ratio_bin,41–60%,addition (len > 1.33×ref),161,0.6211180124223602
+C4->C7,ratio_bin,41–60%,spelling drift (near-miss words ≥20%),161,13.664596273291925
+C4->C7,ratio_bin,41–60%,exact match,161,28.57142857142857
+C4->C7,ratio_bin,60%+,over-translated English,46,0.0
+C4->C7,ratio_bin,60%+,omission (len < 0.75×ref),46,2.1739130434782608
+C4->C7,ratio_bin,60%+,addition (len > 1.33×ref),46,2.1739130434782608
+C4->C7,ratio_bin,60%+,spelling drift (near-miss words ≥20%),46,4.3478260869565215
+C4->C7,ratio_bin,60%+,exact match,46,56.52173913043478
+C4->C7,ratio_bin,All,over-translated English,955,1.4659685863874345
+C4->C7,ratio_bin,All,omission (len < 0.75×ref),955,0.41884816753926707
+C4->C7,ratio_bin,All,addition (len > 1.33×ref),955,0.5235602094240838
+C4->C7,ratio_bin,All,spelling drift (near-miss words ≥20%),955,11.518324607329843
+C4->C7,ratio_bin,All,exact match,955,17.801047120418847
+C4->C6,tier,1,untranslated English,186,0.5376344086021506
+C4->C6,tier,1,Standard-Bangla leakage,186,58.06451612903226
+C4->C6,tier,1,missed dialect markers (<50%),186,44.623655913978496
+C4->C6,tier,1,wrong script,186,0.5376344086021506
+C4->C6,tier,1,omission (len < 0.75×ref),186,0.5376344086021506
+C4->C6,tier,1,addition (len > 1.33×ref),186,3.225806451612903
+C4->C6,tier,1,spelling drift (near-miss words ≥20%),186,30.107526881720432
+C4->C6,tier,1,exact match,186,13.978494623655912
+C4->C6,tier,2,untranslated English,178,0.5617977528089888
+C4->C6,tier,2,Standard-Bangla leakage,178,40.44943820224719
+C4->C6,tier,2,missed dialect markers (<50%),178,30.337078651685395
+C4->C6,tier,2,wrong script,178,0.5617977528089888
+C4->C6,tier,2,omission (len < 0.75×ref),178,0.0
+C4->C6,tier,2,addition (len > 1.33×ref),178,1.1235955056179776
+C4->C6,tier,2,spelling drift (near-miss words ≥20%),178,15.730337078651685
+C4->C6,tier,2,exact match,178,5.617977528089887
+C4->C6,tier,3,untranslated English,199,0.0
+C4->C6,tier,3,Standard-Bangla leakage,199,46.231155778894475
+C4->C6,tier,3,missed dialect markers (<50%),199,25.125628140703515
+C4->C6,tier,3,wrong script,199,0.0
+C4->C6,tier,3,omission (len < 0.75×ref),199,0.0
+C4->C6,tier,3,addition (len > 1.33×ref),199,0.0
+C4->C6,tier,3,spelling drift (near-miss words ≥20%),199,20.603015075376884
+C4->C6,tier,3,exact match,199,3.015075376884422
+C4->C6,tier,4,untranslated English,219,0.91324200913242
+C4->C6,tier,4,Standard-Bangla leakage,219,26.48401826484018
+C4->C6,tier,4,missed dialect markers (<50%),219,16.894977168949772
+C4->C6,tier,4,wrong script,219,0.45662100456621
+C4->C6,tier,4,omission (len < 0.75×ref),219,0.0
+C4->C6,tier,4,addition (len > 1.33×ref),219,0.45662100456621
+C4->C6,tier,4,spelling drift (near-miss words ≥20%),219,10.95890410958904
+C4->C6,tier,4,exact match,219,0.91324200913242
+C4->C6,tier,5,untranslated English,173,0.5780346820809248
+C4->C6,tier,5,Standard-Bangla leakage,173,49.13294797687861
+C4->C6,tier,5,missed dialect markers (<50%),173,39.30635838150289
+C4->C6,tier,5,wrong script,173,0.5780346820809248
+C4->C6,tier,5,omission (len < 0.75×ref),173,0.0
+C4->C6,tier,5,addition (len > 1.33×ref),173,0.5780346820809248
+C4->C6,tier,5,spelling drift (near-miss words ≥20%),173,17.341040462427745
+C4->C6,tier,5,exact match,173,0.0
+C4->C6,tier,All,untranslated English,955,0.5235602094240838
+C4->C6,tier,All,Standard-Bangla leakage,955,43.455497382198956
+C4->C6,tier,All,missed dialect markers (<50%),955,30.57591623036649
+C4->C6,tier,All,wrong script,955,0.41884816753926707
+C4->C6,tier,All,omission (len < 0.75×ref),955,0.10471204188481677
+C4->C6,tier,All,addition (len > 1.33×ref),955,1.0471204188481675
+C4->C6,tier,All,spelling drift (near-miss words ≥20%),955,18.7434554973822
+C4->C6,tier,All,exact match,955,4.607329842931937
+C4->C6,ratio_bin,1–20%,untranslated English,397,0.5037783375314862
+C4->C6,ratio_bin,1–20%,Standard-Bangla leakage,397,61.20906801007556
+C4->C6,ratio_bin,1–20%,missed dialect markers (<50%),397,34.76070528967254
+C4->C6,ratio_bin,1–20%,wrong script,397,0.5037783375314862
+C4->C6,ratio_bin,1–20%,omission (len < 0.75×ref),397,0.2518891687657431
+C4->C6,ratio_bin,1–20%,addition (len > 1.33×ref),397,0.2518891687657431
+C4->C6,ratio_bin,1–20%,spelling drift (near-miss words ≥20%),397,17.632241813602015
+C4->C6,ratio_bin,1–20%,exact match,397,5.037783375314862
+C4->C6,ratio_bin,21–40%,untranslated English,351,0.5698005698005698
+C4->C6,ratio_bin,21–40%,Standard-Bangla leakage,351,35.61253561253561
+C4->C6,ratio_bin,21–40%,missed dialect markers (<50%),351,27.065527065527068
+C4->C6,ratio_bin,21–40%,wrong script,351,0.2849002849002849
+C4->C6,ratio_bin,21–40%,omission (len < 0.75×ref),351,0.0
+C4->C6,ratio_bin,21–40%,addition (len > 1.33×ref),351,1.7094017094017095
+C4->C6,ratio_bin,21–40%,spelling drift (near-miss words ≥20%),351,15.0997150997151
+C4->C6,ratio_bin,21–40%,exact match,351,4.273504273504273
+C4->C6,ratio_bin,41–60%,untranslated English,161,0.0
+C4->C6,ratio_bin,41–60%,Standard-Bangla leakage,161,27.32919254658385
+C4->C6,ratio_bin,41–60%,missed dialect markers (<50%),161,29.19254658385093
+C4->C6,ratio_bin,41–60%,wrong script,161,0.0
+C4->C6,ratio_bin,41–60%,omission (len < 0.75×ref),161,0.0
+C4->C6,ratio_bin,41–60%,addition (len > 1.33×ref),161,1.2422360248447204
+C4->C6,ratio_bin,41–60%,spelling drift (near-miss words ≥20%),161,26.70807453416149
+C4->C6,ratio_bin,41–60%,exact match,161,2.484472049689441
+C4->C6,ratio_bin,60%+,untranslated English,46,2.1739130434782608
+C4->C6,ratio_bin,60%+,Standard-Bangla leakage,46,6.521739130434782
+C4->C6,ratio_bin,60%+,missed dialect markers (<50%),46,26.08695652173913
+C4->C6,ratio_bin,60%+,wrong script,46,2.1739130434782608
+C4->C6,ratio_bin,60%+,omission (len < 0.75×ref),46,0.0
+C4->C6,ratio_bin,60%+,addition (len > 1.33×ref),46,2.1739130434782608
+C4->C6,ratio_bin,60%+,spelling drift (near-miss words ≥20%),46,28.26086956521739
+C4->C6,ratio_bin,60%+,exact match,46,10.869565217391305
+C4->C6,ratio_bin,All,untranslated English,955,0.5235602094240838
+C4->C6,ratio_bin,All,Standard-Bangla leakage,955,43.455497382198956
+C4->C6,ratio_bin,All,missed dialect markers (<50%),955,30.57591623036649
+C4->C6,ratio_bin,All,wrong script,955,0.41884816753926707
+C4->C6,ratio_bin,All,omission (len < 0.75×ref),955,0.10471204188481677
+C4->C6,ratio_bin,All,addition (len > 1.33×ref),955,1.0471204188481675
+C4->C6,ratio_bin,All,spelling drift (near-miss words ≥20%),955,18.7434554973822
+C4->C6,ratio_bin,All,exact match,955,4.607329842931937

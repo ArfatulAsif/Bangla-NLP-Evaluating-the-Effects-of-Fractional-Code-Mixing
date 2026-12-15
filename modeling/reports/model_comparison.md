@@ -1,0 +1,3 @@
+| model                | run       | hf_id                            | kind                  |   directions |   trainable_M |   total_M |   steps |   effective_batch |   passes_over_pairs |   best_step |   best_dev_chrf |   train_min |   peak_gpu_gib |
+|:---------------------|:----------|:---------------------------------|:----------------------|-------------:|--------------:|----------:|--------:|------------------:|--------------------:|------------:|----------------:|------------:|---------------:|
+| NLLB-200 600M (LoRA) | multiview | facebook/nllb-200-distilled-600M | subword, multilingual |           14 |         17.30 |    632.38 |    3000 |                16 |                0.96 |        2500 |           69.22 |       32.77 |           4.58 |

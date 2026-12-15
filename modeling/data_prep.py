@@ -351,8 +351,8 @@ def figures(d: pd.DataFrame, qlog: pd.DataFrame, out: Path):
         for j in range(9):
             ax.text(j, i, f"{mat[i, j]:.0f}", ha="center", va="center", fontsize=8,
                     color="#ffffff" if mat[i, j] > 55 else P.INK)
-    labs = [f"{c}\n{C.VIEWS[c]['short']}" for c in V]
-    ax.set_xticks(range(9), labs, fontsize=7.5)
+    labs = [f"{c} {C.VIEWS[c]['short']}" for c in V]
+    ax.set_xticks(range(9), labs, fontsize=7.5, rotation=40, ha="right")
     ax.set_yticks(range(9), labs, fontsize=7.5)
     ax.set_xlabel("reference view")
     ax.set_ylabel("hypothesis = copied view")
@@ -373,7 +373,9 @@ def figures(d: pd.DataFrame, qlog: pd.DataFrame, out: Path):
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("rows")
     ax.set_title("Data-curation actions", pad=16)
-    P.subtitle(ax, "blue = repaired and kept; gray = excluded from modeling")
+    n_ex = int((d.split == "excluded").sum())
+    P.subtitle(ax, f"blue = repaired and kept; gray = excluded. Checks overlap: {n_ex} unique rows excluded "
+                   f"of {len(d):,}")
     P.save(fig, out / "data_curation_actions.png")
 
 
@@ -475,4 +477,10 @@ def main(audit: bool = False):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--audit", action="store_true", help="print alignment-score distributions and worst rows")
-    main(**vars(ap.parse_args()))
+    ap.add_argument("--figures_only", action="store_true", help="re-draw figures from the processed CSV")
+    a = ap.parse_args()
+    if a.figures_only:
+        figures(pd.read_csv(C.PROCESSED_CSV), pd.read_csv(C.PROCESSED_DIR / "data_quality_log.csv"),
+                C.MODELING_REPORTS / "data")
+    else:
+        main(audit=a.audit)

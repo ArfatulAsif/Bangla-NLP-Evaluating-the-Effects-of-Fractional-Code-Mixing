@@ -1,0 +1,7577 @@
+{
+ "dev_chrf": {
+  "nllb600m__multiview": 69.22181799369908
+ },
+ "systems": {
+  "nllb600m__multiview": "NLLB-200 600M (LoRA)",
+  "copy__baseline": "Copy baseline"
+ },
+ "main_system": "nllb600m__multiview",
+ "n_test": 955,
+ "leaderboard_chrf": {
+  "C1->C6": {
+   "NLLB-200 600M (LoRA)": 80.87,
+   "Copy baseline": 70.93
+  },
+  "C1->C8": {
+   "NLLB-200 600M (LoRA)": 58.77,
+   "Copy baseline": 0.59
+  },
+  "C2->C6": {
+   "NLLB-200 600M (LoRA)": 57.6,
+   "Copy baseline": 0.58
+  },
+  "C2->C8": {
+   "NLLB-200 600M (LoRA)": 66.2,
+   "Copy baseline": 55.61
+  },
+  "C3->C6": {
+   "NLLB-200 600M (LoRA)": 58.44,
+   "Copy baseline": 0.58
+  },
+  "C3->C7": {
+   "NLLB-200 600M (LoRA)": 68.83,
+   "Copy baseline": 19.73
+  },
+  "C3->C8": {
+   "NLLB-200 600M (LoRA)": 52.01,
+   "Copy baseline": 40.35
+  },
+  "C3->C9": {
+   "NLLB-200 600M (LoRA)": 73.03,
+   "Copy baseline": 63.21
+  },
+  "C4->C6": {
+   "NLLB-200 600M (LoRA)": 71.71,
+   "Copy baseline": 42.34
+  },
+  "C4->C7": {
+   "NLLB-200 600M (LoRA)": 84.19,
+   "Copy baseline": 75.5
+  },
+  "C4->C8": {
+   "NLLB-200 600M (LoRA)": 48.78,
+   "Copy baseline": 5.22
+  },
+  "C4->C9": {
+   "NLLB-200 600M (LoRA)": 69.57,
+   "Copy baseline": 18.63
+  },
+  "C5->C6": {
+   "NLLB-200 600M (LoRA)": 43.95,
+   "Copy baseline": 0.48
+  },
+  "C5->C8": {
+   "NLLB-200 600M (LoRA)": 25.41,
+   "Copy baseline": 15.69
+  }
+ },
+ "B_wordcount_trend": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "rho": 0.3305,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "rho": 0.2509,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "rho": 0.191,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "rho": 0.3361,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "rho": 0.0309,
+   "p": 0.3405,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "rho": 0.2471,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "rho": 0.0279,
+   "p": 0.3895,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "rho": 0.2944,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "rho": 0.0789,
+   "p": 0.0147,
+   "p_holm": 0.0882
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "rho": 0.336,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "rho": 0.0189,
+   "p": 0.5586,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "rho": 0.3156,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "rho": 0.1295,
+   "p": 0.0001,
+   "p_holm": 0.0004
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "rho": 0.1384,
+   "p": 0.0,
+   "p_holm": 0.0001
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "rho": 0.3968,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "rho": 0.2112,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "rho": 0.2226,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "rho": 0.4095,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "rho": 0.2173,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "rho": 0.3628,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "rho": 0.0092,
+   "p": 0.7755,
+   "p_holm": 1.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "rho": 0.3725,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "rho": 0.0031,
+   "p": 0.9249,
+   "p_holm": 1.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "rho": 0.2923,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "rho": 0.4588,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "rho": 0.4104,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "rho": 0.2278,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "rho": 0.1589,
+   "p": 0.0,
+   "p_holm": 0.0
+  }
+ ],
+ "B_wordcount_table": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 66.65,
+   "lo": 63.47,
+   "hi": 70.08
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 66.58,
+   "lo": 63.58,
+   "hi": 69.55
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 83.24,
+   "lo": 81.42,
+   "hi": 84.97
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 87.43,
+   "lo": 86.03,
+   "hi": 88.81
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 80.5,
+   "lo": 77.91,
+   "hi": 82.84
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 77.37,
+   "lo": 76.12,
+   "hi": 78.59
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 50.1,
+   "lo": 46.89,
+   "hi": 52.96
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 48.86,
+   "lo": 46.2,
+   "hi": 51.39
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 59.67,
+   "lo": 57.72,
+   "hi": 61.58
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 65.04,
+   "lo": 63.11,
+   "hi": 66.89
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 56.37,
+   "lo": 54.19,
+   "hi": 58.5
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 56.42,
+   "lo": 55.31,
+   "hi": 57.57
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 50.19,
+   "lo": 46.93,
+   "hi": 53.55
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 50.85,
+   "lo": 48.34,
+   "hi": 53.43
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 58.81,
+   "lo": 56.63,
+   "hi": 60.96
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 61.73,
+   "lo": 59.85,
+   "hi": 63.65
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 55.95,
+   "lo": 53.68,
+   "hi": 58.18
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 55.8,
+   "lo": 54.62,
+   "hi": 56.92
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 55.34,
+   "lo": 52.04,
+   "hi": 58.56
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 54.57,
+   "lo": 51.96,
+   "hi": 57.39
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 65.86,
+   "lo": 64.03,
+   "hi": 67.56
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 73.32,
+   "lo": 71.77,
+   "hi": 74.98
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 66.59,
+   "lo": 64.58,
+   "hi": 68.64
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 63.55,
+   "lo": 62.48,
+   "hi": 64.71
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 56.43,
+   "lo": 52.95,
+   "hi": 59.81
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 56.05,
+   "lo": 53.51,
+   "hi": 58.66
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 57.67,
+   "lo": 55.62,
+   "hi": 59.81
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 60.7,
+   "lo": 58.79,
+   "hi": 62.73
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 54.91,
+   "lo": 52.74,
+   "hi": 57.16
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 57.32,
+   "lo": 56.23,
+   "hi": 58.39
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "1",
+   "n": 186,
+   "mean": 61.29,
+   "lo": 58.19,
+   "hi": 64.29
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "2",
+   "n": 178,
+   "mean": 66.29,
+   "lo": 63.82,
+   "hi": 68.78
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "3",
+   "n": 199,
+   "mean": 70.67,
+   "lo": 68.56,
+   "hi": 72.67
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "4",
+   "n": 219,
+   "mean": 76.64,
+   "lo": 74.88,
+   "hi": 78.36
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "5",
+   "n": 173,
+   "mean": 71.17,
+   "lo": 68.79,
+   "hi": 73.43
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 69.49,
+   "lo": 68.41,
+   "hi": 70.56
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 44.99,
+   "lo": 42.14,
+   "hi": 48.01
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 50.27,
+   "lo": 47.51,
+   "hi": 53.05
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 48.81,
+   "lo": 46.84,
+   "hi": 50.77
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 49.91,
+   "lo": 47.77,
+   "hi": 52.17
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 45.23,
+   "lo": 43.14,
+   "hi": 47.24
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 47.94,
+   "lo": 46.85,
+   "hi": 48.98
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "1",
+   "n": 186,
+   "mean": 63.59,
+   "lo": 60.71,
+   "hi": 66.6
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "2",
+   "n": 178,
+   "mean": 66.01,
+   "lo": 63.37,
+   "hi": 68.76
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "3",
+   "n": 199,
+   "mean": 74.8,
+   "lo": 73.08,
+   "hi": 76.38
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "4",
+   "n": 219,
+   "mean": 80.26,
+   "lo": 78.78,
+   "hi": 81.76
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "5",
+   "n": 173,
+   "mean": 74.67,
+   "lo": 72.37,
+   "hi": 76.72
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 72.21,
+   "lo": 71.1,
+   "hi": 73.27
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 62.84,
+   "lo": 59.26,
+   "hi": 66.27
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 67.76,
+   "lo": 64.76,
+   "hi": 70.66
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 69.67,
+   "lo": 67.29,
+   "hi": 72.05
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 71.86,
+   "lo": 69.81,
+   "hi": 73.88
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 67.19,
+   "lo": 64.75,
+   "hi": 69.51
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 68.04,
+   "lo": 66.9,
+   "hi": 69.22
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "1",
+   "n": 186,
+   "mean": 70.96,
+   "lo": 67.88,
+   "hi": 74.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "2",
+   "n": 178,
+   "mean": 78.21,
+   "lo": 76.03,
+   "hi": 80.34
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "3",
+   "n": 199,
+   "mean": 84.99,
+   "lo": 83.58,
+   "hi": 86.32
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "4",
+   "n": 219,
+   "mean": 91.54,
+   "lo": 90.41,
+   "hi": 92.55
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "5",
+   "n": 173,
+   "mean": 84.91,
+   "lo": 83.02,
+   "hi": 86.78
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 82.48,
+   "lo": 81.45,
+   "hi": 83.5
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 44.45,
+   "lo": 41.63,
+   "hi": 47.46
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 45.43,
+   "lo": 42.92,
+   "hi": 47.77
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 46.38,
+   "lo": 44.4,
+   "hi": 48.34
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 48.28,
+   "lo": 46.14,
+   "hi": 50.21
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 42.41,
+   "lo": 40.53,
+   "hi": 44.37
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 45.54,
+   "lo": 44.57,
+   "hi": 46.56
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "1",
+   "n": 186,
+   "mean": 61.35,
+   "lo": 58.49,
+   "hi": 64.22
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "2",
+   "n": 178,
+   "mean": 62.01,
+   "lo": 59.27,
+   "hi": 64.79
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "3",
+   "n": 199,
+   "mean": 71.81,
+   "lo": 69.98,
+   "hi": 73.71
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "4",
+   "n": 219,
+   "mean": 79.54,
+   "lo": 77.81,
+   "hi": 81.21
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "5",
+   "n": 173,
+   "mean": 71.63,
+   "lo": 69.65,
+   "hi": 73.6
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 69.68,
+   "lo": 68.62,
+   "hi": 70.71
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 39.23,
+   "lo": 36.43,
+   "hi": 42.1
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 43.26,
+   "lo": 40.61,
+   "hi": 45.87
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 43.32,
+   "lo": 41.3,
+   "hi": 45.26
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 46.63,
+   "lo": 44.72,
+   "hi": 48.58
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 43.4,
+   "lo": 41.26,
+   "hi": 45.6
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 43.29,
+   "lo": 42.19,
+   "hi": 44.37
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 23.16,
+   "lo": 21.22,
+   "hi": 25.34
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 23.74,
+   "lo": 22.38,
+   "hi": 25.15
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 25.38,
+   "lo": 24.07,
+   "hi": 26.72
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 26.58,
+   "lo": 25.31,
+   "hi": 27.92
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 24.36,
+   "lo": 23.21,
+   "hi": 25.53
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 24.73,
+   "lo": 24.08,
+   "hi": 25.38
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 50.78,
+   "lo": 47.77,
+   "hi": 53.86
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 62.73,
+   "lo": 59.63,
+   "hi": 65.93
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 72.2,
+   "lo": 70.15,
+   "hi": 74.13
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 75.64,
+   "lo": 73.98,
+   "hi": 77.3
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 73.06,
+   "lo": 70.81,
+   "hi": 75.23
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 67.21,
+   "lo": 65.96,
+   "hi": 68.35
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 0.19,
+   "lo": 0.1,
+   "hi": 0.29
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 0.47,
+   "lo": 0.33,
+   "hi": 0.63
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 0.55,
+   "lo": 0.42,
+   "hi": 0.68
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 0.63,
+   "lo": 0.5,
+   "hi": 0.78
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 0.5,
+   "lo": 0.38,
+   "hi": 0.63
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 0.48,
+   "lo": 0.42,
+   "hi": 0.54
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 0.2,
+   "lo": 0.11,
+   "hi": 0.3
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 0.38,
+   "lo": 0.24,
+   "hi": 0.55
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 0.55,
+   "lo": 0.42,
+   "hi": 0.69
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 0.62,
+   "lo": 0.5,
+   "hi": 0.76
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 0.51,
+   "lo": 0.38,
+   "hi": 0.64
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 0.46,
+   "lo": 0.41,
+   "hi": 0.52
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 42.81,
+   "lo": 40.34,
+   "hi": 45.4
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 47.94,
+   "lo": 45.51,
+   "hi": 50.22
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 52.37,
+   "lo": 50.77,
+   "hi": 54.06
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 59.35,
+   "lo": 57.77,
+   "hi": 61.05
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 59.72,
+   "lo": 57.76,
+   "hi": 61.63
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 52.61,
+   "lo": 51.61,
+   "hi": 53.63
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 0.22,
+   "lo": 0.12,
+   "hi": 0.34
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 0.39,
+   "lo": 0.25,
+   "hi": 0.55
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 0.55,
+   "lo": 0.42,
+   "hi": 0.69
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 0.62,
+   "lo": 0.5,
+   "hi": 0.76
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 0.5,
+   "lo": 0.39,
+   "hi": 0.64
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 0.46,
+   "lo": 0.41,
+   "hi": 0.52
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "1",
+   "n": 186,
+   "mean": 13.5,
+   "lo": 12.4,
+   "hi": 14.69
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "2",
+   "n": 178,
+   "mean": 21.96,
+   "lo": 19.7,
+   "hi": 24.32
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "3",
+   "n": 199,
+   "mean": 24.75,
+   "lo": 22.79,
+   "hi": 26.66
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "4",
+   "n": 219,
+   "mean": 27.97,
+   "lo": 25.86,
+   "hi": 30.12
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "5",
+   "n": 173,
+   "mean": 26.72,
+   "lo": 24.78,
+   "hi": 28.98
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 23.13,
+   "lo": 22.2,
+   "hi": 24.12
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 31.38,
+   "lo": 29.39,
+   "hi": 33.49
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 47.21,
+   "lo": 43.31,
+   "hi": 51.06
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 33.86,
+   "lo": 32.14,
+   "hi": 35.62
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 34.61,
+   "lo": 32.73,
+   "hi": 36.46
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 34.73,
+   "lo": 32.93,
+   "hi": 36.52
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 36.2,
+   "lo": 35.14,
+   "hi": 37.25
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "1",
+   "n": 186,
+   "mean": 51.23,
+   "lo": 48.76,
+   "hi": 53.69
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "2",
+   "n": 178,
+   "mean": 61.25,
+   "lo": 58.82,
+   "hi": 63.81
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "3",
+   "n": 199,
+   "mean": 61.59,
+   "lo": 59.98,
+   "hi": 63.23
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "4",
+   "n": 219,
+   "mean": 68.61,
+   "lo": 67.15,
+   "hi": 70.17
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "5",
+   "n": 173,
+   "mean": 68.05,
+   "lo": 66.14,
+   "hi": 69.97
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 62.29,
+   "lo": 61.3,
+   "hi": 63.25
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 33.1,
+   "lo": 30.72,
+   "hi": 35.4
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 39.44,
+   "lo": 36.67,
+   "hi": 42.32
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 36.91,
+   "lo": 34.76,
+   "hi": 39.21
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 35.86,
+   "lo": 33.68,
+   "hi": 38.05
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 34.51,
+   "lo": 32.11,
+   "hi": 36.89
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 35.96,
+   "lo": 34.92,
+   "hi": 37.07
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "1",
+   "n": 186,
+   "mean": 55.37,
+   "lo": 52.55,
+   "hi": 58.17
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "2",
+   "n": 178,
+   "mean": 82.29,
+   "lo": 79.77,
+   "hi": 84.83
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "3",
+   "n": 199,
+   "mean": 73.93,
+   "lo": 72.26,
+   "hi": 75.7
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "4",
+   "n": 219,
+   "mean": 80.14,
+   "lo": 78.69,
+   "hi": 81.57
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "5",
+   "n": 173,
+   "mean": 77.28,
+   "lo": 75.46,
+   "hi": 79.07
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 73.91,
+   "lo": 72.8,
+   "hi": 75.02
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 2.52,
+   "lo": 2.3,
+   "hi": 2.75
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 7.05,
+   "lo": 6.08,
+   "hi": 8.03
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 5.71,
+   "lo": 5.24,
+   "hi": 6.24
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 6.09,
+   "lo": 5.65,
+   "hi": 6.55
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 6.01,
+   "lo": 5.57,
+   "hi": 6.48
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 5.48,
+   "lo": 5.22,
+   "hi": 5.76
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "1",
+   "n": 186,
+   "mean": 12.72,
+   "lo": 11.59,
+   "hi": 13.85
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "2",
+   "n": 178,
+   "mean": 17.81,
+   "lo": 15.58,
+   "hi": 20.07
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "3",
+   "n": 199,
+   "mean": 24.21,
+   "lo": 22.2,
+   "hi": 26.23
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "4",
+   "n": 219,
+   "mean": 26.68,
+   "lo": 24.7,
+   "hi": 28.73
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "5",
+   "n": 173,
+   "mean": 26.41,
+   "lo": 24.45,
+   "hi": 28.35
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 21.74,
+   "lo": 20.86,
+   "hi": 22.72
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "1",
+   "n": 186,
+   "mean": 0.13,
+   "lo": 0.06,
+   "hi": 0.22
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "2",
+   "n": 178,
+   "mean": 0.33,
+   "lo": 0.19,
+   "hi": 0.48
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "3",
+   "n": 199,
+   "mean": 0.49,
+   "lo": 0.37,
+   "hi": 0.62
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "4",
+   "n": 219,
+   "mean": 0.52,
+   "lo": 0.41,
+   "hi": 0.64
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "5",
+   "n": 173,
+   "mean": 0.41,
+   "lo": 0.31,
+   "hi": 0.54
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 0.38,
+   "lo": 0.33,
+   "hi": 0.44
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "1",
+   "n": 186,
+   "mean": 12.22,
+   "lo": 11.21,
+   "hi": 13.39
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "2",
+   "n": 178,
+   "mean": 16.57,
+   "lo": 15.48,
+   "hi": 17.72
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "3",
+   "n": 199,
+   "mean": 14.92,
+   "lo": 14.02,
+   "hi": 15.87
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "4",
+   "n": 219,
+   "mean": 14.97,
+   "lo": 14.16,
+   "hi": 15.86
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "5",
+   "n": 173,
+   "mean": 14.84,
+   "lo": 14.01,
+   "hi": 15.73
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 14.7,
+   "lo": 14.27,
+   "hi": 15.14
+  }
+ ],
+ "C_ratio_trend": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "rho": 0.0516,
+   "p": 0.1114,
+   "p_holm": 0.4455
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "rho": -0.0312,
+   "p": 0.336,
+   "p_holm": 0.672
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "rho": -0.0442,
+   "p": 0.1722,
+   "p_holm": 0.5167
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "rho": 0.0628,
+   "p": 0.0522,
+   "p_holm": 0.3653
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "rho": -0.0982,
+   "p": 0.0024,
+   "p_holm": 0.0214
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "rho": 0.3473,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "rho": -0.4004,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "rho": 0.242,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "rho": -0.2205,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "rho": 0.2055,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "rho": -0.3769,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "rho": 0.3041,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "rho": 0.0277,
+   "p": 0.3919,
+   "p_holm": 0.672
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "rho": -0.0592,
+   "p": 0.0675,
+   "p_holm": 0.3786
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "rho": 0.1117,
+   "p": 0.0005,
+   "p_holm": 0.0071
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "rho": -0.1113,
+   "p": 0.0006,
+   "p_holm": 0.0071
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "rho": -0.1087,
+   "p": 0.0008,
+   "p_holm": 0.0076
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "rho": 0.0602,
+   "p": 0.0631,
+   "p_holm": 0.3786
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "rho": -0.1114,
+   "p": 0.0006,
+   "p_holm": 0.0071
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "rho": 0.8176,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "rho": -0.4905,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "rho": 0.2998,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "rho": -0.604,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "rho": 0.2243,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "rho": 0.5218,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "rho": 0.7817,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "rho": -0.0799,
+   "p": 0.0135,
+   "p_holm": 0.1078
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "rho": -0.1696,
+   "p": 0.0,
+   "p_holm": 0.0
+  }
+ ],
+ "C_ratio_table": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 76.82,
+   "lo": 75.12,
+   "hi": 78.56
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 77.71,
+   "lo": 75.66,
+   "hi": 79.86
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 77.98,
+   "lo": 74.82,
+   "hi": 80.8
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 77.32,
+   "lo": 70.21,
+   "hi": 84.09
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 77.37,
+   "lo": 76.18,
+   "hi": 78.61
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 57.42,
+   "lo": 55.75,
+   "hi": 58.97
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 55.31,
+   "lo": 53.55,
+   "hi": 57.06
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 56.56,
+   "lo": 53.55,
+   "hi": 59.4
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 55.91,
+   "lo": 49.37,
+   "hi": 62.77
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 56.42,
+   "lo": 55.38,
+   "hi": 57.52
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 56.45,
+   "lo": 54.75,
+   "hi": 58.17
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 55.91,
+   "lo": 54.15,
+   "hi": 57.74
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 54.58,
+   "lo": 51.7,
+   "hi": 57.32
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 53.58,
+   "lo": 46.95,
+   "hi": 60.17
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 55.8,
+   "lo": 54.66,
+   "hi": 56.94
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 62.89,
+   "lo": 61.3,
+   "hi": 64.52
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 63.21,
+   "lo": 61.34,
+   "hi": 65.11
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 65.73,
+   "lo": 62.97,
+   "hi": 68.3
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 64.18,
+   "lo": 57.41,
+   "hi": 70.63
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 63.55,
+   "lo": 62.45,
+   "hi": 64.67
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 58.25,
+   "lo": 56.54,
+   "hi": 59.92
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 58.6,
+   "lo": 56.8,
+   "hi": 60.36
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 52.46,
+   "lo": 49.64,
+   "hi": 55.29
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "60%+",
+   "n": 43,
+   "mean": 55.64,
+   "lo": 49.08,
+   "hi": 62.34
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 57.32,
+   "lo": 56.2,
+   "hi": 58.45
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 63.63,
+   "lo": 61.98,
+   "hi": 65.21
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 69.99,
+   "lo": 68.26,
+   "hi": 71.52
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 78.53,
+   "lo": 76.17,
+   "hi": 80.79
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "60%+",
+   "n": 43,
+   "mean": 85.66,
+   "lo": 80.82,
+   "hi": 90.32
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 69.49,
+   "lo": 68.36,
+   "hi": 70.58
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 54.18,
+   "lo": 52.65,
+   "hi": 55.69
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 48.13,
+   "lo": 46.59,
+   "hi": 49.77
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 36.25,
+   "lo": 34.22,
+   "hi": 38.36
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "60%+",
+   "n": 43,
+   "mean": 32.09,
+   "lo": 27.2,
+   "hi": 37.67
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 47.94,
+   "lo": 46.92,
+   "hi": 48.97
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 68.47,
+   "lo": 66.87,
+   "hi": 70.09
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 72.29,
+   "lo": 70.54,
+   "hi": 73.98
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 78.16,
+   "lo": 75.83,
+   "hi": 80.45
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "60%+",
+   "n": 43,
+   "mean": 83.91,
+   "lo": 79.39,
+   "hi": 88.41
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 72.21,
+   "lo": 71.14,
+   "hi": 73.24
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 71.7,
+   "lo": 70.01,
+   "hi": 73.4
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 68.66,
+   "lo": 66.68,
+   "hi": 70.55
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 60.37,
+   "lo": 57.56,
+   "hi": 63.28
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 58.52,
+   "lo": 51.58,
+   "hi": 65.43
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 68.04,
+   "lo": 66.9,
+   "hi": 69.22
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 79.27,
+   "lo": 77.7,
+   "hi": 80.9
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 83.26,
+   "lo": 81.75,
+   "hi": 84.7
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 86.26,
+   "lo": 84.25,
+   "hi": 88.31
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "60%+",
+   "n": 46,
+   "mean": 91.01,
+   "lo": 86.84,
+   "hi": 94.84
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 82.48,
+   "lo": 81.5,
+   "hi": 83.53
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 50.93,
+   "lo": 49.41,
+   "hi": 52.33
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 45.95,
+   "lo": 44.41,
+   "hi": 47.47
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 35.44,
+   "lo": 33.42,
+   "hi": 37.66
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 31.34,
+   "lo": 27.06,
+   "hi": 36.34
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 45.54,
+   "lo": 44.52,
+   "hi": 46.58
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 65.07,
+   "lo": 63.54,
+   "hi": 66.54
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 69.66,
+   "lo": 67.82,
+   "hi": 71.41
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 77.1,
+   "lo": 74.57,
+   "hi": 79.53
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "60%+",
+   "n": 46,
+   "mean": 83.77,
+   "lo": 79.16,
+   "hi": 88.02
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 69.68,
+   "lo": 68.62,
+   "hi": 70.79
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 42.53,
+   "lo": 41.13,
+   "hi": 44.02
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 43.32,
+   "lo": 41.54,
+   "hi": 45.11
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 43.57,
+   "lo": 40.79,
+   "hi": 46.33
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 48.56,
+   "lo": 42.56,
+   "hi": 55.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 43.29,
+   "lo": 42.25,
+   "hi": 44.32
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 25.02,
+   "lo": 24.1,
+   "hi": 26.03
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 25.16,
+   "lo": 24.1,
+   "hi": 26.33
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 22.68,
+   "lo": 21.11,
+   "hi": 24.28
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 26.19,
+   "lo": 22.62,
+   "hi": 29.99
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 24.73,
+   "lo": 24.1,
+   "hi": 25.37
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 65.0,
+   "lo": 62.96,
+   "hi": 66.85
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 67.7,
+   "lo": 65.71,
+   "hi": 69.56
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 71.77,
+   "lo": 68.81,
+   "hi": 74.6
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 66.59,
+   "lo": 60.18,
+   "hi": 72.64
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 67.21,
+   "lo": 65.94,
+   "hi": 68.44
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 0.49,
+   "lo": 0.41,
+   "hi": 0.57
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 0.43,
+   "lo": 0.35,
+   "hi": 0.52
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 0.46,
+   "lo": 0.3,
+   "hi": 0.63
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 0.74,
+   "lo": 0.26,
+   "hi": 1.33
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C1->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 0.48,
+   "lo": 0.41,
+   "hi": 0.54
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 0.47,
+   "lo": 0.4,
+   "hi": 0.55
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 0.43,
+   "lo": 0.34,
+   "hi": 0.52
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 0.45,
+   "lo": 0.29,
+   "hi": 0.61
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 0.67,
+   "lo": 0.18,
+   "hi": 1.28
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 0.46,
+   "lo": 0.41,
+   "hi": 0.52
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 51.76,
+   "lo": 50.33,
+   "hi": 53.23
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 52.61,
+   "lo": 50.91,
+   "hi": 54.29
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 55.83,
+   "lo": 53.5,
+   "hi": 58.2
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 48.77,
+   "lo": 43.14,
+   "hi": 54.37
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C2->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 52.61,
+   "lo": 51.62,
+   "hi": 53.55
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 0.48,
+   "lo": 0.4,
+   "hi": 0.56
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 0.44,
+   "lo": 0.36,
+   "hi": 0.52
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 0.41,
+   "lo": 0.26,
+   "hi": 0.57
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "60%+",
+   "n": 43,
+   "mean": 0.79,
+   "lo": 0.28,
+   "hi": 1.41
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 0.46,
+   "lo": 0.41,
+   "hi": 0.53
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 12.37,
+   "lo": 11.88,
+   "hi": 12.88
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 22.39,
+   "lo": 21.65,
+   "hi": 23.13
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 41.36,
+   "lo": 39.83,
+   "hi": 42.93
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "60%+",
+   "n": 43,
+   "mean": 61.23,
+   "lo": 57.44,
+   "hi": 64.89
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 23.13,
+   "lo": 22.2,
+   "hi": 24.11
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 42.94,
+   "lo": 41.38,
+   "hi": 44.57
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 36.69,
+   "lo": 35.03,
+   "hi": 38.48
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 23.63,
+   "lo": 22.09,
+   "hi": 25.36
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "60%+",
+   "n": 43,
+   "mean": 16.25,
+   "lo": 13.9,
+   "hi": 18.68
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 36.2,
+   "lo": 35.14,
+   "hi": 37.35
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 58.01,
+   "lo": 56.5,
+   "hi": 59.45
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 62.07,
+   "lo": 60.54,
+   "hi": 63.61
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "41–60%",
+   "n": 156,
+   "mean": 70.11,
+   "lo": 67.9,
+   "hi": 72.4
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "60%+",
+   "n": 43,
+   "mean": 74.61,
+   "lo": 70.4,
+   "hi": 78.73
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 62.29,
+   "lo": 61.28,
+   "hi": 63.27
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 45.87,
+   "lo": 44.5,
+   "hi": 47.35
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 35.36,
+   "lo": 33.87,
+   "hi": 36.79
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 20.32,
+   "lo": 18.96,
+   "hi": 21.64
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 9.82,
+   "lo": 7.74,
+   "hi": 12.14
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 35.96,
+   "lo": 34.88,
+   "hi": 37.09
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 69.55,
+   "lo": 67.75,
+   "hi": 71.27
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 74.86,
+   "lo": 73.19,
+   "hi": 76.53
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 79.29,
+   "lo": 77.25,
+   "hi": 81.38
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "60%+",
+   "n": 46,
+   "mean": 85.34,
+   "lo": 81.53,
+   "hi": 89.19
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "level": "All",
+   "n": 955,
+   "mean": 73.91,
+   "lo": 72.77,
+   "hi": 74.98
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 3.8,
+   "lo": 3.52,
+   "hi": 4.09
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 6.17,
+   "lo": 5.71,
+   "hi": 6.67
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 7.18,
+   "lo": 6.51,
+   "hi": 7.95
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 8.81,
+   "lo": 7.32,
+   "hi": 10.55
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 5.48,
+   "lo": 5.22,
+   "hi": 5.74
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 11.55,
+   "lo": 11.06,
+   "hi": 12.01
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 20.84,
+   "lo": 19.95,
+   "hi": 21.78
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 39.22,
+   "lo": 37.63,
+   "hi": 40.72
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "60%+",
+   "n": 46,
+   "mean": 55.45,
+   "lo": 50.79,
+   "hi": 60.15
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "level": "All",
+   "n": 955,
+   "mean": 21.74,
+   "lo": 20.82,
+   "hi": 22.7
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 0.37,
+   "lo": 0.31,
+   "hi": 0.45
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 0.35,
+   "lo": 0.28,
+   "hi": 0.43
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 0.39,
+   "lo": 0.25,
+   "hi": 0.55
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "60%+",
+   "n": 46,
+   "mean": 0.64,
+   "lo": 0.19,
+   "hi": 1.23
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C6",
+   "level": "All",
+   "n": 955,
+   "mean": 0.38,
+   "lo": 0.33,
+   "hi": 0.44
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "1–20%",
+   "n": 397,
+   "mean": 15.27,
+   "lo": 14.62,
+   "hi": 15.95
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "21–40%",
+   "n": 351,
+   "mean": 15.34,
+   "lo": 14.55,
+   "hi": 16.17
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "41–60%",
+   "n": 161,
+   "mean": 12.33,
+   "lo": 11.59,
+   "hi": 13.13
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "60%+",
+   "n": 46,
+   "mean": 13.15,
+   "lo": 10.88,
+   "hi": 15.74
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C5->C8",
+   "level": "All",
+   "n": 955,
+   "mean": 14.7,
+   "lo": 14.26,
+   "hi": 15.13
+  }
+ ],
+ "E_count_vs_ratio": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "n": 955,
+   "r2_base": 0.0883,
+   "dr2_count": 0.0144,
+   "dr2_ratio": 0.0177,
+   "dr2_count_given_ratio": 0.0,
+   "dr2_ratio_given_count": 0.0033,
+   "aic_count": 8116.5034,
+   "aic_ratio": 8112.9965,
+   "beta_count_std": -0.003,
+   "p_count": 0.9745,
+   "beta_ratio_std": -0.1572,
+   "p_ratio": 0.1315,
+   "better": "ratio"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "n": 955,
+   "r2_base": 0.1968,
+   "dr2_count": 0.1212,
+   "dr2_ratio": 0.1181,
+   "dr2_count_given_ratio": 0.008,
+   "dr2_ratio_given_count": 0.0049,
+   "aic_count": 7753.946,
+   "aic_ratio": 7758.2831,
+   "beta_count_std": -0.261,
+   "p_count": 0.0006,
+   "beta_ratio_std": -0.1923,
+   "p_ratio": 0.0226,
+   "better": "count"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "n": 955,
+   "r2_base": 0.1488,
+   "dr2_count": 0.0686,
+   "dr2_ratio": 0.0727,
+   "dr2_count_given_ratio": 0.002,
+   "dr2_ratio_given_count": 0.0061,
+   "aic_count": 7864.2741,
+   "aic_ratio": 7859.2741,
+   "beta_count_std": 0.1303,
+   "p_count": 0.1294,
+   "beta_ratio_std": 0.2138,
+   "p_ratio": 0.013,
+   "better": "ratio"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "n": 955,
+   "r2_base": 0.2491,
+   "dr2_count": 0.0416,
+   "dr2_ratio": 0.0526,
+   "dr2_count_given_ratio": 0.0001,
+   "dr2_ratio_given_count": 0.0112,
+   "aic_count": 7644.5045,
+   "aic_ratio": 7629.4975,
+   "beta_count_std": -0.0307,
+   "p_count": 0.724,
+   "beta_ratio_std": 0.3037,
+   "p_ratio": 0.0009,
+   "better": "ratio"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "n": 955,
+   "r2_base": 0.2313,
+   "dr2_count": 0.0462,
+   "dr2_ratio": 0.046,
+   "dr2_count_given_ratio": 0.0023,
+   "dr2_ratio_given_count": 0.0022,
+   "aic_count": 8029.6928,
+   "aic_ratio": 8029.8623,
+   "beta_count_std": -0.1469,
+   "p_count": 0.1022,
+   "beta_ratio_std": -0.1343,
+   "p_ratio": 0.187,
+   "better": "tie (|ΔAIC| ≤ 2)"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "n": 955,
+   "r2_base": 0.0166,
+   "dr2_count": 0.0106,
+   "dr2_ratio": 0.014,
+   "dr2_count_given_ratio": 0.0001,
+   "dr2_ratio_given_count": 0.0035,
+   "aic_count": 7992.6227,
+   "aic_ratio": 7989.2576,
+   "beta_count_std": 0.0228,
+   "p_count": 0.8088,
+   "beta_ratio_std": -0.1617,
+   "p_ratio": 0.1384,
+   "better": "ratio"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "n": 955,
+   "r2_base": 0.1337,
+   "dr2_count": 0.1675,
+   "dr2_ratio": 0.156,
+   "dr2_count_given_ratio": 0.0154,
+   "dr2_ratio_given_count": 0.0038,
+   "aic_count": 7832.4602,
+   "aic_ratio": 7848.0849,
+   "beta_count_std": -0.3608,
+   "p_count": 0.0,
+   "beta_ratio_std": -0.1695,
+   "p_ratio": 0.0342,
+   "better": "count"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "n": 955,
+   "r2_base": 0.102,
+   "dr2_count": 0.0811,
+   "dr2_ratio": 0.0809,
+   "dr2_count_given_ratio": 0.0041,
+   "dr2_ratio_given_count": 0.0038,
+   "aic_count": 7794.1093,
+   "aic_ratio": 7794.4023,
+   "beta_count_std": -0.1951,
+   "p_count": 0.0258,
+   "beta_ratio_std": -0.1777,
+   "p_ratio": 0.0911,
+   "better": "tie (|ΔAIC| ≤ 2)"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "n": 955,
+   "r2_base": 0.086,
+   "dr2_count": 0.1311,
+   "dr2_ratio": 0.1548,
+   "dr2_count_given_ratio": 0.0002,
+   "dr2_ratio_given_count": 0.0238,
+   "aic_count": 7531.9262,
+   "aic_ratio": 7502.6215,
+   "beta_count_std": -0.0378,
+   "p_count": 0.6657,
+   "beta_ratio_std": -0.4436,
+   "p_ratio": 0.0,
+   "better": "ratio"
+  }
+ ],
+ "E_iso": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": -0.0601,
+   "p": 0.4149,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": -0.0528,
+   "p": 0.4836,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": -0.1093,
+   "p": 0.1243,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": -0.2621,
+   "p": 0.0001,
+   "p_holm": 0.0026
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": -0.1837,
+   "p": 0.0155,
+   "p_holm": 0.357
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 391,
+   "rho": 0.1231,
+   "p": 0.0148,
+   "p_holm": 0.3558
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 365,
+   "rho": 0.0622,
+   "p": 0.236,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 156,
+   "rho": 0.081,
+   "p": 0.3145,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 43,
+   "rho": -0.1318,
+   "p": 0.3995,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": -0.3454,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": -0.4034,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": -0.5839,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": -0.6755,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": -0.5863,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 391,
+   "rho": 0.32,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 365,
+   "rho": 0.1017,
+   "p": 0.0522,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 156,
+   "rho": 0.0398,
+   "p": 0.6215,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C8",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 43,
+   "rho": 0.2381,
+   "p": 0.1242,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": 0.0182,
+   "p": 0.8052,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": 0.2047,
+   "p": 0.0061,
+   "p_holm": 0.1533
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": 0.2877,
+   "p": 0.0,
+   "p_holm": 0.0012
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": 0.1003,
+   "p": 0.1389,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": 0.2509,
+   "p": 0.0009,
+   "p_holm": 0.0252
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 391,
+   "rho": 0.342,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 365,
+   "rho": 0.237,
+   "p": 0.0,
+   "p_holm": 0.0002
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 156,
+   "rho": 0.0692,
+   "p": 0.3907,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C3->C9",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 43,
+   "rho": 0.113,
+   "p": 0.4708,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": -0.0132,
+   "p": 0.8579,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": 0.2109,
+   "p": 0.0047,
+   "p_holm": 0.1272
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": -0.0309,
+   "p": 0.6653,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": 0.2104,
+   "p": 0.0017,
+   "p_holm": 0.0489
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": 0.0752,
+   "p": 0.3258,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 397,
+   "rho": 0.3874,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 351,
+   "rho": 0.2824,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 161,
+   "rho": 0.1095,
+   "p": 0.1668,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C7",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 46,
+   "rho": -0.0278,
+   "p": 0.8547,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": -0.1372,
+   "p": 0.0618,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": -0.081,
+   "p": 0.2824,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": -0.3238,
+   "p": 0.0,
+   "p_holm": 0.0001
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": -0.5461,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": -0.4243,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 397,
+   "rho": 0.2976,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 351,
+   "rho": 0.1481,
+   "p": 0.0054,
+   "p_holm": 0.1416
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 161,
+   "rho": 0.0158,
+   "p": 0.8426,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "absolute chrF++",
+   "direction": "C4->C6",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 46,
+   "rho": -0.1388,
+   "p": 0.3575,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": 0.0589,
+   "p": 0.4249,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": 0.1636,
+   "p": 0.0291,
+   "p_holm": 0.349
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": 0.0208,
+   "p": 0.7708,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": -0.1924,
+   "p": 0.0043,
+   "p_holm": 0.0852
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": -0.1085,
+   "p": 0.1552,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 391,
+   "rho": -0.0492,
+   "p": 0.332,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 365,
+   "rho": -0.1453,
+   "p": 0.0054,
+   "p_holm": 0.1028
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 156,
+   "rho": -0.183,
+   "p": 0.0222,
+   "p_holm": 0.2889
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 43,
+   "rho": -0.1748,
+   "p": 0.2623,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": -0.142,
+   "p": 0.0532,
+   "p_holm": 0.5852
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": -0.2001,
+   "p": 0.0074,
+   "p_holm": 0.1183
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": -0.5203,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": -0.6372,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": -0.579,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 391,
+   "rho": -0.1772,
+   "p": 0.0004,
+   "p_holm": 0.0095
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 365,
+   "rho": -0.2978,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 156,
+   "rho": -0.2085,
+   "p": 0.009,
+   "p_holm": 0.1351
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C3 vs C2 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 43,
+   "rho": -0.4123,
+   "p": 0.006,
+   "p_holm": 0.1028
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": 0.0362,
+   "p": 0.6234,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": 0.1778,
+   "p": 0.0176,
+   "p_holm": 0.2459
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": -0.3147,
+   "p": 0.0,
+   "p_holm": 0.0001
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": -0.4069,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": -0.4122,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 397,
+   "rho": -0.3202,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 351,
+   "rho": -0.3247,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 161,
+   "rho": -0.2183,
+   "p": 0.0054,
+   "p_holm": 0.1028
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C6",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 46,
+   "rho": -0.4564,
+   "p": 0.0014,
+   "p_holm": 0.03
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "ratio | fixed count",
+   "level": "1",
+   "n": 186,
+   "rho": -0.0347,
+   "p": 0.6387,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "ratio | fixed count",
+   "level": "2",
+   "n": 178,
+   "rho": -0.0153,
+   "p": 0.8396,
+   "p_holm": 1.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "ratio | fixed count",
+   "level": "3",
+   "n": 199,
+   "rho": -0.4276,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "ratio | fixed count",
+   "level": "4",
+   "n": 219,
+   "rho": -0.4841,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "ratio | fixed count",
+   "level": "5",
+   "n": 173,
+   "rho": -0.4791,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "1–20%",
+   "n": 397,
+   "rho": -0.262,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "21–40%",
+   "n": 351,
+   "rho": -0.311,
+   "p": 0.0,
+   "p_holm": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "41–60%",
+   "n": 161,
+   "rho": -0.1458,
+   "p": 0.0649,
+   "p_holm": 0.6491
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "outcome": "Δ vs clean source",
+   "direction": "C4 vs C1 → C8",
+   "kind": "count | fixed ratio bin",
+   "level": "60%+",
+   "n": 46,
+   "rho": -0.2217,
+   "p": 0.1386,
+   "p_holm": 1.0
+  }
+ ],
+ "F_counterfactual": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "tier",
+   "level": "1",
+   "n": 186,
+   "mean": 6.2322,
+   "lo": 3.7986,
+   "hi": 8.7264,
+   "p": 0.0,
+   "helps": 0.5,
+   "hurts": 0.3011,
+   "ties": 0.1989,
+   "chrf_mixed": 56.4271,
+   "chrf_clean": 50.1949,
+   "p_holm": 0.0001,
+   "verdict": "anchor",
+   "cell": "6.2 [3.8, 8.7] ▲"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "tier",
+   "level": "2",
+   "n": 178,
+   "mean": 5.2077,
+   "lo": 2.9218,
+   "hi": 7.6916,
+   "p": 0.0,
+   "helps": 0.5843,
+   "hurts": 0.3652,
+   "ties": 0.0506,
+   "chrf_mixed": 56.0549,
+   "chrf_clean": 50.8472,
+   "p_holm": 0.0002,
+   "verdict": "anchor",
+   "cell": "5.2 [2.9, 7.7] ▲"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "tier",
+   "level": "3",
+   "n": 199,
+   "mean": -1.1431,
+   "lo": -3.1541,
+   "hi": 0.8869,
+   "p": 0.1803,
+   "helps": 0.4573,
+   "hurts": 0.5327,
+   "ties": 0.0101,
+   "chrf_mixed": 57.6682,
+   "chrf_clean": 58.8113,
+   "p_holm": 0.5409,
+   "verdict": "n.s.",
+   "cell": "-1.1 [-3.2, 0.9]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "tier",
+   "level": "4",
+   "n": 219,
+   "mean": -1.0381,
+   "lo": -3.1496,
+   "hi": 1.0709,
+   "p": 0.8048,
+   "helps": 0.5068,
+   "hurts": 0.4932,
+   "ties": 0.0,
+   "chrf_mixed": 60.6957,
+   "chrf_clean": 61.7338,
+   "p_holm": 1.0,
+   "verdict": "n.s.",
+   "cell": "-1.0 [-3.1, 1.1]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "tier",
+   "level": "5",
+   "n": 173,
+   "mean": -1.0315,
+   "lo": -3.0445,
+   "hi": 1.0823,
+   "p": 0.7042,
+   "helps": 0.4913,
+   "hurts": 0.5087,
+   "ties": 0.0,
+   "chrf_mixed": 54.9136,
+   "chrf_clean": 55.9451,
+   "p_holm": 1.0,
+   "verdict": "n.s.",
+   "cell": "-1.0 [-3.0, 1.1]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 1.5214,
+   "lo": 0.5309,
+   "hi": 2.5416,
+   "p": 0.0046,
+   "helps": 0.5068,
+   "hurts": 0.4429,
+   "ties": 0.0503,
+   "chrf_mixed": 57.3211,
+   "chrf_clean": 55.7997,
+   "p_holm": 0.0183,
+   "verdict": "anchor",
+   "cell": "1.5 [0.5, 2.5] ▲"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "ratio_bin",
+   "level": "1–20%",
+   "n": 391,
+   "mean": 2.1033,
+   "lo": 0.8225,
+   "hi": 3.3885,
+   "p": 0.0007,
+   "helps": 0.5141,
+   "hurts": 0.4041,
+   "ties": 0.0818,
+   "chrf_mixed": 58.253,
+   "chrf_clean": 56.1497,
+   "p_holm": 0.0036,
+   "verdict": "anchor",
+   "cell": "2.1 [0.8, 3.4] ▲"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "ratio_bin",
+   "level": "21–40%",
+   "n": 365,
+   "mean": 2.4813,
+   "lo": 0.9737,
+   "hi": 4.1251,
+   "p": 0.0091,
+   "helps": 0.5342,
+   "hurts": 0.4329,
+   "ties": 0.0329,
+   "chrf_mixed": 58.5998,
+   "chrf_clean": 56.1185,
+   "p_holm": 0.0273,
+   "verdict": "anchor",
+   "cell": "2.5 [1.0, 4.1] ▲"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "ratio_bin",
+   "level": "41–60%",
+   "n": 156,
+   "mean": -2.5302,
+   "lo": -5.7104,
+   "hi": 0.6393,
+   "p": 0.1301,
+   "helps": 0.4231,
+   "hurts": 0.5513,
+   "ties": 0.0256,
+   "chrf_mixed": 52.4576,
+   "chrf_clean": 54.9879,
+   "p_holm": 0.2601,
+   "verdict": "n.s.",
+   "cell": "-2.5 [-5.7, 0.6]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "ratio_bin",
+   "level": "60%+",
+   "n": 43,
+   "mean": 2.7797,
+   "lo": -5.5516,
+   "hi": 11.4183,
+   "p": 0.7788,
+   "helps": 0.5116,
+   "hurts": 0.4884,
+   "ties": 0.0,
+   "chrf_mixed": 55.6364,
+   "chrf_clean": 52.8567,
+   "p_holm": 0.7788,
+   "verdict": "n.s.",
+   "cell": "2.8 [-5.6, 11.4]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 1.5214,
+   "lo": 0.5048,
+   "hi": 2.5744,
+   "p": 0.0046,
+   "helps": 0.5068,
+   "hurts": 0.4429,
+   "ties": 0.0503,
+   "chrf_mixed": 57.3211,
+   "chrf_clean": 55.7997,
+   "p_holm": 0.0183,
+   "verdict": "anchor",
+   "cell": "1.5 [0.5, 2.6] ▲"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "tier",
+   "level": "1",
+   "n": 186,
+   "mean": -10.3489,
+   "lo": -12.6295,
+   "hi": -8.103,
+   "p": 0.0,
+   "helps": 0.1452,
+   "hurts": 0.7634,
+   "ties": 0.0914,
+   "chrf_mixed": 44.993,
+   "chrf_clean": 55.3419,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-10.3 [-12.6, -8.1] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "tier",
+   "level": "2",
+   "n": 178,
+   "mean": -4.2969,
+   "lo": -7.0599,
+   "hi": -1.7093,
+   "p": 0.0024,
+   "helps": 0.3652,
+   "hurts": 0.6236,
+   "ties": 0.0112,
+   "chrf_mixed": 50.2686,
+   "chrf_clean": 54.5655,
+   "p_holm": 0.0024,
+   "verdict": "noise",
+   "cell": "-4.3 [-7.1, -1.7] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "tier",
+   "level": "3",
+   "n": 199,
+   "mean": -17.0561,
+   "lo": -18.9498,
+   "hi": -15.1718,
+   "p": 0.0,
+   "helps": 0.0804,
+   "hurts": 0.9196,
+   "ties": 0.0,
+   "chrf_mixed": 48.8054,
+   "chrf_clean": 65.8615,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-17.1 [-18.9, -15.2] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "tier",
+   "level": "4",
+   "n": 219,
+   "mean": -23.4079,
+   "lo": -25.554,
+   "hi": -21.0971,
+   "p": 0.0,
+   "helps": 0.032,
+   "hurts": 0.968,
+   "ties": 0.0,
+   "chrf_mixed": 49.9136,
+   "chrf_clean": 73.3215,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-23.4 [-25.6, -21.1] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "tier",
+   "level": "5",
+   "n": 173,
+   "mean": -21.3627,
+   "lo": -23.4506,
+   "hi": -19.3846,
+   "p": 0.0,
+   "helps": 0.0173,
+   "hurts": 0.9827,
+   "ties": 0.0,
+   "chrf_mixed": 45.2319,
+   "chrf_clean": 66.5947,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-21.4 [-23.5, -19.4] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": -15.6084,
+   "lo": -16.702,
+   "hi": -14.4887,
+   "p": 0.0,
+   "helps": 0.1236,
+   "hurts": 0.8565,
+   "ties": 0.0199,
+   "chrf_mixed": 47.9424,
+   "chrf_clean": 63.5507,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-15.6 [-16.7, -14.5] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "ratio_bin",
+   "level": "1–20%",
+   "n": 391,
+   "mean": -8.7678,
+   "lo": -10.0237,
+   "hi": -7.6249,
+   "p": 0.0,
+   "helps": 0.1637,
+   "hurts": 0.8031,
+   "ties": 0.0332,
+   "chrf_mixed": 54.1815,
+   "chrf_clean": 62.9493,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-8.8 [-10.0, -7.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "ratio_bin",
+   "level": "21–40%",
+   "n": 365,
+   "mean": -14.9113,
+   "lo": -16.542,
+   "hi": -13.1793,
+   "p": 0.0,
+   "helps": 0.1288,
+   "hurts": 0.8575,
+   "ties": 0.0137,
+   "chrf_mixed": 48.1254,
+   "chrf_clean": 63.0367,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-14.9 [-16.5, -13.2] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "ratio_bin",
+   "level": "41–60%",
+   "n": 156,
+   "mean": -29.6794,
+   "lo": -32.496,
+   "hi": -27.0187,
+   "p": 0.0,
+   "helps": 0.0321,
+   "hurts": 0.9615,
+   "ties": 0.0064,
+   "chrf_mixed": 36.2465,
+   "chrf_clean": 65.9258,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-29.7 [-32.5, -27.0] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "ratio_bin",
+   "level": "60%+",
+   "n": 43,
+   "mean": -32.6782,
+   "lo": -38.9043,
+   "hi": -25.9833,
+   "p": 0.0,
+   "helps": 0.0465,
+   "hurts": 0.9535,
+   "ties": 0.0,
+   "chrf_mixed": 32.0887,
+   "chrf_clean": 64.7669,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-32.7 [-38.9, -26.0] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": -15.6084,
+   "lo": -16.7489,
+   "hi": -14.4395,
+   "p": 0.0,
+   "helps": 0.1236,
+   "hurts": 0.8565,
+   "ties": 0.0199,
+   "chrf_mixed": 47.9424,
+   "chrf_clean": 63.5507,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-15.6 [-16.7, -14.4] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "tier",
+   "level": "1",
+   "n": 186,
+   "mean": -3.8064,
+   "lo": -5.7054,
+   "hi": -1.8305,
+   "p": 0.0,
+   "helps": 0.1183,
+   "hurts": 0.3226,
+   "ties": 0.5591,
+   "chrf_mixed": 62.8434,
+   "chrf_clean": 66.6498,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-3.8 [-5.7, -1.8] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "tier",
+   "level": "2",
+   "n": 178,
+   "mean": 1.1836,
+   "lo": -1.2162,
+   "hi": 3.5847,
+   "p": 0.2303,
+   "helps": 0.3764,
+   "hurts": 0.309,
+   "ties": 0.3146,
+   "chrf_mixed": 67.7611,
+   "chrf_clean": 66.5775,
+   "p_holm": 0.2303,
+   "verdict": "n.s.",
+   "cell": "1.2 [-1.2, 3.6]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "tier",
+   "level": "3",
+   "n": 199,
+   "mean": -13.5781,
+   "lo": -15.5855,
+   "hi": -11.6065,
+   "p": 0.0,
+   "helps": 0.0704,
+   "hurts": 0.7889,
+   "ties": 0.1407,
+   "chrf_mixed": 69.6655,
+   "chrf_clean": 83.2436,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-13.6 [-15.6, -11.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "tier",
+   "level": "4",
+   "n": 219,
+   "mean": -15.5713,
+   "lo": -17.629,
+   "hi": -13.5567,
+   "p": 0.0,
+   "helps": 0.0639,
+   "hurts": 0.8447,
+   "ties": 0.0913,
+   "chrf_mixed": 71.8633,
+   "chrf_clean": 87.4346,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-15.6 [-17.6, -13.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "tier",
+   "level": "5",
+   "n": 173,
+   "mean": -13.3092,
+   "lo": -15.0982,
+   "hi": -11.5985,
+   "p": 0.0,
+   "helps": 0.0578,
+   "hurts": 0.9017,
+   "ties": 0.0405,
+   "chrf_mixed": 67.186,
+   "chrf_clean": 80.4952,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-13.3 [-15.1, -11.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": -9.3319,
+   "lo": -10.3342,
+   "hi": -8.3373,
+   "p": 0.0,
+   "helps": 0.133,
+   "hurts": 0.6419,
+   "ties": 0.2251,
+   "chrf_mixed": 68.0367,
+   "chrf_clean": 77.3685,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-9.3 [-10.3, -8.3] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "ratio_bin",
+   "level": "1–20%",
+   "n": 397,
+   "mean": -5.1267,
+   "lo": -5.9886,
+   "hi": -4.2903,
+   "p": 0.0,
+   "helps": 0.1259,
+   "hurts": 0.5491,
+   "ties": 0.3249,
+   "chrf_mixed": 71.697,
+   "chrf_clean": 76.8237,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-5.1 [-6.0, -4.3] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "ratio_bin",
+   "level": "21–40%",
+   "n": 351,
+   "mean": -9.048,
+   "lo": -10.624,
+   "hi": -7.4542,
+   "p": 0.0,
+   "helps": 0.151,
+   "hurts": 0.6866,
+   "ties": 0.1624,
+   "chrf_mixed": 68.6617,
+   "chrf_clean": 77.7097,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-9.0 [-10.6, -7.5] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "ratio_bin",
+   "level": "41–60%",
+   "n": 161,
+   "mean": -17.6146,
+   "lo": -20.7785,
+   "hi": -14.647,
+   "p": 0.0,
+   "helps": 0.1118,
+   "hurts": 0.764,
+   "ties": 0.1242,
+   "chrf_mixed": 60.3675,
+   "chrf_clean": 77.9821,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-17.6 [-20.8, -14.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "ratio_bin",
+   "level": "60%+",
+   "n": 46,
+   "mean": -18.8013,
+   "lo": -26.5055,
+   "hi": -10.5531,
+   "p": 0.0,
+   "helps": 0.1304,
+   "hurts": 0.6739,
+   "ties": 0.1957,
+   "chrf_mixed": 58.5188,
+   "chrf_clean": 77.3201,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-18.8 [-26.5, -10.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": -9.3319,
+   "lo": -10.2914,
+   "hi": -8.2667,
+   "p": 0.0,
+   "helps": 0.133,
+   "hurts": 0.6419,
+   "ties": 0.2251,
+   "chrf_mixed": 68.0367,
+   "chrf_clean": 77.3685,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-9.3 [-10.3, -8.3] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "tier",
+   "level": "1",
+   "n": 186,
+   "mean": -5.6465,
+   "lo": -7.6127,
+   "hi": -3.6737,
+   "p": 0.0,
+   "helps": 0.2204,
+   "hurts": 0.5645,
+   "ties": 0.2151,
+   "chrf_mixed": 44.4509,
+   "chrf_clean": 50.0974,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-5.6 [-7.6, -3.7] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "tier",
+   "level": "2",
+   "n": 178,
+   "mean": -3.428,
+   "lo": -5.3111,
+   "hi": -1.6272,
+   "p": 0.0,
+   "helps": 0.309,
+   "hurts": 0.6461,
+   "ties": 0.0449,
+   "chrf_mixed": 45.4324,
+   "chrf_clean": 48.8604,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-3.4 [-5.3, -1.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "tier",
+   "level": "3",
+   "n": 199,
+   "mean": -13.2858,
+   "lo": -15.0766,
+   "hi": -11.5682,
+   "p": 0.0,
+   "helps": 0.0653,
+   "hurts": 0.9296,
+   "ties": 0.005,
+   "chrf_mixed": 46.3837,
+   "chrf_clean": 59.6695,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-13.3 [-15.1, -11.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "tier",
+   "level": "4",
+   "n": 219,
+   "mean": -16.7694,
+   "lo": -18.757,
+   "hi": -14.8639,
+   "p": 0.0,
+   "helps": 0.0457,
+   "hurts": 0.9543,
+   "ties": 0.0,
+   "chrf_mixed": 48.2753,
+   "chrf_clean": 65.0447,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-16.8 [-18.8, -14.9] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "tier",
+   "level": "5",
+   "n": 173,
+   "mean": -13.9559,
+   "lo": -15.5614,
+   "hi": -12.3985,
+   "p": 0.0,
+   "helps": 0.0405,
+   "hurts": 0.9595,
+   "ties": 0.0,
+   "chrf_mixed": 42.4107,
+   "chrf_clean": 56.3666,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-14.0 [-15.6, -12.4] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": -10.8808,
+   "lo": -11.7697,
+   "hi": -9.9994,
+   "p": 0.0,
+   "helps": 0.1319,
+   "hurts": 0.8168,
+   "ties": 0.0513,
+   "chrf_mixed": 45.544,
+   "chrf_clean": 56.4248,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-10.9 [-11.8, -10.0] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "ratio_bin",
+   "level": "1–20%",
+   "n": 397,
+   "mean": -6.4917,
+   "lo": -7.3739,
+   "hi": -5.6739,
+   "p": 0.0,
+   "helps": 0.1461,
+   "hurts": 0.7632,
+   "ties": 0.0907,
+   "chrf_mixed": 50.9266,
+   "chrf_clean": 57.4183,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-6.5 [-7.4, -5.7] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "ratio_bin",
+   "level": "21–40%",
+   "n": 351,
+   "mean": -9.3582,
+   "lo": -10.6639,
+   "hi": -8.0461,
+   "p": 0.0,
+   "helps": 0.1567,
+   "hurts": 0.8148,
+   "ties": 0.0285,
+   "chrf_mixed": 45.9508,
+   "chrf_clean": 55.309,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-9.4 [-10.7, -8.0] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "ratio_bin",
+   "level": "41–60%",
+   "n": 161,
+   "mean": -21.1126,
+   "lo": -23.5856,
+   "hi": -18.5763,
+   "p": 0.0,
+   "helps": 0.0683,
+   "hurts": 0.9193,
+   "ties": 0.0124,
+   "chrf_mixed": 35.4436,
+   "chrf_clean": 56.5562,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-21.1 [-23.6, -18.6] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "ratio_bin",
+   "level": "60%+",
+   "n": 46,
+   "mean": -24.5674,
+   "lo": -30.4591,
+   "hi": -18.4092,
+   "p": 0.0,
+   "helps": 0.0435,
+   "hurts": 0.9348,
+   "ties": 0.0217,
+   "chrf_mixed": 31.3382,
+   "chrf_clean": 55.9057,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-24.6 [-30.5, -18.4] ▼"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": -10.8808,
+   "lo": -11.7266,
+   "hi": -10.0214,
+   "p": 0.0,
+   "helps": 0.1319,
+   "hurts": 0.8168,
+   "ties": 0.0513,
+   "chrf_mixed": 45.544,
+   "chrf_clean": 56.4248,
+   "p_holm": 0.0,
+   "verdict": "noise",
+   "cell": "-10.9 [-11.7, -10.0] ▼"
+  }
+ ],
+ "G_direct_spillover": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "component": "direct (slot words)",
+   "by": "tier",
+   "level": "All",
+   "n": 950,
+   "mean": 7.127,
+   "lo": 4.681,
+   "hi": 9.559,
+   "p": 0.0,
+   "rec_mixed": 52.117,
+   "rec_clean": 44.99,
+   "p_holm": 0.0,
+   "cell": "7.1 [4.7, 9.6]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "component": "direct (slot words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 950,
+   "mean": 7.127,
+   "lo": 4.696,
+   "hi": 9.638,
+   "p": 0.0,
+   "rec_mixed": 52.117,
+   "rec_clean": 44.99,
+   "p_holm": 0.0,
+   "cell": "7.1 [4.7, 9.6]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "component": "spillover (context words)",
+   "by": "tier",
+   "level": "All",
+   "n": 947,
+   "mean": 0.164,
+   "lo": -0.846,
+   "hi": 1.112,
+   "p": 0.57,
+   "rec_mixed": 61.919,
+   "rec_clean": 61.755,
+   "p_holm": 1.0,
+   "cell": "0.2 [-0.8, 1.1]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C6",
+   "component": "spillover (context words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 947,
+   "mean": 0.164,
+   "lo": -0.831,
+   "hi": 1.184,
+   "p": 0.57,
+   "rec_mixed": 61.919,
+   "rec_clean": 61.755,
+   "p_holm": 1.0,
+   "cell": "0.2 [-0.8, 1.2]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "component": "direct (slot words)",
+   "by": "tier",
+   "level": "All",
+   "n": 910,
+   "mean": -40.582,
+   "lo": -43.009,
+   "hi": -38.072,
+   "p": 0.0,
+   "rec_mixed": 14.714,
+   "rec_clean": 55.296,
+   "p_holm": 0.0,
+   "cell": "-40.6 [-43.0, -38.1]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "component": "direct (slot words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 910,
+   "mean": -40.582,
+   "lo": -42.982,
+   "hi": -37.967,
+   "p": 0.0,
+   "rec_mixed": 14.714,
+   "rec_clean": 55.296,
+   "p_holm": 0.0,
+   "cell": "-40.6 [-43.0, -38.0]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "component": "spillover (context words)",
+   "by": "tier",
+   "level": "All",
+   "n": 949,
+   "mean": 1.385,
+   "lo": 0.447,
+   "hi": 2.379,
+   "p": 0.009,
+   "rec_mixed": 63.238,
+   "rec_clean": 61.853,
+   "p_holm": 0.043,
+   "cell": "1.4 [0.4, 2.4]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C3 vs C2 → C8",
+   "component": "spillover (context words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 949,
+   "mean": 1.385,
+   "lo": 0.467,
+   "hi": 2.369,
+   "p": 0.009,
+   "rec_mixed": 63.238,
+   "rec_clean": 61.853,
+   "p_holm": 0.043,
+   "cell": "1.4 [0.5, 2.4]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "component": "direct (slot words)",
+   "by": "tier",
+   "level": "All",
+   "n": 950,
+   "mean": -22.901,
+   "lo": -25.213,
+   "hi": -20.717,
+   "p": 0.0,
+   "rec_mixed": 54.963,
+   "rec_clean": 77.864,
+   "p_holm": 0.0,
+   "cell": "-22.9 [-25.2, -20.7]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "component": "direct (slot words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 950,
+   "mean": -22.901,
+   "lo": -25.162,
+   "hi": -20.662,
+   "p": 0.0,
+   "rec_mixed": 54.963,
+   "rec_clean": 77.864,
+   "p_holm": 0.0,
+   "cell": "-22.9 [-25.2, -20.7]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "component": "spillover (context words)",
+   "by": "tier",
+   "level": "All",
+   "n": 947,
+   "mean": -0.862,
+   "lo": -1.406,
+   "hi": -0.281,
+   "p": 0.001,
+   "rec_mixed": 76.255,
+   "rec_clean": 77.117,
+   "p_holm": 0.005,
+   "cell": "-0.9 [-1.4, -0.3]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C6",
+   "component": "spillover (context words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 947,
+   "mean": -0.862,
+   "lo": -1.44,
+   "hi": -0.3,
+   "p": 0.001,
+   "rec_mixed": 76.255,
+   "rec_clean": 77.117,
+   "p_holm": 0.004,
+   "cell": "-0.9 [-1.4, -0.3]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "component": "direct (slot words)",
+   "by": "tier",
+   "level": "All",
+   "n": 910,
+   "mean": -24.761,
+   "lo": -26.67,
+   "hi": -22.794,
+   "p": 0.0,
+   "rec_mixed": 14.814,
+   "rec_clean": 39.575,
+   "p_holm": 0.0,
+   "cell": "-24.8 [-26.7, -22.8]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "component": "direct (slot words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 910,
+   "mean": -24.761,
+   "lo": -26.832,
+   "hi": -22.807,
+   "p": 0.0,
+   "rec_mixed": 14.814,
+   "rec_clean": 39.575,
+   "p_holm": 0.0,
+   "cell": "-24.8 [-26.8, -22.8]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "component": "spillover (context words)",
+   "by": "tier",
+   "level": "All",
+   "n": 949,
+   "mean": -0.29,
+   "lo": -0.97,
+   "hi": 0.441,
+   "p": 0.302,
+   "rec_mixed": 58.287,
+   "rec_clean": 58.577,
+   "p_holm": 1.0,
+   "cell": "-0.3 [-1.0, 0.4]"
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "pair": "C4 vs C1 → C8",
+   "component": "spillover (context words)",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 949,
+   "mean": -0.29,
+   "lo": -0.991,
+   "hi": 0.398,
+   "p": 0.302,
+   "rec_mixed": 58.287,
+   "rec_clean": 58.577,
+   "p_holm": 1.0,
+   "cell": "-0.3 [-1.0, 0.4]"
+  }
+ ],
+ "G_token_type": [
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "POS of English words",
+   "level": "includes adj./adv. (no verb)",
+   "n": 400,
+   "mean": -11.202,
+   "lo": -12.823,
+   "hi": -9.555,
+   "p": 0.0,
+   "adj_mean": -9.72,
+   "adj_lo": -11.211,
+   "adj_hi": -8.129,
+   "slot_mean": -24.477,
+   "slot_lo": -27.716,
+   "slot_hi": -21.14,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "POS of English words",
+   "level": "only nouns",
+   "n": 380,
+   "mean": -5.589,
+   "lo": -6.981,
+   "hi": -4.3,
+   "p": 0.0,
+   "adj_mean": -8.02,
+   "adj_lo": -9.554,
+   "adj_hi": -6.685,
+   "slot_mean": -17.988,
+   "slot_lo": -21.845,
+   "slot_hi": -14.339,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "POS of English words",
+   "level": "includes a verb",
+   "n": 141,
+   "mean": -13.941,
+   "lo": -16.683,
+   "hi": -11.106,
+   "p": 0.0,
+   "adj_mean": -12.321,
+   "adj_lo": -14.728,
+   "adj_hi": -9.566,
+   "slot_mean": -31.324,
+   "slot_lo": -36.939,
+   "slot_hi": -26.075,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "POS of English words",
+   "level": "function words / other",
+   "n": 34,
+   "mean": -10.043,
+   "lo": -14.754,
+   "hi": -5.065,
+   "p": 0.0,
+   "adj_mean": -7.033,
+   "adj_lo": -11.622,
+   "adj_hi": -2.266,
+   "slot_mean": -23.824,
+   "slot_lo": -36.619,
+   "slot_hi": -10.832,
+   "p_holm": 0.002
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "loanword status",
+   "level": "fresh switch",
+   "n": 912,
+   "mean": -9.342,
+   "lo": -10.373,
+   "hi": -8.337,
+   "p": 0.0,
+   "adj_mean": -9.47,
+   "adj_lo": -10.487,
+   "adj_hi": -8.545,
+   "slot_mean": -22.73,
+   "slot_lo": -25.022,
+   "slot_hi": -20.281,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "loanword status",
+   "level": "established loanword",
+   "n": 43,
+   "mean": -9.118,
+   "lo": -13.964,
+   "hi": -4.584,
+   "p": 0.0,
+   "adj_mean": -6.393,
+   "adj_lo": -10.457,
+   "adj_hi": -2.981,
+   "slot_mean": -26.512,
+   "slot_lo": -34.575,
+   "slot_hi": -18.487,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "span structure (tiers ≥ 2)",
+   "level": "scattered switches",
+   "n": 686,
+   "mean": -10.789,
+   "lo": -11.87,
+   "hi": -9.706,
+   "p": 0.0,
+   "adj_mean": -10.182,
+   "adj_lo": -11.299,
+   "adj_hi": -8.954,
+   "slot_mean": -26.095,
+   "slot_lo": -28.453,
+   "slot_hi": -23.67,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "span structure (tiers ≥ 2)",
+   "level": "one contiguous span",
+   "n": 83,
+   "mean": -9.671,
+   "lo": -14.867,
+   "hi": -4.149,
+   "p": 0.0,
+   "adj_mean": -14.692,
+   "adj_lo": -19.361,
+   "adj_hi": -9.731,
+   "slot_mean": -17.53,
+   "slot_lo": -26.307,
+   "slot_hi": -9.216,
+   "p_holm": 0.003
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "position of first English word",
+   "level": "sentence-initial",
+   "n": 580,
+   "mean": -11.944,
+   "lo": -13.25,
+   "hi": -10.647,
+   "p": 0.0,
+   "adj_mean": -9.98,
+   "adj_lo": -11.245,
+   "adj_hi": -8.608,
+   "slot_mean": -27.458,
+   "slot_lo": -30.148,
+   "slot_hi": -24.8,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "position of first English word",
+   "level": "medial",
+   "n": 344,
+   "mean": -5.481,
+   "lo": -7.091,
+   "hi": -3.948,
+   "p": 0.0,
+   "adj_mean": -8.323,
+   "adj_lo": -9.878,
+   "adj_hi": -6.655,
+   "slot_mean": -14.804,
+   "slot_lo": -18.729,
+   "slot_hi": -10.87,
+   "p_holm": 0.0
+  },
+  {
+   "pair": "C4 vs C1 → C6",
+   "family": "position of first English word",
+   "level": "sentence-final",
+   "n": 31,
+   "mean": -3.193,
+   "lo": -8.353,
+   "hi": 1.15,
+   "p": 0.274,
+   "adj_mean": -8.408,
+   "adj_lo": -14.143,
+   "adj_hi": -3.406,
+   "slot_mean": -27.419,
+   "slot_lo": -46.774,
+   "slot_hi": -8.065,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "POS of English words",
+   "level": "includes adj./adv. (no verb)",
+   "n": 400,
+   "mean": 0.345,
+   "lo": -1.148,
+   "hi": 1.852,
+   "p": 0.673,
+   "adj_mean": 1.338,
+   "adj_lo": -0.069,
+   "adj_hi": 2.977,
+   "slot_mean": 6.196,
+   "slot_lo": 2.596,
+   "slot_hi": 9.925,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "POS of English words",
+   "level": "only nouns",
+   "n": 380,
+   "mean": 3.232,
+   "lo": 1.609,
+   "hi": 4.791,
+   "p": 0.0,
+   "adj_mean": 1.58,
+   "adj_lo": 0.071,
+   "adj_hi": 3.073,
+   "slot_mean": 10.931,
+   "slot_lo": 6.551,
+   "slot_hi": 15.182,
+   "p_holm": 0.004
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "POS of English words",
+   "level": "includes a verb",
+   "n": 141,
+   "mean": 0.424,
+   "lo": -2.405,
+   "hi": 3.538,
+   "p": 0.562,
+   "adj_mean": 1.68,
+   "adj_lo": -1.275,
+   "adj_hi": 4.518,
+   "slot_mean": 1.466,
+   "slot_lo": -4.646,
+   "slot_hi": 7.814,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "POS of English words",
+   "level": "function words / other",
+   "n": 34,
+   "mean": 0.785,
+   "lo": -2.463,
+   "hi": 4.019,
+   "p": 0.765,
+   "adj_mean": 2.365,
+   "adj_lo": -0.746,
+   "adj_hi": 5.239,
+   "slot_mean": -0.539,
+   "slot_lo": -11.863,
+   "slot_hi": 11.327,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "loanword status",
+   "level": "fresh switch",
+   "n": 912,
+   "mean": 1.574,
+   "lo": 0.485,
+   "hi": 2.737,
+   "p": 0.005,
+   "adj_mean": 1.493,
+   "adj_lo": 0.384,
+   "adj_hi": 2.546,
+   "slot_mean": 7.606,
+   "slot_lo": 5.098,
+   "slot_hi": 10.243,
+   "p_holm": 0.046
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "loanword status",
+   "level": "established loanword",
+   "n": 43,
+   "mean": 0.411,
+   "lo": -3.223,
+   "hi": 3.909,
+   "p": 0.837,
+   "adj_mean": 2.114,
+   "adj_lo": -1.287,
+   "adj_hi": 5.481,
+   "slot_mean": -2.984,
+   "slot_lo": -12.288,
+   "slot_hi": 6.551,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "span structure (tiers ≥ 2)",
+   "level": "scattered switches",
+   "n": 686,
+   "mean": 0.428,
+   "lo": -0.607,
+   "hi": 1.488,
+   "p": 0.294,
+   "adj_mean": 0.686,
+   "adj_lo": -0.485,
+   "adj_hi": 1.843,
+   "slot_mean": 4.598,
+   "slot_lo": 2.004,
+   "slot_hi": 7.092,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "span structure (tiers ≥ 2)",
+   "level": "one contiguous span",
+   "n": 83,
+   "mean": -0.001,
+   "lo": -4.939,
+   "hi": 5.022,
+   "p": 0.941,
+   "adj_mean": -2.133,
+   "adj_lo": -7.461,
+   "adj_hi": 3.133,
+   "slot_mean": 5.02,
+   "slot_lo": -3.655,
+   "slot_hi": 13.154,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "position of first English word",
+   "level": "sentence-initial",
+   "n": 580,
+   "mean": 0.416,
+   "lo": -0.832,
+   "hi": 1.715,
+   "p": 0.274,
+   "adj_mean": 1.821,
+   "adj_lo": 0.39,
+   "adj_hi": 3.287,
+   "slot_mean": 4.461,
+   "slot_lo": 1.679,
+   "slot_hi": 7.239,
+   "p_holm": 1.0
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "position of first English word",
+   "level": "medial",
+   "n": 344,
+   "mean": 3.429,
+   "lo": 1.596,
+   "hi": 5.282,
+   "p": 0.001,
+   "adj_mean": 1.549,
+   "adj_lo": -0.195,
+   "adj_hi": 3.475,
+   "slot_mean": 12.71,
+   "slot_lo": 8.06,
+   "slot_hi": 17.457,
+   "p_holm": 0.015
+  },
+  {
+   "pair": "C3 vs C2 → C6",
+   "family": "position of first English word",
+   "level": "sentence-final",
+   "n": 31,
+   "mean": 1.044,
+   "lo": -2.823,
+   "hi": 5.138,
+   "p": 0.777,
+   "adj_mean": -4.383,
+   "adj_lo": -9.123,
+   "adj_hi": 0.894,
+   "slot_mean": -4.839,
+   "slot_lo": -22.581,
+   "slot_hi": 11.29,
+   "p_holm": 1.0
+  }
+ ],
+ "H_dialect": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 53.41,
+   "dmr_ctx": 56.87,
+   "sbl": 23.27,
+   "collapse": 4.5
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 53.41,
+   "dmr_ctx": 56.87,
+   "sbl": 23.27,
+   "collapse": 4.5
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 49.96,
+   "dmr_ctx": 53.8,
+   "sbl": 13.18,
+   "collapse": 1.15
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 49.96,
+   "dmr_ctx": 53.8,
+   "sbl": 13.18,
+   "collapse": 1.15
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 50.01,
+   "dmr_ctx": 53.52,
+   "sbl": 12.25,
+   "collapse": 0.73
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 50.01,
+   "dmr_ctx": 53.52,
+   "sbl": 12.25,
+   "collapse": 0.73
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 52.48,
+   "dmr_ctx": 56.28,
+   "sbl": 23.19,
+   "collapse": 1.99
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 52.48,
+   "dmr_ctx": 56.28,
+   "sbl": 23.19,
+   "collapse": 1.99
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 25.3,
+   "dmr_ctx": 26.19,
+   "sbl": 13.03,
+   "collapse": 0.52
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C5->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 25.3,
+   "dmr_ctx": 26.19,
+   "sbl": 13.03,
+   "collapse": 0.52
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 33.07,
+   "dmr_ctx": 38.23,
+   "sbl": 32.81,
+   "collapse": 3.14
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C2->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 33.07,
+   "dmr_ctx": 38.23,
+   "sbl": 32.81,
+   "collapse": 3.14
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 34.1,
+   "dmr_ctx": 42.37,
+   "sbl": 31.88,
+   "collapse": 0.31
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 34.1,
+   "dmr_ctx": 42.37,
+   "sbl": 31.88,
+   "collapse": 0.31
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 39.3,
+   "dmr_ctx": 45.14,
+   "sbl": 13.97,
+   "collapse": 0.21
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C1->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 39.3,
+   "dmr_ctx": 45.14,
+   "sbl": 13.97,
+   "collapse": 0.21
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "dmr": 35.68,
+   "dmr_ctx": 45.42,
+   "sbl": 13.77,
+   "collapse": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "dmr": 35.68,
+   "dmr_ctx": 45.42,
+   "sbl": 13.77,
+   "collapse": 0.0
+  }
+ ],
+ "I_english": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 0.05,
+   "lo": 0.0,
+   "hi": 0.16
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 0.05,
+   "lo": 0.0,
+   "hi": 0.16
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 0.25,
+   "lo": 0.05,
+   "hi": 0.55
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 0.25,
+   "lo": 0.05,
+   "hi": 0.55
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 31.47,
+   "lo": 29.1,
+   "hi": 33.95
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 31.47,
+   "lo": 29.03,
+   "hi": 33.98
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 25.11,
+   "lo": 22.81,
+   "hi": 27.32
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C8",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 25.11,
+   "lo": 22.85,
+   "hi": 27.26
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 97.81,
+   "lo": 96.95,
+   "hi": 98.56
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 97.81,
+   "lo": 96.97,
+   "hi": 98.55
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 99.38,
+   "lo": 98.96,
+   "hi": 99.71
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 99.38,
+   "lo": 98.96,
+   "hi": 99.73
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 97.1,
+   "lo": 96.25,
+   "hi": 97.85
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C7",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 97.1,
+   "lo": 96.3,
+   "hi": 97.84
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 98.53,
+   "lo": 97.84,
+   "hi": 99.14
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C9",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 98.53,
+   "lo": 97.82,
+   "hi": 99.12
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 99.36,
+   "lo": 98.83,
+   "hi": 99.76
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 99.36,
+   "lo": 98.82,
+   "hi": 99.76
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 100.0,
+   "lo": 100.0,
+   "hi": 100.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 100.0,
+   "lo": 100.0,
+   "hi": 100.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 91.64,
+   "lo": 90.16,
+   "hi": 93.06
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 91.64,
+   "lo": 90.12,
+   "hi": 93.04
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "metric": "uer",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 92.23,
+   "lo": 90.81,
+   "hi": 93.58
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C8",
+   "metric": "uer",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 92.23,
+   "lo": 90.8,
+   "hi": 93.63
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 98.68,
+   "lo": 98.04,
+   "hi": 99.27
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 98.68,
+   "lo": 98.09,
+   "hi": 99.26
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 99.43,
+   "lo": 99.03,
+   "hi": 99.75
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 99.43,
+   "lo": 98.98,
+   "hi": 99.77
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 99.25,
+   "lo": 98.79,
+   "hi": 99.65
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C7",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 99.25,
+   "lo": 98.79,
+   "hi": 99.65
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "metric": "etr",
+   "by": "tier",
+   "level": "All",
+   "n": 955,
+   "mean": 98.7,
+   "lo": 98.03,
+   "hi": 99.27
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C9",
+   "metric": "etr",
+   "by": "ratio_bin",
+   "level": "All",
+   "n": 955,
+   "mean": 98.7,
+   "lo": 98.03,
+   "hi": 99.29
+  }
+ ],
+ "J_errors_all": [
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "untranslated English",
+   "n": 955,
+   "rate": 0.1
+  },
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "Standard-Bangla leakage",
+   "n": 955,
+   "rate": 27.85
+  },
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "missed dialect markers (<50%)",
+   "n": 955,
+   "rate": 33.72
+  },
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "wrong script",
+   "n": 955,
+   "rate": 0.1
+  },
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.21
+  },
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 1.15
+  },
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 25.97
+  },
+  {
+   "direction": "C3->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 2.93
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "untranslated English",
+   "n": 955,
+   "rate": 0.1
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "Standard-Bangla leakage",
+   "n": 955,
+   "rate": 27.85
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "missed dialect markers (<50%)",
+   "n": 955,
+   "rate": 33.72
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "wrong script",
+   "n": 955,
+   "rate": 0.1
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.21
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 1.15
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 25.97
+  },
+  {
+   "direction": "C3->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 2.93
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "untranslated English",
+   "n": 955,
+   "rate": 49.01
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "Standard-Bangla leakage",
+   "n": 955,
+   "rate": 61.15
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "missed dialect markers (<50%)",
+   "n": 955,
+   "rate": 51.83
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "wrong script",
+   "n": 955,
+   "rate": 0.0
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.63
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 3.04
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 35.39
+  },
+  {
+   "direction": "C3->C8",
+   "by": "tier",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 0.73
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "untranslated English",
+   "n": 955,
+   "rate": 49.01
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "Standard-Bangla leakage",
+   "n": 955,
+   "rate": 61.15
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "missed dialect markers (<50%)",
+   "n": 955,
+   "rate": 51.83
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "wrong script",
+   "n": 955,
+   "rate": 0.0
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.63
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 3.04
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 35.39
+  },
+  {
+   "direction": "C3->C8",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 0.73
+  },
+  {
+   "direction": "C3->C9",
+   "by": "tier",
+   "level": "All",
+   "category": "over-translated English",
+   "n": 955,
+   "rate": 3.98
+  },
+  {
+   "direction": "C3->C9",
+   "by": "tier",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.42
+  },
+  {
+   "direction": "C3->C9",
+   "by": "tier",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 1.26
+  },
+  {
+   "direction": "C3->C9",
+   "by": "tier",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 29.74
+  },
+  {
+   "direction": "C3->C9",
+   "by": "tier",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 6.49
+  },
+  {
+   "direction": "C3->C9",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "over-translated English",
+   "n": 955,
+   "rate": 3.98
+  },
+  {
+   "direction": "C3->C9",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.42
+  },
+  {
+   "direction": "C3->C9",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 1.26
+  },
+  {
+   "direction": "C3->C9",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 29.74
+  },
+  {
+   "direction": "C3->C9",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 6.49
+  },
+  {
+   "direction": "C4->C7",
+   "by": "tier",
+   "level": "All",
+   "category": "over-translated English",
+   "n": 955,
+   "rate": 1.47
+  },
+  {
+   "direction": "C4->C7",
+   "by": "tier",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.42
+  },
+  {
+   "direction": "C4->C7",
+   "by": "tier",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 0.52
+  },
+  {
+   "direction": "C4->C7",
+   "by": "tier",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 11.52
+  },
+  {
+   "direction": "C4->C7",
+   "by": "tier",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 17.8
+  },
+  {
+   "direction": "C4->C7",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "over-translated English",
+   "n": 955,
+   "rate": 1.47
+  },
+  {
+   "direction": "C4->C7",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.42
+  },
+  {
+   "direction": "C4->C7",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 0.52
+  },
+  {
+   "direction": "C4->C7",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 11.52
+  },
+  {
+   "direction": "C4->C7",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 17.8
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "untranslated English",
+   "n": 955,
+   "rate": 0.52
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "Standard-Bangla leakage",
+   "n": 955,
+   "rate": 43.46
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "missed dialect markers (<50%)",
+   "n": 955,
+   "rate": 30.58
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "wrong script",
+   "n": 955,
+   "rate": 0.42
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.1
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 1.05
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 18.74
+  },
+  {
+   "direction": "C4->C6",
+   "by": "tier",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 4.61
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "untranslated English",
+   "n": 955,
+   "rate": 0.52
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "Standard-Bangla leakage",
+   "n": 955,
+   "rate": 43.46
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "missed dialect markers (<50%)",
+   "n": 955,
+   "rate": 30.58
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "wrong script",
+   "n": 955,
+   "rate": 0.42
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "omission (len < 0.75×ref)",
+   "n": 955,
+   "rate": 0.1
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "addition (len > 1.33×ref)",
+   "n": 955,
+   "rate": 1.05
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "spelling drift (near-miss words ≥20%)",
+   "n": 955,
+   "rate": 18.74
+  },
+  {
+   "direction": "C4->C6",
+   "by": "ratio_bin",
+   "level": "All",
+   "category": "exact match",
+   "n": 955,
+   "rate": 4.61
+  }
+ ],
+ "K_metric_agreement_all": [
+  {
+   "direction": "C3->C6",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~bleu",
+   "rho": 0.821,
+   "n": 955
+  },
+  {
+   "direction": "C3->C6",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~semsim",
+   "rho": 0.655,
+   "n": 955
+  },
+  {
+   "direction": "C3->C6",
+   "by": "all",
+   "level": "All",
+   "pair": "bleu~semsim",
+   "rho": 0.537,
+   "n": 955
+  },
+  {
+   "direction": "C3->C8",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~bleu",
+   "rho": 0.743,
+   "n": 955
+  },
+  {
+   "direction": "C3->C8",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~semsim",
+   "rho": 0.705,
+   "n": 955
+  },
+  {
+   "direction": "C3->C8",
+   "by": "all",
+   "level": "All",
+   "pair": "bleu~semsim",
+   "rho": 0.426,
+   "n": 955
+  },
+  {
+   "direction": "C3->C9",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~bleu",
+   "rho": 0.909,
+   "n": 955
+  },
+  {
+   "direction": "C3->C9",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~semsim",
+   "rho": 0.731,
+   "n": 955
+  },
+  {
+   "direction": "C3->C9",
+   "by": "all",
+   "level": "All",
+   "pair": "bleu~semsim",
+   "rho": 0.643,
+   "n": 955
+  },
+  {
+   "direction": "C4->C7",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~bleu",
+   "rho": 0.955,
+   "n": 955
+  },
+  {
+   "direction": "C4->C7",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~semsim",
+   "rho": 0.796,
+   "n": 955
+  },
+  {
+   "direction": "C4->C7",
+   "by": "all",
+   "level": "All",
+   "pair": "bleu~semsim",
+   "rho": 0.756,
+   "n": 955
+  },
+  {
+   "direction": "C4->C6",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~bleu",
+   "rho": 0.886,
+   "n": 955
+  },
+  {
+   "direction": "C4->C6",
+   "by": "all",
+   "level": "All",
+   "pair": "chrf~semsim",
+   "rho": 0.719,
+   "n": 955
+  },
+  {
+   "direction": "C4->C6",
+   "by": "all",
+   "level": "All",
+   "pair": "bleu~semsim",
+   "rho": 0.628,
+   "n": 955
+  }
+ ],
+ "K_semsim_copy_C5C6": 78.36847057068063,
+ "K_chrf_copy_C5C6": 0.38301665018523123,
+ "L_slopes": [
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "model": "raw",
+   "slope_per_10pp": -1.034,
+   "lo": -1.808,
+   "hi": -0.26,
+   "p": 0.009
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "model": "length-adjusted",
+   "slope_per_10pp": -0.545,
+   "lo": -1.48,
+   "hi": 0.39,
+   "p": 0.253
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C6",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": -0.875,
+   "lo": -1.846,
+   "hi": 0.095,
+   "p": 0.077
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "model": "raw",
+   "slope_per_10pp": -4.735,
+   "lo": -5.384,
+   "hi": -4.086,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "model": "length-adjusted",
+   "slope_per_10pp": -3.388,
+   "lo": -4.147,
+   "hi": -2.63,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C8",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": -4.223,
+   "lo": -5.064,
+   "hi": -3.383,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "model": "raw",
+   "slope_per_10pp": 3.04,
+   "lo": 2.403,
+   "hi": 3.676,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "model": "length-adjusted",
+   "slope_per_10pp": 4.56,
+   "lo": 3.757,
+   "hi": 5.363,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C3->C9",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": 4.795,
+   "lo": 3.878,
+   "hi": 5.712,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "model": "raw",
+   "slope_per_10pp": 2.229,
+   "lo": 1.639,
+   "hi": 2.819,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "model": "length-adjusted",
+   "slope_per_10pp": 4.158,
+   "lo": 3.387,
+   "hi": 4.929,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C7",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": 4.629,
+   "lo": 3.745,
+   "hi": 5.513,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "model": "raw",
+   "slope_per_10pp": -2.756,
+   "lo": -3.577,
+   "hi": -1.936,
+   "p": 0.0
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "model": "length-adjusted",
+   "slope_per_10pp": -1.225,
+   "lo": -2.2,
+   "hi": -0.25,
+   "p": 0.014
+  },
+  {
+   "system": "NLLB-200 600M (LoRA)",
+   "direction": "C4->C6",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": -1.607,
+   "lo": -2.623,
+   "hi": -0.591,
+   "p": 0.002
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "model": "raw",
+   "slope_per_10pp": 0.009,
+   "lo": -0.048,
+   "hi": 0.066,
+   "p": 0.756
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "model": "length-adjusted",
+   "slope_per_10pp": 0.063,
+   "lo": 0.005,
+   "hi": 0.121,
+   "p": 0.032
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C6",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": 0.044,
+   "lo": -0.012,
+   "hi": 0.1,
+   "p": 0.124
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "model": "raw",
+   "slope_per_10pp": -5.456,
+   "lo": -5.973,
+   "hi": -4.939,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "model": "length-adjusted",
+   "slope_per_10pp": -4.34,
+   "lo": -4.953,
+   "hi": -3.727,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C8",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": -5.199,
+   "lo": -6.009,
+   "hi": -4.39,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "model": "raw",
+   "slope_per_10pp": 3.403,
+   "lo": 2.821,
+   "hi": 3.986,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "model": "length-adjusted",
+   "slope_per_10pp": 5.008,
+   "lo": 4.313,
+   "hi": 5.704,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C3->C9",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": 5.455,
+   "lo": 4.632,
+   "hi": 6.277,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "model": "raw",
+   "slope_per_10pp": 2.979,
+   "lo": 2.357,
+   "hi": 3.602,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "model": "length-adjusted",
+   "slope_per_10pp": 4.983,
+   "lo": 4.206,
+   "hi": 5.759,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C7",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": 4.94,
+   "lo": 3.99,
+   "hi": 5.889,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "model": "raw",
+   "slope_per_10pp": -7.248,
+   "lo": -7.689,
+   "hi": -6.806,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "model": "length-adjusted",
+   "slope_per_10pp": -5.367,
+   "lo": -5.927,
+   "hi": -4.806,
+   "p": 0.0
+  },
+  {
+   "system": "Copy baseline",
+   "direction": "C4->C6",
+   "model": "per extra English word (length-adj.)",
+   "slope_per_10pp": -6.483,
+   "lo": -7.196,
+   "hi": -5.77,
+   "p": 0.0
+  }
+ ],
+ "M_matched": [
+  {
+   "direction": "C3->C6",
+   "n_pairs": 29,
+   "mean_delta": -1.255,
+   "share_worse": 0.517,
+   "p_wilcoxon": 0.728
+  },
+  {
+   "direction": "C3->C8",
+   "n_pairs": 29,
+   "mean_delta": -8.787,
+   "share_worse": 0.621,
+   "p_wilcoxon": 0.025
+  },
+  {
+   "direction": "C3->C9",
+   "n_pairs": 29,
+   "mean_delta": 9.363,
+   "share_worse": 0.31,
+   "p_wilcoxon": 0.019
+  },
+  {
+   "direction": "C4->C6",
+   "n_pairs": 29,
+   "mean_delta": 3.289,
+   "share_worse": 0.414,
+   "p_wilcoxon": 0.598
+  },
+  {
+   "direction": "C4->C7",
+   "n_pairs": 29,
+   "mean_delta": 6.333,
+   "share_worse": 0.207,
+   "p_wilcoxon": 0.045
+  }
+ ],
+ "N_dialect_distance": {
+  "tercile_edges": [
+   0.0,
+   0.18,
+   0.35,
+   0.94
+  ],
+  "rows": [
+   {
+    "kind": "quality",
+    "direction": "C1->C6",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": 88.506,
+    "lo": 87.496,
+    "hi": 89.526,
+    "rho_dd": -0.592,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C1->C6",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": 81.597,
+    "lo": 80.246,
+    "hi": 82.941,
+    "rho_dd": -0.592,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C1->C6",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": 62.029,
+    "lo": 59.643,
+    "hi": 64.387,
+    "rho_dd": -0.592,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C4->C6",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": 75.318,
+    "lo": 73.611,
+    "hi": 76.967,
+    "rho_dd": -0.399,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C4->C6",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": 70.108,
+    "lo": 68.33,
+    "hi": 71.825,
+    "rho_dd": -0.399,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C4->C6",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": 58.696,
+    "lo": 56.41,
+    "hi": 60.949,
+    "rho_dd": -0.399,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C2->C6",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": 60.479,
+    "lo": 58.675,
+    "hi": 62.302,
+    "rho_dd": -0.3,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C2->C6",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": 58.402,
+    "lo": 56.743,
+    "hi": 60.11,
+    "rho_dd": -0.3,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C2->C6",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": 48.535,
+    "lo": 46.252,
+    "hi": 50.598,
+    "rho_dd": -0.3,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C3->C6",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": 60.704,
+    "lo": 58.948,
+    "hi": 62.459,
+    "rho_dd": -0.243,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C3->C6",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": 59.332,
+    "lo": 57.64,
+    "hi": 60.937,
+    "rho_dd": -0.243,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C3->C6",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": 51.94,
+    "lo": 49.81,
+    "hi": 54.284,
+    "rho_dd": -0.243,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C4->C7",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": 89.721,
+    "lo": 88.59,
+    "hi": 90.828,
+    "rho_dd": -0.452,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C4->C7",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": 85.013,
+    "lo": 83.727,
+    "hi": 86.17,
+    "rho_dd": -0.452,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C4->C7",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": 72.721,
+    "lo": 70.612,
+    "hi": 74.84,
+    "rho_dd": -0.452,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C3->C9",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": 78.121,
+    "lo": 76.378,
+    "hi": 79.774,
+    "rho_dd": -0.381,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C3->C9",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": 74.385,
+    "lo": 72.903,
+    "hi": 75.869,
+    "rho_dd": -0.381,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "quality",
+    "direction": "C3->C9",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": 64.123,
+    "lo": 62.092,
+    "hi": 66.07,
+    "rho_dd": -0.381,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "counterfactual delta",
+    "direction": "C4 vs C1 → C6",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": -13.187,
+    "lo": -14.787,
+    "hi": -11.613,
+    "rho_dd": 0.288,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "counterfactual delta",
+    "direction": "C4 vs C1 → C6",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": -11.489,
+    "lo": -13.136,
+    "hi": -9.874,
+    "rho_dd": 0.288,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "counterfactual delta",
+    "direction": "C4 vs C1 → C6",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": -3.333,
+    "lo": -5.042,
+    "hi": -1.567,
+    "rho_dd": 0.288,
+    "p_rho": 0.0
+   },
+   {
+    "kind": "counterfactual delta",
+    "direction": "C3 vs C2 → C6",
+    "dd_bin": "low",
+    "n": 319,
+    "mean": 0.226,
+    "lo": -1.559,
+    "hi": 1.955,
+    "rho_dd": 0.058,
+    "p_rho": 0.071
+   },
+   {
+    "kind": "counterfactual delta",
+    "direction": "C3 vs C2 → C6",
+    "dd_bin": "medium",
+    "n": 317,
+    "mean": 0.93,
+    "lo": -0.808,
+    "hi": 2.745,
+    "rho_dd": 0.058,
+    "p_rho": 0.071
+   },
+   {
+    "kind": "counterfactual delta",
+    "direction": "C3 vs C2 → C6",
+    "dd_bin": "high",
+    "n": 319,
+    "mean": 3.405,
+    "lo": 1.669,
+    "hi": 5.141,
+    "rho_dd": 0.058,
+    "p_rho": 0.071
+   }
+  ]
+ }
+}

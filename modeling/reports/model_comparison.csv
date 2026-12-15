@@ -1,0 +1,2 @@
+model,run,hf_id,kind,directions,trainable_M,total_M,steps,effective_batch,passes_over_pairs,best_step,best_dev_chrf,train_min,peak_gpu_gib
+NLLB-200 600M (LoRA),multiview,facebook/nllb-200-distilled-600M,"subword, multilingual",14,17.301504,632.375296,3000,16,0.955033824114604,2500,69.22181799369908,32.77358524401983,4.579375743865967

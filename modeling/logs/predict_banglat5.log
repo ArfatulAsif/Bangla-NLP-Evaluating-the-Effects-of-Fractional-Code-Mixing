@@ -1,0 +1,8 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+banglat5 C1->C6: 955 sentences in 20.8s
+banglat5 C1->C8: 955 sentences in 281.3s
+banglat5 C2->C6: 955 sentences in 82.2s
+banglat5 C2->C8: 955 sentences in 183.8s
+banglat5 C3->C6: 955 sentences in 170.8s
+banglat5 C3->C7: 955 sentences in 28.2s
+banglat5 C3->C8: 955 sentences in 307.0s
