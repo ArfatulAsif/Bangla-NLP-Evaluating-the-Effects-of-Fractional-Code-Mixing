@@ -12,7 +12,7 @@ Stages
   evaluate  result/evaluate.py             sentence-level metrics -> result/metrics/
   analysis  result/analysis.py             tables + figures -> result/tables, result/figures
             modeling/report_models.py      pipeline/direction diagrams, training curves, model comparison
-            result/build_readme.py         paste generated tables into result/README.md
+            result/build_readme.py         paste generated tables into result/README.md + research_paper/README.md
 """
 from __future__ import annotations
 

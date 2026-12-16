@@ -22,6 +22,7 @@ Outputs: result/figures/*.png, result/tables/*.csv|.md, result/analysis_summary.
 from __future__ import annotations
 
 import json
+import re
 import sys
 import warnings
 from pathlib import Path
@@ -148,6 +149,8 @@ def to_md(df: pd.DataFrame, path: Path, floatfmt=".2f"):
         md = df.to_markdown(index=False, floatfmt=floatfmt)
     except Exception:
         md = df.to_string(index=False)
+    # an empty cell (direction not trained, or no sentences in the cell) reads as "–", not "nan"
+    md = re.sub(r"(?<=\s)nan(?=\s*\|)", "–  ", md)
     path.with_suffix(".md").write_text(md + "\n", encoding="utf-8")
 
 
@@ -350,8 +353,9 @@ def fig_intensity(systems, tab, by, fname, title, sub):
         for s in model_systems(systems, with_copy=True):
             tb = tab[(tab.key == s) & (tab.direction == d)]
             if s.startswith("copy") and len(tb) and tb[tb.level == "All"]["mean"].iloc[0] < 5:
-                ax.text(0.98, 0.03, "copy baseline ≈ 0 (script differs)", transform=ax.transAxes, ha="right",
-                        fontsize=7.5, color=P.INK2)
+                # above the plot area, right-aligned (the panel title is left-aligned), so it never meets data
+                ax.text(1.0, 1.015, "copy baseline ≈ 0, not shown (script differs)", transform=ax.transAxes,
+                        ha="right", va="bottom", fontsize=7.5, color=P.INK2)
                 continue  # cross-script copy scores ~0 and would only flatten the panel
             if len(tb):
                 series.append((disp(s), color(s), marker(s), tb))
@@ -391,6 +395,11 @@ def analysis_BC(systems):
         levels = [str(x) for x in (C.TIERS if by == "tier" else C.RATIO_LABELS)] + ["All"]
         wide = wide[[c for c in levels if c in wide.columns]].reset_index()
         to_md(wide, TAB / f"{tag}_chrf_by_level")
+        # compact: main model, every direction, means only (CIs are in the full table)
+        mm = tab[tab.key == MAIN["sys"]].pivot_table(index="direction", columns="level", values="mean", sort=False)
+        order = [C.direction_name(*d) for d in C.EVAL_DIRECTIONS]
+        mm = mm.reindex([d for d in order if d in mm.index])[[c for c in levels if c in mm.columns]]
+        to_md(mm.reset_index(), TAB / f"{tag}_main_model", ".1f")
         nt = tab[tab.system == tab.system.iloc[0]].drop_duplicates(["direction", "level"])
         to_md(nt.pivot_table(index="direction", columns="level", values="n", sort=False)[levels].reset_index(),
               TAB / f"{tag}_cell_sizes", ".0f")
@@ -599,6 +608,13 @@ def analysis_E(systems):
     t = pd.DataFrame(rows)
     to_md(t.drop(columns=["key"]), TAB / "E_count_vs_ratio_regression", ".4f")
     SUMMARY["E_count_vs_ratio"] = t.drop(columns=["key"]).round(4).to_dict(orient="records")
+    es = t[["system", "outcome", "direction", "dr2_count", "dr2_ratio", "dr2_count_given_ratio",
+            "dr2_ratio_given_count", "better"]].copy()
+    for c in ["dr2_count", "dr2_ratio", "dr2_count_given_ratio", "dr2_ratio_given_count"]:
+        es[c] = (es[c] * 100).round(2)
+    es.columns = ["system", "outcome", "direction", "ΔR² count (%)", "ΔR² ratio (%)", "unique count (%)",
+                  "unique ratio (%)", "better by AIC"]
+    to_md(es, TAB / "E_summary", ".2f")
     iso = pd.DataFrame(iso)
     iso["p_holm"] = np.nan
     for _, idx in iso.groupby(["system", "outcome"]).groups.items():
@@ -859,50 +875,67 @@ def analysis_G(systems, main):
         P.save(fig, FIG / fname)
 
     # token-type breakdown of the sentence-level effect for the main model (C4 vs C1 -> C6, C3 vs C2 -> C6)
+    order = {"POS of English words": ["only nouns", "includes adj./adv. (no verb)", "includes a verb",
+                                      "function words / other"],
+             "loanword status": ["fresh switch", "established loanword"],
+             "span structure (tiers ≥ 2)": ["one contiguous span", "scattered switches"],
+             "position of first English word": ["sentence-initial", "medial", "sentence-final"]}
+
+    def pos_class(p):
+        st = set(p)
+        if st <= {"NOUN", "PROPN", "NUM"}:
+            return "only nouns"
+        if "VERB" in st:
+            return "includes a verb"
+        if st & {"ADJ", "ADV"}:
+            return "includes adj./adv. (no verb)"
+        return "function words / other"
+
     trows = []
-    for mixed, clean, tgt in [("C4", "C1", "C6"), ("C3", "C2", "C6")]:
-        j = paired(systems[main], mixed, clean, tgt)
-        js = paired(systems[main], mixed, clean, tgt, col="slot_rec")[["uid", "delta"]].rename(
-            columns={"delta": "d_slot"})
-        j = j.merge(js, on="uid")
-        pos = j.en_pos.map(json.loads)
-        loan = j.loan_flags.map(json.loads)
-        def pos_class(p):
-            s = set(p)
-            if s <= {"NOUN", "PROPN", "NUM"}:
-                return "only nouns"
-            if "VERB" in s:
-                return "includes a verb"
-            if s & {"ADJ", "ADV"}:
-                return "includes adj./adv. (no verb)"
-            return "function words / other"
-        dom = pos.map(pos_class)
-        cats = {
-            "POS of English words": dom,
-            "loanword status": loan.map(lambda l: "established loanword" if any(l) else "fresh switch"),
-            "span structure (tiers ≥ 2)": pd.Series(np.where(j.tier < 2, None,
-                                                             np.where(j.n_spans == 1, "one contiguous span",
-                                                                      "scattered switches")), index=j.index),
-            "position of first English word": pd.cut(j.first_en_pos, [-0.01, 0.2, 0.8, 1.01],
-                                                      labels=["sentence-initial", "medial", "sentence-final"]).astype(str),
-        }
-        for fam, lab in cats.items():
-            keep = lab.notna() & ~lab.isin(["None", "nan"])
-            counts = lab[keep].value_counts()
-            lvls = [lv for lv in counts.index if counts[lv] >= 12]
-            sub = keep & lab.isin(lvls)
-            am, alo, ahi = adjusted_means(j.delta[sub], lab[sub], j.tier[sub], lvls)
-            for k, lv in enumerate(lvls):
-                g = j[sub & (lab == lv)]
-                m, lo, hi = boot_ci(g.delta)
-                ms_, los, his = boot_ci(g.d_slot * 100)
-                trows.append(dict(pair=f"{mixed} vs {clean} → {tgt}", family=fam, level=lv, n=len(g), mean=m,
-                                  lo=lo, hi=hi, p=wilcoxon_p(g.delta), adj_mean=am[k], adj_lo=alo[k],
-                                  adj_hi=ahi[k], slot_mean=ms_, slot_lo=los, slot_hi=his))
+    for s_ in model_systems(systems):
+        df_ = systems[s_]
+        for mixed, clean, tgt in [("C4", "C1", "C6"), ("C3", "C2", "C6")]:
+            if f"{mixed}->{tgt}" not in set(df_.direction) or f"{clean}->{tgt}" not in set(df_.direction):
+                continue
+            j = paired(df_, mixed, clean, tgt)
+            js = paired(df_, mixed, clean, tgt, col="slot_rec")[["uid", "delta"]].rename(columns={"delta": "d_slot"})
+            j = j.merge(js, on="uid")
+            loan = j.loan_flags.map(json.loads)
+            cats = {
+                "POS of English words": j.en_pos.map(json.loads).map(pos_class),
+                "loanword status": loan.map(lambda l: "established loanword" if any(l) else "fresh switch"),
+                "span structure (tiers ≥ 2)": pd.Series(np.where(j.tier < 2, None,
+                                                                 np.where(j.n_spans == 1, "one contiguous span",
+                                                                          "scattered switches")), index=j.index),
+                "position of first English word": pd.cut(j.first_en_pos, [-0.01, 0.2, 0.8, 1.01],
+                                                          labels=["sentence-initial", "medial",
+                                                                  "sentence-final"]).astype(str),
+            }
+            for fam, lab in cats.items():
+                keep = lab.notna() & ~lab.isin(["None", "nan"])
+                counts = lab[keep].value_counts()
+                lvls = [lv for lv in order[fam] if counts.get(lv, 0) >= 12]
+                sub = keep & lab.isin(lvls)
+                am, alo, ahi = adjusted_means(j.delta[sub], lab[sub], j.tier[sub], lvls)
+                for k, lv in enumerate(lvls):
+                    g = j[sub & (lab == lv)]
+                    m, lo, hi = boot_ci(g.delta)
+                    ms_, los, his = boot_ci(g.d_slot * 100)
+                    trows.append(dict(system=disp(s_), key=s_, pair=f"{mixed} vs {clean} → {tgt}", family=fam,
+                                      level=lv, n=len(g), mean=m, lo=lo, hi=hi, p=wilcoxon_p(g.delta),
+                                      adj_mean=am[k], adj_lo=alo[k], adj_hi=ahi[k], slot_mean=ms_, slot_lo=los,
+                                      slot_hi=his))
     tt = pd.DataFrame(trows)
-    tt["p_holm"] = holm(tt.p)
-    to_md(tt, TAB / "G_token_type_effects", ".3f")
-    SUMMARY["G_token_type"] = tt.round(3).to_dict(orient="records")
+    tt["p_holm"] = np.nan
+    for _, idx in tt.groupby("system").groups.items():
+        tt.loc[idx, "p_holm"] = holm(tt.loc[idx, "p"].values)
+    to_md(tt.drop(columns=["key"]), TAB / "G_token_type_effects", ".3f")
+    SUMMARY["G_token_type"] = tt.drop(columns=["key"]).round(3).to_dict(orient="records")
+    tt["cell"] = [fmt_ci(m, lo, hi) for m, lo, hi in zip(tt.adj_mean, tt.adj_lo, tt.adj_hi)]
+    w = tt.pivot_table(index=["pair", "family", "level"], columns="system", values="cell", aggfunc="first",
+                       sort=False)
+    to_md(w.reset_index(), TAB / "G_token_type_summary")
+    tt = tt[tt.key == main].reset_index(drop=True)
     import matplotlib.transforms as mtrans
     fams = tt.family.unique().tolist()
     fig, axes = plt.subplots(1, 2, figsize=(11, 0.36 * len(tt) / 2 + 3.2))
@@ -968,6 +1001,10 @@ def analysis_H(systems, main, proc):
                                      collapse=h.collapse.mean() * 100))
     t = pd.DataFrame(rows)
     to_md(t.drop(columns=["key"]), TAB / "H_dialect_fidelity", ".2f")
+    hs = t[(t.by == "tier") & (t.level == "All")][["system", "direction", "dmr_ctx", "sbl", "collapse"]]
+    hs.columns = ["system", "direction", "dialect-marker recall (%)", "Standard-Bangla leakage (%)",
+                  "identity collapse (%)"]
+    to_md(hs, TAB / "H_summary", ".1f")
     SUMMARY["H_dialect"] = t[t.level == "All"].drop(columns=["key"]).round(2).to_dict(orient="records")
 
     fig, axes = plt.subplots(1, 3, figsize=(13, 3.7))
@@ -1016,6 +1053,10 @@ def analysis_I(systems):
                                      mean=mm, lo=lo, hi=hi))
     t = pd.DataFrame(rows)
     to_md(t.drop(columns=["key"]), TAB / "I_english_handling", ".2f")
+    t["cell"] = [fmt_ci(m, lo, hi) for m, lo, hi in zip(t["mean"], t.lo, t.hi)]
+    isum = t[(t.by == "tier") & (t.level == "All")].pivot_table(index=["direction", "metric"], columns="system",
+                                                                 values="cell", aggfunc="first", sort=False)
+    to_md(isum.reset_index(), TAB / "I_summary")
     SUMMARY["I_english"] = t[t.level == "All"].drop(columns=["key"]).round(2).to_dict(orient="records")
     panels = [("C3->C8", "uer", "untranslated English left in C8 (%) ↓"),
               ("C4->C8", "uer", "untranslated English left in C8 (%) ↓"),
@@ -1193,6 +1234,10 @@ def analysis_L(systems):
                              slope_per_10pp=fit.params["tier"], lo=lo, hi=hi, p=fit.pvalues["tier"]))
     t = pd.DataFrame(rows)
     to_md(t.drop(columns=["key"]), TAB / "L_sensitivity_slopes", ".3f")
+    t["cell"] = [fmt_ci(m, lo, hi, 2) for m, lo, hi in zip(t.slope_per_10pp, t.lo, t.hi)]
+    ls = t[t.model != "raw"].pivot_table(index=["direction", "model"], columns="system", values="cell",
+                                         aggfunc="first", sort=False)
+    to_md(ls.reset_index().rename(columns={"model": "slope"}), TAB / "L_summary")
     SUMMARY["L_slopes"] = t.drop(columns=["key"]).round(3).to_dict(orient="records")
     fig, axes = plt.subplots(1, 2, figsize=(11.5, 3.6), sharey=True)
     for ax, nm, xl in [(axes[0], "length-adjusted", "Δ chrF++ per +10 pp English ratio"),

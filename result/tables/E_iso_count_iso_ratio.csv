@@ -80,3 +80,156 @@ NLLB-200 600M (LoRA),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,
 NLLB-200 600M (LoRA),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,21–40%,351,-0.31098733499844117,2.6192786349881394e-09,7.072052314467976e-08
 NLLB-200 600M (LoRA),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,41–60%,161,-0.14583517752076686,0.06490615501016331,0.649061550101633
 NLLB-200 600M (LoRA),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,60%+,46,-0.2217414634718517,0.1385952143381266,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,ratio | fixed count,1,186,-0.11054303297938249,0.1330842123373659,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,ratio | fixed count,2,178,0.017501520799624408,0.816637350297952,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,ratio | fixed count,3,199,-0.1331571830989047,0.06080127215330757,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,ratio | fixed count,4,219,-0.2049468185503383,0.002303706461943075,0.06450378093440609
+BanglaT5 (full FT),absolute chrF++,C3->C6,ratio | fixed count,5,173,-0.14070300233659072,0.0648284894763806,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,1–20%,391,0.04179319819380112,0.4098706598486448,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,21–40%,365,0.01583012131128611,0.7630976285848505,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,41–60%,156,0.09881096574367547,0.21973667806909516,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,60%+,43,-0.3261021830715024,0.03283420473127357,0.7880209135505656
+BanglaT5 (full FT),absolute chrF++,C3->C8,ratio | fixed count,1,186,-0.3298465441183606,4.275745072720352e-06,0.00015820256769065303
+BanglaT5 (full FT),absolute chrF++,C3->C8,ratio | fixed count,2,178,-0.3161640500964742,1.7138606465919016e-05,0.0005998512263071656
+BanglaT5 (full FT),absolute chrF++,C3->C8,ratio | fixed count,3,199,-0.5026172798593488,3.8929798468749016e-14,1.6739813341562077e-12
+BanglaT5 (full FT),absolute chrF++,C3->C8,ratio | fixed count,4,219,-0.6116527433630498,7.291194966814613e-24,3.281037735066576e-22
+BanglaT5 (full FT),absolute chrF++,C3->C8,ratio | fixed count,5,173,-0.5025458733860937,1.852032084163052e-12,7.593331545068514e-11
+BanglaT5 (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,1–20%,391,0.238533786169718,1.8364511267157755e-06,6.978514281519947e-05
+BanglaT5 (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,21–40%,365,0.07862681216210264,0.13378736246932277,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,41–60%,156,0.024863714150907896,0.7580079566112131,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,60%+,43,0.09610368683335029,0.5398461396533101,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C9,ratio | fixed count,1,186,0.009679709879222061,0.8956750256273283,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C9,ratio | fixed count,2,178,0.17642467175789894,0.0184866274951053,0.4621656873776325
+BanglaT5 (full FT),absolute chrF++,C3->C9,ratio | fixed count,3,199,0.2473486896011466,0.00042799419162686526,0.012839825748805957
+BanglaT5 (full FT),absolute chrF++,C3->C9,ratio | fixed count,4,219,0.062345924184664454,0.35848851246007396,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C9,ratio | fixed count,5,173,0.25245418816062526,0.0008055257301543372,0.02336024617447578
+BanglaT5 (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,1–20%,391,0.280796991313067,1.6169541875715198e-08,6.467816750286079e-07
+BanglaT5 (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,21–40%,365,0.2377246817154721,4.3871890889785555e-06,0.00015820256769065303
+BanglaT5 (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,41–60%,156,0.09221472576334114,0.25223407192220354,1.0
+BanglaT5 (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,60%+,43,-0.011418929176677197,0.9420649321925192,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C7,ratio | fixed count,1,186,0.04496428793705177,0.5422557036166804,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C7,ratio | fixed count,2,178,0.3003978099042488,4.6198909052984866e-05,0.0014783650896955157
+BanglaT5 (full FT),absolute chrF++,C4->C7,ratio | fixed count,3,199,0.047082772275796526,0.5090186815279367,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C7,ratio | fixed count,4,219,0.18973043941441692,0.004842604430473705,0.13075031962279002
+BanglaT5 (full FT),absolute chrF++,C4->C7,ratio | fixed count,5,173,0.023414671585235785,0.7597712524822922,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,1–20%,397,0.3667938042259413,4.3519280480940894e-14,1.8278097801995175e-12
+BanglaT5 (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,21–40%,351,0.22104823451833325,2.9361171970168248e-05,0.0009689186750155522
+BanglaT5 (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,41–60%,161,-0.008477413821718469,0.9150031049626083,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,60%+,46,-0.27149696877833535,0.06797738646051014,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C6,ratio | fixed count,1,186,-0.06477360389873994,0.3797474069655916,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C6,ratio | fixed count,2,178,-0.12917616034545748,0.08570719996431514,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C6,ratio | fixed count,3,199,-0.2965075816007447,2.1146692774024027e-05,0.0007189875543168169
+BanglaT5 (full FT),absolute chrF++,C4->C6,ratio | fixed count,4,219,-0.5390892857503295,6.567232816191163e-18,2.8895824391241116e-16
+BanglaT5 (full FT),absolute chrF++,C4->C6,ratio | fixed count,5,173,-0.37486570750658205,3.747175958085875e-07,1.4613986236534914e-05
+BanglaT5 (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,1–20%,397,0.19588751153969453,8.535228419789257e-05,0.00264592081013467
+BanglaT5 (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,21–40%,351,0.13542420073269948,0.011090576453466089,0.2883549877901183
+BanglaT5 (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,41–60%,161,0.03342974506407243,0.6737634776723617,1.0
+BanglaT5 (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,60%+,46,-0.13405577022650067,0.3744294137177552,1.0
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,1,186,0.07278064387172467,0.3235376505324937,1.0
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,2,178,0.13435542033841685,0.07377410497677275,0.7377410497677275
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,3,199,-0.08116045902190004,0.25446229727003494,1.0
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,4,219,-0.22267221386016883,0.0009061652778041958,0.019935636111692308
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,5,173,-0.08851031663573618,0.24686159761976276,1.0
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,1–20%,391,0.048365366011820295,0.3401547225241157,1.0
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,21–40%,365,-0.0652031148259259,0.21395859700426792,1.0
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,41–60%,156,-0.172372748270098,0.03141683186585022,0.5026693098536035
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,60%+,43,-0.3440769122244197,0.02386766651474257,0.4057503307506237
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,1,186,-0.17582766352845225,0.016371075114064784,0.3110504271672309
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,2,178,-0.09314618292060728,0.21621325995538362,1.0
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,3,199,-0.5079074579542125,1.9002847464713213e-14,6.460968138002493e-13
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,4,219,-0.519793992124922,1.4815363018156163e-16,5.333530686536219e-15
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,5,173,-0.43734354337211195,1.7831070789155322e-09,5.3493212367465964e-08
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,1–20%,391,-0.1539930097771638,0.0022618957207181174,0.047499810135080464
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,21–40%,365,-0.3199943517613363,3.904165881678168e-10,1.2493330821370138e-08
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,41–60%,156,-0.2833899263580086,0.0003372730385621636,0.008769099002616253
+BanglaT5 (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,60%+,43,-0.31932780223723584,0.03686424093410338,0.5529636140115507
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,1,186,-0.03972169753017234,0.5903752900303905,1.0
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,2,178,0.013548826286842054,0.8575462189384078,1.0
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,3,199,-0.3324762464703125,1.604163727262528e-06,4.491658436335078e-05
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,4,219,-0.41523700950022524,1.5422198073360673e-10,5.089325364209022e-09
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,5,173,-0.3362638417466822,6.0906565944234045e-06,0.00016444772804943193
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,1–20%,397,-0.37460179750279166,1.1329426464687774e-14,3.965299262640721e-13
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,21–40%,351,-0.32207708746853003,6.492689275921939e-10,2.0127336755358012e-08
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,41–60%,161,-0.14540845862518323,0.06570300356714302,0.733513124080923
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,60%+,46,-0.3966793473763866,0.006346108663560325,0.1269221732712065
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,ratio | fixed count,1,186,-0.15006772580557334,0.04090951059186838,0.5727331482861573
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,ratio | fixed count,2,178,0.09337755452567151,0.21506954276495352,1.0
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,ratio | fixed count,3,199,-0.2469630479761035,0.0004372375180459144,0.010493700433101947
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,ratio | fixed count,4,219,-0.38209491821700897,5.052326502420265e-09,1.4651746857018768e-07
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,ratio | fixed count,5,173,-0.2674625533001516,0.00037447048697480424,0.009361762174370106
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,1–20%,397,-0.09841505932979061,0.050056343296489204,0.6507324628543597
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,21–40%,351,-0.182106846135719,0.0006073504305967615,0.013969059903725514
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,41–60%,161,-0.1479198166550765,0.06112609367341025,0.733513124080923
+BanglaT5 (full FT),Δ vs clean source,C4 vs C1 → C8,count | fixed ratio bin,60%+,46,-0.3482002498662618,0.017722981511729595,0.3190136672111327
+ByT5-small (full FT),absolute chrF++,C3->C6,ratio | fixed count,1,186,-0.47573446998872965,6.78272998663714e-12,2.1704735957238848e-10
+ByT5-small (full FT),absolute chrF++,C3->C6,ratio | fixed count,2,178,-0.58844982303503,5.744335457841583e-18,2.0105174102445541e-16
+ByT5-small (full FT),absolute chrF++,C3->C6,ratio | fixed count,3,199,-0.6799057753552423,2.396824000026866e-28,9.587296000107463e-27
+ByT5-small (full FT),absolute chrF++,C3->C6,ratio | fixed count,4,219,-0.7072341985918358,1.595679825852656e-34,6.54228728599589e-33
+ByT5-small (full FT),absolute chrF++,C3->C6,ratio | fixed count,5,173,-0.5589296747332267,1.3309944945607178e-15,4.525381281506441e-14
+ByT5-small (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,1–20%,391,0.08331316567184197,0.09997028336845415,1.0
+ByT5-small (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,21–40%,365,0.1989282782634436,0.0001303547097601956,0.002998158324484499
+ByT5-small (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,41–60%,156,0.15111347981245987,0.059692836777814985,0.7760068781115949
+ByT5-small (full FT),absolute chrF++,C3->C6,count | fixed ratio bin,60%+,43,0.1440751759968203,0.35666096082463994,1.0
+ByT5-small (full FT),absolute chrF++,C3->C8,ratio | fixed count,1,186,-0.3529397788013986,7.774444677708415e-07,2.099100062981272e-05
+ByT5-small (full FT),absolute chrF++,C3->C8,ratio | fixed count,2,178,-0.4955924027607843,2.0164711067948626e-12,6.654354652423047e-11
+ByT5-small (full FT),absolute chrF++,C3->C8,ratio | fixed count,3,199,-0.7387089319544896,1.3583187721462514e-35,5.7049388430142554e-34
+ByT5-small (full FT),absolute chrF++,C3->C8,ratio | fixed count,4,219,-0.7702723295898618,2.8132572023901995e-44,1.2659657410755898e-42
+ByT5-small (full FT),absolute chrF++,C3->C8,ratio | fixed count,5,173,-0.6835914971929395,3.644602010970044e-25,1.3849487641686167e-23
+ByT5-small (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,1–20%,391,0.2617967832844185,1.504565727833783e-07,4.212784037934593e-06
+ByT5-small (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,21–40%,365,0.12161457973205482,0.020119786207472973,0.3219165793195676
+ByT5-small (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,41–60%,156,0.12493414285675446,0.12019107615914522,1.0
+ByT5-small (full FT),absolute chrF++,C3->C8,count | fixed ratio bin,60%+,43,0.14825359716348768,0.3427355882267027,1.0
+ByT5-small (full FT),absolute chrF++,C3->C9,ratio | fixed count,1,186,0.003919952328110764,0.9576515715548116,1.0
+ByT5-small (full FT),absolute chrF++,C3->C9,ratio | fixed count,2,178,0.20691335075467454,0.005585466953128956,0.10612387210945017
+ByT5-small (full FT),absolute chrF++,C3->C9,ratio | fixed count,3,199,0.26134346879462206,0.00019263285489872306,0.004237922807771907
+ByT5-small (full FT),absolute chrF++,C3->C9,ratio | fixed count,4,219,0.16277694541526155,0.015900274595596228,0.28012721565302356
+ByT5-small (full FT),absolute chrF++,C3->C9,ratio | fixed count,5,173,0.2716599592380276,0.0002998167650131745,0.0062961520652766645
+ByT5-small (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,1–20%,391,0.2858290793457761,8.700484208227558e-09,2.697150104550543e-07
+ByT5-small (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,21–40%,365,0.281601632330851,4.432791244373674e-08,1.3298373733121023e-06
+ByT5-small (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,41–60%,156,0.19339939295959727,0.015562623091834642,0.28012721565302356
+ByT5-small (full FT),absolute chrF++,C3->C9,count | fixed ratio bin,60%+,43,-0.035759305093888284,0.8199164445809319,1.0
+ByT5-small (full FT),absolute chrF++,C4->C7,ratio | fixed count,1,186,0.07184281162425371,0.3298281919192676,1.0
+ByT5-small (full FT),absolute chrF++,C4->C7,ratio | fixed count,2,178,0.15789902970718103,0.03528977981071004,0.5293466971606506
+ByT5-small (full FT),absolute chrF++,C4->C7,ratio | fixed count,3,199,-0.03778987879840439,0.5961653869408339,1.0
+ByT5-small (full FT),absolute chrF++,C4->C7,ratio | fixed count,4,219,0.13046311261376314,0.05387048655968363,0.7541868118355708
+ByT5-small (full FT),absolute chrF++,C4->C7,ratio | fixed count,5,173,0.0486385360232587,0.5251163934282705,1.0
+ByT5-small (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,1–20%,397,0.42187697655209,1.453846235375064e-18,5.23384644735023e-17
+ByT5-small (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,21–40%,351,0.25618813157791864,1.1505205444983082e-06,2.8763013612457707e-05
+ByT5-small (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,41–60%,161,0.12914433583205503,0.10252485002896188,1.0
+ByT5-small (full FT),absolute chrF++,C4->C7,count | fixed ratio bin,60%+,46,-0.2503868987230879,0.09328393851068234,1.0
+ByT5-small (full FT),absolute chrF++,C4->C6,ratio | fixed count,1,186,-0.3494647947240351,1.0136638743580111e-06,2.635526073330829e-05
+ByT5-small (full FT),absolute chrF++,C4->C6,ratio | fixed count,2,178,-0.6571948058278284,2.222103343151637e-23,8.2217823696610575e-22
+ByT5-small (full FT),absolute chrF++,C4->C6,ratio | fixed count,3,199,-0.757015837693326,2.905853207599596e-38,1.2495168792678263e-36
+ByT5-small (full FT),absolute chrF++,C4->C6,ratio | fixed count,4,219,-0.7672815162650074,9.56539955218261e-44,4.208775802960348e-42
+ByT5-small (full FT),absolute chrF++,C4->C6,ratio | fixed count,5,173,-0.6940510567961732,3.443150930463944e-26,1.3428288628809383e-24
+ByT5-small (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,1–20%,397,0.2699063040554582,4.692207499060758e-08,1.3607401747276197e-06
+ByT5-small (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,21–40%,351,0.21680270657797776,4.201136389561409e-05,0.0010082727334947382
+ByT5-small (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,41–60%,161,0.23088667785008712,0.0032116675271869496,0.06423335054373899
+ByT5-small (full FT),absolute chrF++,C4->C6,count | fixed ratio bin,60%+,46,0.12005195526084407,0.42678557839862696,1.0
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,1,186,-0.21752069149156344,0.002860150365405137,0.02002105255783596
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,2,178,-0.31678224898729596,1.6465921242259187e-05,0.0002469888186338878
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,3,199,-0.6208714166843458,1.3441506389283878e-22,3.091546469535292e-21
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,4,219,-0.5871930212940467,1.0904818200374696e-21,2.3990600040824332e-20
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,ratio | fixed count,5,173,-0.5510675119023193,3.966674900519188e-15,7.933349801038376e-14
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,1–20%,391,-0.2094022944830015,2.996017018412275e-05,0.00038948221239359573
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,21–40%,365,-0.19052998455100573,0.00025105844899036097,0.0027616429388939707
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,41–60%,156,-0.06475024863809178,0.42193467182031485,0.8438693436406297
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C6,count | fixed ratio bin,60%+,43,-0.21334054225965302,0.16956042875999863,0.6782417150399945
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,1,186,-0.30264176240966595,2.686365897904542e-05,0.0003760912257066359
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,2,178,-0.2695495392388357,0.0002742488179473032,0.0027616429388939707
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,3,199,-0.645686342664883,7.345588144763157e-25,1.7629411547431576e-23
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,4,219,-0.6644522936438406,2.887704563370342e-29,7.2192614084258555e-28
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,ratio | fixed count,5,173,-0.5509282353242696,4.043115415403633e-15,7.933349801038376e-14
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,1–20%,391,-0.172246589286968,0.0006247133391582902,0.004997706713266321
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,21–40%,365,-0.28935538812926537,1.8015378503703482e-08,3.0626143456295917e-07
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,41–60%,156,-0.16779709917869778,0.03627791013882248,0.20430438582378885
+ByT5-small (full FT),Δ vs clean source,C3 vs C2 → C8,count | fixed ratio bin,60%+,43,-0.3239883489231341,0.03405073097063147,0.20430438582378885
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,1,186,-0.29771568490186817,3.676843041216353e-05,0.0004412211649459624
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,2,178,-0.35775169505030363,9.456969212312109e-07,1.5131150739699375e-05
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,3,199,-0.7464505403805012,1.076481869820694e-36,2.9065010485158735e-35
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,4,219,-0.7141288156557262,1.8439509421412947e-35,4.794272449567367e-34
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,ratio | fixed count,5,173,-0.6115066171579121,4.026640717929167e-19,8.455945507651251e-18
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,1–20%,397,-0.29273582609829346,2.763581678389737e-09,4.9744470211015266e-08
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,21–40%,351,-0.1890301968073272,0.0003694404523076407,0.003324964070768766
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,41–60%,161,-0.027137663300444242,0.7325629271017522,0.8438693436406297
+ByT5-small (full FT),Δ vs clean source,C4 vs C1 → C6,count | fixed ratio bin,60%+,46,-0.16797993077359408,0.26446787684528206,0.7934036305358462

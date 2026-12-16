@@ -1,0 +1,10 @@
+== byt5small__multiview (semsim on cpu)
+direction   n  chrf_corpus  bleu_corpus  semsim_mean  uer_mean  etr_mean  dmr_mean  sbl_mean
+   C1->C6 955        81.36        61.95    92.709999       NaN       NaN      0.58      0.19
+   C2->C6 955        64.39        33.93    83.830002       NaN       NaN      0.51      0.15
+   C3->C6 955        45.62        18.92    64.980003      0.00       NaN      0.45      0.15
+   C4->C6 955        54.96        30.71    70.970001      0.00       NaN      0.50      0.19
+   C2->C8 955        67.85        34.71    81.720001       NaN       NaN      0.38      0.29
+   C3->C8 955        49.35        19.53    68.889999      0.32       NaN      0.34      0.30
+   C3->C9 955        74.06        45.43    88.269997       NaN      0.98       NaN       NaN
+   C4->C7 955        84.79        67.07    95.080002       NaN      0.99       NaN       NaN

@@ -109,21 +109,24 @@ def training_curves_all(rs):
         tr = [r for r in log if r["kind"] == "train"]
         ev = [r for r in log if r["kind"] == "eval"]
         axes[0].plot([r["step"] for r in tr], [r["loss"] for r in tr], color=col, lw=1.4, label=s["display"])
-        axes[1].plot([r["step"] for r in ev], [r["dev_chrf_mean"] for r in ev], color=col, marker=P.MODEL_MARKERS[k],
-                     ms=5, lw=2, label=s["display"], markeredgecolor=P.SURFACE)
         b = max(ev, key=lambda r: r["dev_chrf_mean"])
-        axes[1].text(b["step"], b["dev_chrf_mean"] + 0.8, f"{b['dev_chrf_mean']:.1f}", fontsize=8, color=P.INK,
-                     ha="center")
-    axes[0].set_title("Training loss (EMA)", pad=8)
+        axes[1].plot([r["step"] for r in ev], [r["dev_chrf_mean"] for r in ev], color=col, marker=P.MODEL_MARKERS[k],
+                     ms=5, lw=2, label=f"{s['display']}  (best {b['dev_chrf_mean']:.1f} @ {b['step']:,})",
+                     markeredgecolor=P.SURFACE)
+        # ring the kept checkpoint instead of a text label (labels collide where the curves cross)
+        axes[1].plot([b["step"]], [b["dev_chrf_mean"]], marker="o", ms=11, mfc="none", mec=col, mew=1.4, lw=0,
+                     zorder=4)
+    axes[0].set_title("Training loss (EMA, log scale)", pad=8)
     axes[0].set_xlabel("optimizer step")
     axes[0].set_yscale("log")
     axes[1].set_title("Dev chrF++ (mean of monitored directions)", pad=8)
     axes[1].set_xlabel("optimizer step")
-    axes[1].legend()
-    fig.suptitle("Training dynamics of the three backbones", x=0.01, ha="left", y=1.05, fontsize=12.5,
-                 fontweight="semibold", color=P.INK)
-    fig.text(0.01, 0.99, "dev = 60 dev sentences × 4 directions, greedy decoding; best checkpoint by dev chrF++ is "
-                         "kept", fontsize=9, color=P.INK2)
+    axes[1].legend(loc="lower right")
+    fig.tight_layout()
+    P.fig_head(fig, "Training dynamics of the three backbones",
+               "dev = 60 dev sentences × 4 directions, greedy decoding; ring = kept checkpoint (best dev chrF++).\n"
+               "Loss is per output token (bytes for ByT5, subwords otherwise), so loss levels are not comparable "
+               "across models.")
     P.save(fig, OUT / "training_curves_all.png")
 
 
@@ -145,6 +148,7 @@ def comparison(rs):
         cols = [P.MODEL_COLORS[r.split("__")[0]] for r, _, _ in rs]
         for ax, c, lab in zip(axes, ["trainable_M", "train_min", "best_dev_chrf"],
                               ["trainable parameters (M)", "training time (min, RTX 3050 4 GB)", "best dev chrF++"]):
+            ax.set_axisbelow(True)
             ax.barh(t.model, t[c], color=cols, height=0.55)
             for i, v in enumerate(t[c]):
                 ax.text(v, i, f" {v:.1f}", va="center", fontsize=8, color=P.INK)
@@ -154,16 +158,63 @@ def comparison(rs):
             ax.invert_yaxis()
             if c != "trainable_M":
                 ax.set_yticks(range(len(t)), [""] * len(t))
-        fig.suptitle("Backbone comparison", x=0.01, ha="left", y=1.06, fontsize=12.5, fontweight="semibold",
-                     color=P.INK)
+        fig.tight_layout()
+        P.fig_head(fig, "Backbone comparison",
+                   "dev chrF++ uses the same 60 dev sentences × 4 directions for every model; "
+                   "ByT5 was trained on 8 of the 14 directions with a reduced budget")
         P.save(fig, OUT / "model_comparison.png")
     print(t.round(2).to_string(index=False))
+
+
+DIR_COLORS = P.SLOTS[3:7]  # monitored directions: never the model slots 0-2, which identify backbones
+
+
+def plot_run_curves(log_rows, out_png, title, color=None):
+    """Per-run curves (loss, dev chrF++ per monitored direction, learning rate). Called by train.py at the end
+    of a run and regenerated here from train_log.jsonl, so the figure can be restyled without retraining."""
+    from matplotlib.transforms import blended_transform_factory
+    color = color or P.SLOTS[0]
+    tr = [r for r in log_rows if r["kind"] == "train"]
+    ev = [r for r in log_rows if r["kind"] == "eval"]
+    fig, axes = plt.subplots(1, 3, figsize=(13, 3.6))
+    ax = axes[0]
+    ax.plot([r["step"] for r in tr], [r["loss"] for r in tr], color=color, lw=1.4, label="train (EMA)")
+    if ev:
+        ax.plot([r["step"] for r in ev], [r["dev_loss"] for r in ev], color=P.INK, lw=1.2, ls="--", marker="o",
+                ms=4, label="dev")
+    ax.set_title("Cross-entropy loss", pad=8)
+    ax.set_xlabel("step")
+    ax.legend(loc="upper right")
+    ax = axes[1]
+    if ev:
+        steps = [r["step"] for r in ev]
+        for i, dname in enumerate(ev[0]["dev_chrf"].keys()):
+            ax.plot(steps, [r["dev_chrf"][dname] for r in ev], color=DIR_COLORS[i % len(DIR_COLORS)], marker="o",
+                    ms=4, lw=1.5, label=dname.replace("->", " → "))
+        ax.plot(steps, [r["dev_chrf_mean"] for r in ev], color=color, lw=2.6, label="mean (selection)")
+        best = max(ev, key=lambda r: r["dev_chrf_mean"])
+        ax.axvline(best["step"], color=P.AXIS, lw=0.9, ls=":")
+        ax.text(best["step"], 0.03, "kept ", transform=blended_transform_factory(ax.transData, ax.transAxes),
+                ha="right", va="bottom", fontsize=8, color=P.INK2)
+        ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=3, fontsize=7.5)
+    ax.set_title("Dev chrF++ (greedy, 60 sentences)", pad=8)
+    ax.set_xlabel("step")
+    ax = axes[2]
+    ax.plot([r["step"] for r in tr], [r["lr"] * 1e3 for r in tr], color=color, lw=1.4)
+    ax.set_title("Learning rate (×10⁻³)", pad=8)
+    ax.set_xlabel("step")
+    fig.tight_layout()
+    P.fig_head(fig, title)
+    P.save(fig, out_png)
 
 
 def main():
     pipeline_diagram()
     direction_graph()
     rs = [r for r in runs() if "smoke" not in r[0]]
+    for name, s, log in rs:
+        plot_run_curves(log, OUT / name / "training_curves.png", f"{s['display']} — {s['run']}",
+                        P.MODEL_COLORS.get(s["model"]))
     if rs:
         training_curves_all(rs)
         comparison(rs)

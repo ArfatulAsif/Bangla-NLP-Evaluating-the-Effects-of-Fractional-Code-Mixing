@@ -107,42 +107,10 @@ def save_checkpoint(model, tok, path: Path):
     tok.save_pretrained(str(path))
 
 
-def plot_curves(log_rows, out_png, title):
-    from modeling import plotstyle as P
-    import matplotlib.pyplot as plt
-    P.apply()
-    tr = [r for r in log_rows if r["kind"] == "train"]
-    ev = [r for r in log_rows if r["kind"] == "eval"]
-    fig, axes = plt.subplots(1, 3, figsize=(13, 3.4))
-    ax = axes[0]
-    ax.plot([r["step"] for r in tr], [r["loss"] for r in tr], color=P.SLOTS[0], lw=1.2, label="train (EMA)")
-    if ev:
-        ax.plot([r["step"] for r in ev], [r["dev_loss"] for r in ev], color=P.SLOTS[1], marker="o", ms=4,
-                label="dev")
-    ax.set_title("Cross-entropy loss", pad=12)
-    ax.set_xlabel("step")
-    ax.legend()
-    ax = axes[1]
-    if ev:
-        dirs = list(ev[0]["dev_chrf"].keys())
-        for i, dname in enumerate(dirs):
-            ys = [r["dev_chrf"][dname] for r in ev]
-            ax.plot([r["step"] for r in ev], ys, color=P.SLOTS[i], marker="o", ms=4, label=dname)
-        ax.plot([r["step"] for r in ev], [r["dev_chrf_mean"] for r in ev], color=P.INK, lw=1.2,
-                label="mean")
-        best = max(ev, key=lambda r: r["dev_chrf_mean"])
-        ax.axvline(best["step"], color=P.AXIS, lw=0.8)
-        ax.text(best["step"], ax.get_ylim()[0], " best", color=P.INK2, fontsize=8, va="bottom")
-    ax.set_title("Dev chrF++ (greedy, 60 sentences)", pad=12)
-    ax.set_xlabel("step")
-    ax.legend(fontsize=7.5)
-    ax = axes[2]
-    ax.plot([r["step"] for r in tr], [r["lr"] for r in tr], color=P.SLOTS[2], lw=1.2)
-    ax.set_title("Learning rate", pad=12)
-    ax.set_xlabel("step")
-    ax.ticklabel_format(axis="y", style="sci", scilimits=(-3, 3))
-    fig.suptitle(title, x=0.01, ha="left", fontsize=12, fontweight="semibold", color=P.INK, y=1.04)
-    P.save(fig, out_png)
+def plot_curves(log_rows, out_png, title, color=None):
+    """Per-run training curves; the drawing lives in report_models.py so it can be regenerated from the log."""
+    from modeling.report_models import plot_run_curves
+    plot_run_curves(log_rows, out_png, title, color)
 
 
 def main():
@@ -258,7 +226,9 @@ def main():
                    peak_gpu_gib=(torch.cuda.max_memory_allocated() / 2 ** 30 if dev.type == "cuda" else 0),
                    checkpoint=str(ckpt), spec=spec)
     (rep_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    plot_curves(log_rows, rep_dir / "training_curves.png", f"{spec['display']} — {args.run}")
+    from modeling import plotstyle as P
+    plot_curves(log_rows, rep_dir / "training_curves.png", f"{spec['display']} — {args.run}",
+                P.MODEL_COLORS.get(args.model))
     print(json.dumps({k: v for k, v in summary.items() if k != "spec"}, indent=2))
 
 

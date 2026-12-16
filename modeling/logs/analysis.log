@@ -1,0 +1,8 @@
+systems: ['nllb600m__multiview', 'banglat5__multiview', 'byt5small__multiview', 'copy__baseline'] | main: banglat5__multiview
+A done
+B/C done
+D/E done
+F done
+G done
+H/I done
+figures -> C:\Users\redwa\OneDrive\Desktop\NLP code mix\Bangla-NLP-Evaluating-the-Effects-of-Fractional-Code-Mixing\result\figures

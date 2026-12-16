@@ -1,2 +1,4 @@
 model,run,hf_id,kind,directions,trainable_M,total_M,steps,effective_batch,passes_over_pairs,best_step,best_dev_chrf,train_min,peak_gpu_gib
+BanglaT5 (full FT),multiview,csebuetnlp/banglat5,"subword, Bangla-specific",14,247.577856,247.577856,3000,16,0.955033824114604,2000,71.99247105571084,51.5748307744662,5.150564670562744
+ByT5-small (full FT),multiview,google/byt5-small,"byte-level, multilingual",8,299.63776,299.63776,2000,8,0.5571030640668524,2000,67.36344255327163,48.06783477862676,3.1521244049072266
 NLLB-200 600M (LoRA),multiview,facebook/nllb-200-distilled-600M,"subword, multilingual",14,17.301504,632.375296,3000,16,0.955033824114604,2500,69.22181799369908,32.77358524401983,4.579375743865967

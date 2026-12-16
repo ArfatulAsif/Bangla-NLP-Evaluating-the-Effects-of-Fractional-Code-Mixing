@@ -43,13 +43,27 @@ python inference/predict_test.py --model copy          # copy baseline: the sour
 
 Checkpoints are read from `CODEMIX_CKPT_DIR` (default `~/codemix_checkpoints/<model>__multiview/best`). They are kept outside the OneDrive-synced repository because they are large. NLLB is stored as a LoRA adapter of about 70 MB; BanglaT5 and ByT5 are full models of about 1 GB each.
 
+Example output of the main model (BanglaT5), for the dataset's own example sentence:
+
+```
+$ python inference/translate.py --model banglat5 --src C3 --all_targets --text "tumi amake ajke math porate parbe na"
+C3->C6   তুমি আমারে আজ গণিত পড়াইতে ফারতায় নায়
+C3->C7   তুমি আমারে আজ math পড়াইতে ফারতায় নায়
+C3->C8   Tumi amare aij math foraita fartay nay
+C3->C9   Tumi amare aij math foraita fartay nay
+```
+
+The reference for C8 has *gonit*. The model translates *math* when the output is in Bangla script (C6) but copies it when the output shares the Latin script (C8). This is the main English-handling error measured in [../result/README.md](../result/README.md) §8.
+
 ## Decoding settings
 
-| Model | Decoding | Max new tokens |
-|---|---|---|
-| NLLB-200 600M (LoRA) | beam 4 | 100 subwords |
-| BanglaT5 | beam 4 | 136 subwords |
-| ByT5-small | greedy | 512 bytes |
+| Model | Decoding | Max new tokens | Test-set time (all directions, RTX 3050) |
+|---|---|---|---|
+| NLLB-200 600M (LoRA) | beam 4 | 100 subwords | about 9 min (14 directions) |
+| BanglaT5 | beam 4 | 136 subwords | about 41 min (14 directions) |
+| ByT5-small | greedy | 512 bytes | about 13 min (8 directions) |
+
+Some outputs are degenerate repetitions that run to the length limit. This affects at most 0.7% of outputs per direction for NLLB and BanglaT5 outside the English-source directions, and 2.1–2.5% for ByT5 from code-mixed sources. Romanized targets dominate BanglaT5's decoding time for this reason. The outputs are kept as produced, without re-decoding, and are scored as they are.
 
 ## Output format (`outputs/<model>__<run>/predictions.csv`)
 

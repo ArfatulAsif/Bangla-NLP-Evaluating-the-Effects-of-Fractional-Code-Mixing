@@ -63,3 +63,14 @@ def save(fig, path):
 
 def subtitle(ax, text):
     ax.text(0, 1.015, text, transform=ax.transAxes, fontsize=8.5, color=INK2, va="bottom", ha="left")
+
+
+def fig_head(fig, title, sub=None, y=1.02):
+    """Figure title + subtitle stacked above the plot area, spaced in inches so they never collide
+    (savefig uses bbox_inches='tight', so text above y = 1 is kept)."""
+    h = fig.get_size_inches()[1]
+    base = y + 0.06 / h
+    if sub:
+        fig.text(0.01, base, sub, ha="left", va="bottom", fontsize=9, color=INK2)
+        base += (0.27 + 0.17 * sub.count("\n")) / h
+    fig.text(0.01, base, title, ha="left", va="bottom", fontsize=12.5, fontweight="semibold", color=INK)
